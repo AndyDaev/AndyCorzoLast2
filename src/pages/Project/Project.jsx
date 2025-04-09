@@ -8,7 +8,7 @@ import ReactLenis from "lenis/react";
 
 import Transition from "../../components/Transition/Transition";
 
-const Project = () => {
+const Altavoz = () => {
   return (
     <ReactLenis root>
       <div className="page project">
@@ -184,4 +184,4 @@ const Project = () => {
   );
 };
 
-export default Transition(Project);
+export default Transition(Altavoz);

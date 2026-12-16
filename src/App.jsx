@@ -1,122 +1,107 @@
 import "./App.css";
 import { Routes, Route, useLocation, useParams, Navigate } from "react-router-dom";
-import React, { useState, useEffect, useContext } from 'react';
-import Transition from './components/Transition/Transition';
-import Home from './pages/Home/Home';
-import About from './pages/About/About';
-import Projects from './pages/Work/Projects';
-import Project0_Altavoz from './pages/Projects/Project0_Altavoz';
-import Project1_VisionFest from './pages/Projects/Project1_VisionFest';
-import Project2_OkamiEsports from './pages/Projects/Project2_OkamiEsports';
-import Project3_Tonkati from './pages/Projects/Project3_Tonkati';
-import Project4_GijonThrowdown from './pages/Projects/Project4_GijonThrowdown';
-import SampleProject from "./pages/Projects/SampleProject";
-import Archive2 from './pages/archive2/Archive';
-import Contact from './pages/Contact/Contact';
-import CustomCursor from './components/CustomCursor/CustomCursor';
-import FAQ from "./pages/FAQ/FAQ";
-import Navbar from "./components/navbar/Navbar";
-import ScrollToTop from "./components/ScrollToTop/ScrollToTop";
+import { useState, useEffect, Suspense, lazy } from "react";
 import { AnimatePresence } from "framer-motion";
-import { workListEN, workListES } from "./data/workList";
-import { LanguageProvider, LanguageContext } from './context/LanguageContext';
-import Cookies from './pages/About/Cookies';
-import LegalAdvice from './pages/About/LegalAdvice';
-import Privacy from './pages/About/Privacy';
-import { HelmetProvider } from 'react-helmet-async';
-import NotFound from './pages/NotFound';
-import { trail } from './utils/trail';
-import { projectHeroImages } from './utils/projectHeroImages';
+import { HelmetProvider } from "react-helmet-async";
 import { useCookies } from "react-cookie";
-import CookieConsent from './components/Cookie/CookieConsent';
+import Home from "./pages/Home/Home";
+import CustomCursor from "./components/CustomCursor/CustomCursor";
+import Navbar from "./components/navbar/Navbar";
+import CookieConsent from "./components/Cookie/CookieConsent";
+import { LanguageProvider } from "./context/LanguageContext";
+import ContentProvider from "./context/ContentProvider";
+import { useContent, useContentReady } from "./context/content-context";
+import { trail } from "./utils/trail";
 
-// Map of project components
-const PROJECT_COMPONENTS = {
-  "Project0_Altavoz": Project0_Altavoz,
-  "Project1_VisionFest": Project1_VisionFest,
-  "Project2_OkamiEsports": Project2_OkamiEsports,
-  "Project3_Tonkati": Project3_Tonkati,
-  "Project4_GijonThrowdown": Project4_GijonThrowdown,
+// Páginas que se cargan bajo demanda (solo Home va en la carga inicial).
+const importAbout = () => import("./pages/About/About");
+const importWork = () => import("./pages/Work/Projects");
+const importProject = () => import("./pages/Project/ProjectPage");
+const importContact = () => import("./pages/Contact/Contact");
+const importFAQ = () => import("./pages/FAQ/FAQ");
+const importCookies = () => import("./pages/About/Cookies");
+const importLegalAdvice = () => import("./pages/About/LegalAdvice");
+const importPrivacy = () => import("./pages/About/Privacy");
+const importNotFound = () => import("./pages/NotFound");
+
+const About = lazy(importAbout);
+const Work = lazy(importWork);
+const ProjectPage = lazy(importProject);
+const Contact = lazy(importContact);
+const FAQ = lazy(importFAQ);
+const Cookies = lazy(importCookies);
+const LegalAdvice = lazy(importLegalAdvice);
+const Privacy = lazy(importPrivacy);
+const NotFound = lazy(importNotFound);
+
+// Cubre la pantalla (mismo naranja que los bloques de la transición) mientras se descarga
+// el código de una página nueva, para que no haya saltos ni parpadeos entre páginas.
+const RouteCover = () => (
+  <div
+    style={{
+      position: "fixed",
+      inset: 0,
+      background: "rgba(255, 68, 0, 1)",
+      zIndex: 10000000,
+      pointerEvents: "none",
+    }}
+  />
+);
+
+const withCover = (element) => <Suspense fallback={<RouteCover />}>{element}</Suspense>;
+
+// Precarga en segundo plano el código de todas las páginas cuando el navegador está libre.
+const prefetchPages = () => {
+  [importAbout, importWork, importProject, importContact, importFAQ, importCookies, importLegalAdvice, importPrivacy, importNotFound].forEach(
+    (load) => load().catch(() => {})
+  );
 };
 
+// Pantalla de carga inicial: espera a las imágenes del trail y al contenido (mínimo 1 s).
+const MIN_PRELOADER_MS = 1000;
 
-
-// Preloader component
 const Preloader = ({ onLoaded }) => {
   const [progress, setProgress] = useState(0);
+  const [imagesDone, setImagesDone] = useState(false);
   const [loaded, setLoaded] = useState(false);
+  const contentReady = useContentReady();
 
   useEffect(() => {
-    // Get the work images to preload
-   /*  const workImages = [...workListEN, ...workListES].map(item => item.image); */
-    // Get the trail images to preload
-    const trailImages = trail.map(item => item.src);
-    // Get the project hero images to preload
-   /*  const heroImages = projectHeroImages; */
-    
-    // Combine all images to preload
-    const imagesToLoad = [...trailImages,];
-    const totalImages = imagesToLoad.length;
-    let loadedImages = 0;
-
-    // Show at least 1 second of preloader
-    const minDisplayTime = 1000;
+    const sources = trail.map((item) => item.src);
+    const total = sources.length;
+    let count = 0;
     const startTime = Date.now();
 
-    // Create image objects for each URL to preload them
-    imagesToLoad.forEach(src => {
+    const onOne = () => {
+      count += 1;
+      setProgress(Math.floor((count / total) * 100));
+      if (count === total) {
+        const wait = Math.max(0, MIN_PRELOADER_MS - (Date.now() - startTime));
+        setTimeout(() => setImagesDone(true), wait);
+      }
+    };
+
+    sources.forEach((src) => {
       const img = new Image();
-      img.onload = () => {
-        loadedImages++;
-        setProgress(Math.floor((loadedImages / totalImages) * 100));
-        
-        // Check if all images loaded and minimum time elapsed
-        if (loadedImages === totalImages) {
-          const elapsed = Date.now() - startTime;
-          if (elapsed >= minDisplayTime) {
-            setLoaded(true);
-            onLoaded();
-          } else {
-            setTimeout(() => {
-              setLoaded(true);
-              onLoaded();
-            }, minDisplayTime - elapsed);
-          }
-        }
-      };
-      
-      img.onerror = () => {
-        loadedImages++;
-        setProgress(Math.floor((loadedImages / totalImages) * 100));
-        
-        // Check if all images loaded (even with errors)
-        if (loadedImages === totalImages) {
-          const elapsed = Date.now() - startTime;
-          if (elapsed >= minDisplayTime) {
-            setLoaded(true);
-            onLoaded();
-          } else {
-            setTimeout(() => {
-              setLoaded(true);
-              onLoaded();
-            }, minDisplayTime - elapsed);
-          }
-        }
-      };
-      
+      img.onload = onOne;
+      img.onerror = onOne;
       img.src = src;
     });
-  }, [onLoaded]);
+  }, []);
+
+  useEffect(() => {
+    if (imagesDone && contentReady && !loaded) {
+      setLoaded(true);
+      onLoaded();
+    }
+  }, [imagesDone, contentReady, loaded, onLoaded]);
 
   return (
-    <div className={`preloader ${loaded ? 'fade-out' : ''}`}>
+    <div className={`preloader ${loaded ? "fade-out" : ""}`}>
       <div className="preloader-content">
         <div className="loader-text">Andy Corzo</div>
         <div className="progress-bar">
-          <div 
-            className="progress-inner" 
-            style={{ width: `${progress}%` }}
-          ></div>
+          <div className="progress-inner" style={{ width: `${progress}%` }}></div>
         </div>
         <div className="loading-text">{progress}%</div>
       </div>
@@ -124,88 +109,81 @@ const Preloader = ({ onLoaded }) => {
   );
 };
 
+// /project/:slug. Los enlaces antiguos con número (/project/2) redirigen a su slug.
+const ProjectRoute = () => {
+  const { slug } = useParams();
+  const { projects } = useContent();
+
+  if (/^\d+$/.test(slug)) {
+    const legacy = projects.find((p) => p.legacyId === Number(slug));
+    return <Navigate to={legacy ? `/project/${legacy.slug}` : "/work"} replace />;
+  }
+  if (!projects.some((p) => p.slug === slug)) {
+    return <Navigate to="/work" replace />;
+  }
+  return withCover(<ProjectPage />);
+};
+
 const App = () => {
   const location = useLocation();
   const [isLoading, setIsLoading] = useState(true);
   const [isMobile, setIsMobile] = useState(false);
-  const [cookies] = useCookies(['cookieConsent']);
+  const [cookies] = useCookies(["cookieConsent"]);
 
   useEffect(() => {
     const evaluatePointerCapabilities = () => {
-      const hasCoarsePointer = window.matchMedia && window.matchMedia('(pointer: coarse)').matches;
-      const lacksHover = window.matchMedia && window.matchMedia('(hover: none)').matches;
+      const hasCoarsePointer = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
+      const lacksHover = window.matchMedia && window.matchMedia("(hover: none)").matches;
       setIsMobile(hasCoarsePointer || lacksHover);
     };
     evaluatePointerCapabilities();
-    window.addEventListener('resize', evaluatePointerCapabilities);
-    return () => window.removeEventListener('resize', evaluatePointerCapabilities);
+    window.addEventListener("resize", evaluatePointerCapabilities);
+    return () => window.removeEventListener("resize", evaluatePointerCapabilities);
   }, []);
 
-  const handleLoaded = () => {
-    setIsLoading(false);
-  };
+  useEffect(() => {
+    if (isLoading) return undefined;
+    if ("requestIdleCallback" in window) {
+      const id = window.requestIdleCallback(prefetchPages, { timeout: 3000 });
+      return () => window.cancelIdleCallback(id);
+    }
+    const t = setTimeout(prefetchPages, 1500);
+    return () => clearTimeout(t);
+  }, [isLoading]);
 
   return (
     <HelmetProvider>
-    <LanguageProvider>
-      {isLoading ? (
-        <Preloader onLoaded={handleLoaded} />
-      ) : (
-        <>
-          {!isMobile && <CustomCursor />}
-          <ScrollToTop />
-          <Navbar />
-          <AnimatePresence mode="wait" initial={false}>
-            <Routes location={location} key={location.pathname}>
-              <Route path="/" element={<Home />} />
-              <Route path="/about" element={<About />} />
-              <Route path="/contact" element={<Contact />} />
-              <Route path="/faq" element={<FAQ />} />
-              <Route path="/work" element={<Projects />} />
-             {/*  <Route path="/archive" element={<Archive2 />} /> */}
-              <Route path="/project/:id" element={<ProjectRouter />} />
-              <Route path="/project/sample" element={<SampleProject />} />
-                <Route path="/cookies" element={<Cookies />} />
-                <Route path="/legal" element={<LegalAdvice />} />
-                <Route path="/privacy" element={<Privacy />} />
-                <Route path="*" element={<NotFound />} />
-            </Routes>
-          </AnimatePresence>
-          {!cookies.cookieConsent && <CookieConsent />}
-        </>
-      )}
-    </LanguageProvider>
+      <LanguageProvider>
+        <ContentProvider>
+          {isLoading ? (
+            <Preloader onLoaded={() => setIsLoading(false)} />
+          ) : (
+            <>
+              {!isMobile && <CustomCursor />}
+              <Navbar />
+              {/* El scroll vuelve arriba justo cuando la página vieja termina de salir:
+                  en ese instante la pantalla está tapada por los bloques y la nueva aún no se ha montado. */}
+              <AnimatePresence mode="wait" initial={false} onExitComplete={() => window.scrollTo(0, 0)}>
+                <Routes location={location} key={location.pathname}>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/about" element={withCover(<About />)} />
+                  <Route path="/contact" element={withCover(<Contact />)} />
+                  <Route path="/faq" element={withCover(<FAQ />)} />
+                  <Route path="/work" element={withCover(<Work />)} />
+                  <Route path="/project/:slug" element={<ProjectRoute />} />
+                  <Route path="/cookies" element={withCover(<Cookies />)} />
+                  <Route path="/legal" element={withCover(<LegalAdvice />)} />
+                  <Route path="/privacy" element={withCover(<Privacy />)} />
+                  <Route path="*" element={withCover(<NotFound />)} />
+                </Routes>
+              </AnimatePresence>
+              {!cookies.cookieConsent && <CookieConsent />}
+            </>
+          )}
+        </ContentProvider>
+      </LanguageProvider>
     </HelmetProvider>
   );
-};
-
-// Project Router component to handle dynamic project loading
-const ProjectRouter = () => {
-  const { id } = useParams();
-  const { language } = useContext(LanguageContext);
-  const workList = language === "EN" ? workListEN : workListES;
-
-  // Convert id to number and handle out-of-bounds IDs
-  const currentId = parseInt(id);
-  const maxId = workList.length; // Since we start from 0
-
-  // If id is out of bounds, redirect to project 0
-  if (isNaN(currentId) || currentId < 0 || currentId > maxId) {
-    return <Navigate to="/project/0" replace />;
-  }
-
-  const project = workList.find(p => p.id === currentId);
-  
-  if (!project) {
-    return <Navigate to="/project/0" replace />;
-  }
-
-  const ProjectComponent = PROJECT_COMPONENTS[project.component];
-  if (!ProjectComponent) {
-    return <Navigate to="/project/0" replace />;
-  }
-
-  return <ProjectComponent />;
 };
 
 export default App;

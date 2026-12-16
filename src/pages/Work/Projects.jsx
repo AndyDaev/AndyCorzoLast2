@@ -1,111 +1,16 @@
 import { useEffect, useState, useRef, useContext } from "react";
 import { Link } from "react-router-dom";
-import { ReactLenis, useLenis } from "lenis/react";
+import { ReactLenis } from "lenis/react";
 import AnimatedCopy from "../../components/AnimatedCopy/AnimatedCopy";
-import { IKContext, IKImage } from 'imagekitio-react';
 import gsap from "gsap";
-import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Transition from "../../components/Transition/Transition";
+import SmartImage from "../../components/SmartImage/SmartImage";
+import Seo from "../../components/Seo/Seo";
 import { LanguageContext } from "../../context/LanguageContext";
-import VideoPlaceholder from "../../components/VideoPlaceholder/VideoPlaceholder";
+import { useContent } from "../../context/content-context";
+import { pick, projectPath, toLang } from "../../lib/content";
 import "./Projects.css";
 import Footer from "../../components/Footer/Footer";
-
-// Separate static and animated versions of images/videos
-const ProjectImg1 = {
-  static: "https://ik.imagekit.io/andycorzowork/Home/Altavoz_Home.webp?updatedAt=1748350443241",
-  video: "/assets/Altavoz_PresentacionMarca (online-video-cutter.mp4"
-};
-const ProjectImg2 = {
-  static: "https://ik.imagekit.io/andycorzowork/Home/VisionFest_Home.webp?updatedAt=1748305666949",
-  video: "/assets/Vision/Animacion_Sonido.mp4"
-};
-const ProjectImg3 = {
-  static: "https://ik.imagekit.io/andycorzowork/Work/Okami_Work.png?updatedAt=1750491072397",
-  video: "/assets/Okami/1213_AndresLC_LogoFondoAnimado.mp4"
-};
-const ProjectImg4 = {
-  static: "https://ik.imagekit.io/andycorzowork/Work/Frame%2050.png?updatedAt=1750491733907",
-  video: "/assets/Tonkati/Comp 1.mp4"
-};
-const ProjectImg5 = {
-  static: "https://ik.imagekit.io/andycorzowork/Work/Frame%2051.png?updatedAt=1750491878366"
-};
-const ProjectImg6 = {
-  static: "https://ik.imagekit.io/andycorzowork/default-image.jpg?updatedAt=1746036225150",
-  gif: "https://ik.imagekit.io/andycorzowork/1697428676765.gif?updatedAt=1747161996892"
-};
-
-const projectsDataEN = [
-  {
-    id: 0,
-    name: "Altavoz - Theater and Creative Association",
-    category: ["BRAND DESIGN","MERCH"],
-    img: ProjectImg1,
-  },
-  {
-    id: 1,
-    name: "Vision Fest - Hyperpop Festival!",
-    category: ["BRAND DESIGN","MERCH"],
-    img: ProjectImg2,
-  },
-  {
-    id: 2,
-    name: "Okami Esports - Esports Club",
-    category: ["BRAND DESIGN","MERCH"],
-    img: ProjectImg3,
-  },
-  {
-    id: 3,
-    name: "Tonkati - Exotic Food - Mexican Restaurant",
-    category: ["BRAND DESIGN"],
-    img: ProjectImg4,
-  },
-  {
-    id: 4,
-    name: "Gijón Throwdown - Crossfit Competition",
-    category: ["BRAND DESIGN"],
-    img: ProjectImg5,
-  },
-];
-const projectsDataES = [
-  {
-    id: 0,
-    name: "Altavoz - Teatro y Asociación Creativa",
-    category: ["DISEÑO DE MARCA", "MERCH"],
-    img: ProjectImg1,
-  },
-  {
-    id: 1,
-    name: "Vision Fest - Festival Hyperpop!",
-    category: ["DISEÑO DE MARCA", "MERCH"],
-    img: ProjectImg2,
-  },
-  {
-    id: 2,
-    name: "Okami Esports - Club de Esports",
-    category: ["DISEÑO DE MARCA", "MERCH"],
-    img: ProjectImg3,
-  },
-  {
-    id: 3,
-    name: "Tonkati - Comida Exótica - Restaurante Mexicano",
-    category: ["DISEÑO DE MARCA"],
-    img: ProjectImg4,
-  },
-  {
-    id: 4,
-    name: "Gijón Throwdown - Competición de Crossfit",
-    category: ["DISEÑO DE MARCA"],
-    img: ProjectImg5,
-  },
-/*   {
-    id: 4,
-    name: "Gijón Throwdown - Competición de Crossfit",
-    category: ["EDITORIAL", "PACKAGING", "UI/UX", "3D", "MOTION GRAPHICS"],
-    img: ProjectImg5,
-  }, */
-];
 
 const ES = {
   title: "Proyectos"
@@ -117,15 +22,18 @@ const EN = {
 
 const Projects = () => {
   const containerRef = useRef(null);
-  const _lenis = useLenis(() => {});
   const [selectedCategory, setSelectedCategory] = useState("all");
   const { language } = useContext(LanguageContext);
-  const projectsData = language === "EN" ? projectsDataEN : projectsDataES;
+  const lang = toLang(language);
+  const { projects } = useContent();
+  const projectsData = projects.map((p) => ({
+    slug: p.slug,
+    name: pick(p.title, lang),
+    category: pick(p.categories, lang),
+    img: { static: p.workImage || p.cardImage, video: p.hoverVideo },
+  }));
   const langObj = language === "EN" ? EN : ES;
 
-  // ImageKit configuration with fallbacks
-  const imageKitPublicKey = import.meta.env.VITE_IMAGEKIT_PUBLIC_KEY || 'public_fWd6+RnXiyu4OLZt83KMQIfuBXs=';
-  const imageKitUrlEndpoint = (import.meta.env.VITE_IMAGEKIT_URL_ENDPOINT || 'https://ik.imagekit.io/andycorzowork').replace(/\/$/, '');
 
   // Helper function to normalize category to array format
   const getCategories = (item) => {
@@ -209,11 +117,16 @@ const Projects = () => {
   };
 
   return (
-    <IKContext
-      publicKey={imageKitPublicKey}
-      urlEndpoint={imageKitUrlEndpoint}
-      transformationPosition="path"
-    >
+    <>
+      <Seo
+        title={lang === "en" ? "Projects | Andy Corzo" : "Proyectos | Andy Corzo"}
+        description={
+          lang === "en"
+            ? "Branding, visual identity, web and motion graphics projects by Andy Corzo."
+            : "Proyectos de diseño de marca, identidad visual, web y motion graphics de Andy Corzo."
+        }
+        path="/work"
+      />
       <ReactLenis root>
         <div className="projects" ref={containerRef}>
           <div className="container">
@@ -247,41 +160,38 @@ const Projects = () => {
             {/* Projects Grid */}
             <div className="projects-grid">
               {filteredProjects.map((project, idx) => (
-                <div className="project-grid-item" key={project.id}>
+                <div className="project-grid-item" key={project.slug}>
                   <div className="project-item">
-                    <Link to={`/project/${project.id}`}>
-                      <div 
+                    <Link
+                      to={projectPath(project)}
+                      data-umami-event="proyecto_click"
+                      data-umami-event-project={project.slug}
+                      data-umami-event-from="work"
+                    >
+                      <div
                         className="projects-img"
                         onMouseEnter={handleMouseEnter}
                         onMouseLeave={handleMouseLeave}
                       >
-                        {/* Static image */}
-                        <IKImage
+                        {/* Imagen fija */}
+                        <SmartImage
                           src={project.img.static}
-                          transformation={[
-                            {
-                              height: 500,
-                              width: 800,
-                              quality: 80,
-                              format: "auto"
-                            }
-                          ]}
-                          lqip={{ active: true, quality: 20 }}
                           alt={project.name}
+                          width={1000}
+                          sizes="(max-width: 900px) 100vw, 50vw"
+                          priority={idx < 2}
                           className="static-img w-full h-full object-cover"
-                          loading={idx < 2 ? "eager" : "lazy"}
-                          decoding={idx < 2 ? "sync" : "async"}
                         />
-                        {/* Video preview */}
+                        {/* Vídeo al pasar el ratón: solo se descarga al hacer hover */}
                         {project.img.video && (
-                          <VideoPlaceholder
+                          <video
                             src={project.img.video}
+                            preload="none"
                             className="video-preview gif-img w-full h-full object-cover absolute top-0 left-0 opacity-0"
                             muted
                             loop
                             playsInline
-                            preload="auto"
-                            style={{ display: 'none' }}
+                            style={{ display: "none" }}
                           />
                         )}
                       </div>
@@ -303,7 +213,7 @@ const Projects = () => {
           <Footer inverted />
         </div>
       </ReactLenis>
-    </IKContext>
+    </>
   );
 };
 

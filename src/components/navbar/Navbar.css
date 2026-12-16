@@ -124,9 +124,6 @@
 }
 
 /* Hide the Archive link in the left nav group */
-.nav-links-left .nav-link:nth-child(3) {
-  display: none;
-}
 
 @media (max-width: 900px) {
   .navbar {
@@ -145,5 +142,17 @@
   .nav-links-right {
     width: 100%;
     justify-content: center;
+  }
+}
+
+/* Móvil: 4 enlaces (con Contacto) deben caber en una fila */
+@media (max-width: 480px) {
+  .nav-links-left {
+    gap: 0.35em;
+  }
+
+  .nav-links-left .nav-link a {
+    padding: 0.7em 0.8em;
+    font-size: 0.72rem;
   }
 }

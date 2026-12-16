@@ -8,7 +8,6 @@ import { LanguageContext } from "../../context/LanguageContext";
 const ES = {
   Home: "Inicio",
   Work: "Proyectos",
-  Archive: "Archivo",
   About: "Sobre mí",
   Contact: "Contacto",
   FAQ: "Preguntas frecuentes"
@@ -17,7 +16,6 @@ const ES = {
 const EN = {
   Home: "Home",
   Work: "Work",
-  Archive: "Archive",
   About: "About",
   Contact: "Contact",
   FAQ: "FAQ"
@@ -33,8 +31,8 @@ const Navbar = () => {
   const navLinks = [
     { key: "Home", url: "/" },
     { key: "Work", url: "/work" },
-    { key: "Archive", url: "/archive" },
     { key: "About", url: "/about" },
+    { key: "Contact", url: "/contact", event: "cta_contacto_nav" },
     {
       id: "contact",
       label: <FaEnvelope />,
@@ -98,7 +96,7 @@ const Navbar = () => {
               className="nav-link"
               key={index}
             >
-              <Link to={link.url}>
+              <Link to={link.url} data-umami-event={link.event || undefined}>
                 {langObj[link.key]}
               </Link>
             </div>
@@ -116,6 +114,9 @@ const Navbar = () => {
                 target={link.isEmail ? undefined : "_blank"}
                 rel="noopener noreferrer"
                 className={link.id === "contact" ? "contact-link" : ""}
+                aria-label={link.isEmail ? "Email" : "LinkedIn"}
+                data-umami-event={link.isEmail ? "email_click" : "red_social_click"}
+                data-umami-event-red={link.isEmail ? undefined : "linkedin"}
               >
                 {link.label}
               </a>

@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import Transition from "../../components/Transition/Transition";
 import { LanguageContext } from "../../context/LanguageContext";
 import "./Cookies.css";
-import { Helmet } from 'react-helmet-async';
+import Seo from "../../components/Seo/Seo";
 
 const ES = {
   title: "POLÍTICA DE PRIVACIDAD",
@@ -147,16 +147,7 @@ const Privacy = () => {
 
   return (
     <ReactLenis root className="bg-white" key={language}>
-      <Helmet>
-        <title>{langObj.title}</title>
-        <meta name="description" content={language === 'EN' ? 'Privacy policy for andycorzo.com. Learn how we protect your data.' : 'Política de privacidad de andycorzo.com. Aprende cómo protegemos tus datos.'} />
-        <meta property="og:title" content={langObj.title} />
-        <meta property="og:description" content={language === 'EN' ? 'Privacy policy for andycorzo.com.' : 'Política de privacidad de andycorzo.com.'} />
-        <meta property="og:image" content="/public/site-icon.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={`https://andycorzo.com/privacy`} />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Helmet>
+      <Seo title={`${langObj.title} | Andy Corzo`} description={language === 'EN' ? 'Privacy policy for andycorzo.com. Learn how we protect your data.' : 'Política de privacidad de andycorzo.com. Aprende cómo protegemos tus datos.'} path="/privacy" />
       <div className="page about mt-4">
         <div className="cookies-policy-container">
           <AnimatedCopy animateOnScroll={true} tag="h1" className="about-title mt-4">

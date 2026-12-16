@@ -16,8 +16,40 @@
 }
 
 .contact-form input,
-.contact-form textarea {
+.contact-form textarea,
+.contact-form select {
   background-color: var(--fg200);
+}
+
+/* Selectores "Tipo de proyecto" y "Presupuesto" con el mismo estilo que los campos de texto */
+.contact-form select {
+  width: 100%;
+  padding: 1em;
+  border: none;
+  outline: none;
+  border-radius: 0.5rem;
+  color: var(--primary);
+  font-family: "Montserrat", sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  -webkit-font-smoothing: antialiased;
+  appearance: none;
+  background-image: linear-gradient(45deg, transparent 50%, currentColor 50%), linear-gradient(135deg, currentColor 50%, transparent 50%);
+  background-position: calc(100% - 1.4em) 50%, calc(100% - 1em) 50%;
+  background-size: 0.4em 0.4em, 0.4em 0.4em;
+  background-repeat: no-repeat;
+  cursor: pointer;
+}
+
+.form-item-split {
+  display: flex;
+  gap: 1em;
+}
+
+@media (max-width: 900px) {
+  .form-item-split {
+    flex-direction: column;
+  }
 }
 
 .contact-form .btn {

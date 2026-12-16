@@ -17,7 +17,7 @@ const ES = {
   footerFAQ: "Preguntas frecuentes",
   footerHeader: "Andy",
   footerFooter: "Corzo",
-  footerCopyright: "© 2025 Andy Corzo",
+  footerCopyright: `© ${new Date().getFullYear()} Andy Corzo`,
   footerCreated: "Creado por AndyCorzo"
 };
 
@@ -34,7 +34,7 @@ const EN = {
   footerFAQ: "FAQ",
   footerHeader: "Andy",
   footerFooter: "Corzo",
-  footerCopyright: "© 2025 Andy Corzo",
+  footerCopyright: `© ${new Date().getFullYear()} Andy Corzo`,
   footerCreated: "Created by AndyCorzo"
 };
 
@@ -70,7 +70,9 @@ const Footer = ({ inverted = false }) => {
           <div className="footer-contact">
             <h3 className="primary">
               {langObj.primary} <br />
-              {langObj.mail}
+              <a href={`mailto:${langObj.mail}`} data-umami-event="email_click" style={{ color: "inherit" }}>
+                {langObj.mail}
+              </a>
             </h3>
 
             <p className="secondary">

@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import Transition from "../../components/Transition/Transition";
 import "./Cookies.css";
 import { LanguageContext } from "../../context/LanguageContext";
-import { Helmet } from 'react-helmet-async';
+import Seo from "../../components/Seo/Seo";
 
 const ES = {
   title: "AVISO LEGAL – andycorzo.com",
@@ -89,16 +89,7 @@ const LegalAdvice = () => {
 
   return (
     <ReactLenis root className="bg-white" key={language}>
-      <Helmet>
-        <title>{langObj.title}</title>
-        <meta name="description" content={language === 'EN' ? 'Legal notice for andycorzo.com. Terms and conditions for use of the website.' : 'Aviso legal de andycorzo.com. Condiciones de uso del sitio web.'} />
-        <meta property="og:title" content={langObj.title} />
-        <meta property="og:description" content={language === 'EN' ? 'Legal notice for andycorzo.com.' : 'Aviso legal de andycorzo.com.'} />
-        <meta property="og:image" content="/public/site-icon.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={`https://andycorzo.com/legal`} />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Helmet>
+      <Seo title={`${langObj.title} | Andy Corzo`} description={language === 'EN' ? 'Legal notice for andycorzo.com. Terms and conditions for use of the website.' : 'Aviso legal de andycorzo.com. Condiciones de uso del sitio web.'} path="/legal" />
       <div className="page about mt-4">
         <div className="cookies-policy-container">
           <AnimatedCopy animateOnScroll={true} tag="h1" className="about-title mt-4">

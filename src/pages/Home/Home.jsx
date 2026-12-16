@@ -1,12 +1,9 @@
-import { workListEN, workListES } from "../../data/workList";
 import React, { useEffect, useRef, useState, useContext } from "react";
 import { Link } from "react-router-dom";
 import "./Home.css";
-import "tailwindcss";
-import { IKImage, IKContext, IKUpload } from 'imagekitio-react';
 import AnimatedCopy from "../../components/AnimatedCopy/AnimatedCopy";
-import Reviews from "../../components/Reviews/Reviews";
 import ContactForm from "../../components/ContactForm/ContactForm";
+import Reviews from "../../components/Reviews/Reviews";
 import Footer from "../../components/Footer/Footer";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -14,27 +11,22 @@ import ReactLenis from "lenis/react";
 import { useLenis } from "lenis/react";
 import Transition from "../../components/Transition/Transition";
 import Trail from "../../components/Trail/Trail";
+import SmartImage from "../../components/SmartImage/SmartImage";
+import Seo from "../../components/Seo/Seo";
 import { LanguageContext } from "../../context/LanguageContext";
-import { Helmet } from 'react-helmet-async';
+import { useContent } from "../../context/content-context";
+import { pick, projectPath, toLang } from "../../lib/content";
 
 gsap.registerPlugin(ScrollTrigger);
 
 const ES = {
   projects: "Mis proyectos",
-  hobbies: "Hobbies",
-  branding: "Diseño de Marca",
-  ux: "Diseño de Interfaz de Usuario",
-  motionGraphics: "Gráficos de Movimiento",
-  threeDDesign: "Diseño 3D",
+  seeMore: "Ver más",
 };
 
 const EN = {
   projects: "My Projects",
-  hobbies: "Hobbies",
-  branding: "Branding",
-  ux: "UI/UX",
-  motionGraphics: "Motion Graphics",
-  threeDDesign: "3D Design",
+  seeMore: "See more",
 };
 
 const Home = () => {
@@ -46,11 +38,10 @@ const Home = () => {
   const lenis = useLenis();
   const { language } = useContext(LanguageContext);
   const langObj = language === "EN" ? EN : ES;
-  const workItems = language === "EN" ? workListEN : workListES;
+  const lang = toLang(language);
+  const { projects: workItems, settings, testimonials = [] } = useContent();
+  const reviews = testimonials.map((r) => ({ copy: pick(r.copy, lang), author: r.role ? `${r.author}, ${r.role}` : r.author, image: r.image }));
 
-  // ImageKit configuration with fallbacks
-  const imageKitPublicKey = import.meta.env.VITE_IMAGEKIT_PUBLIC_KEY || 'public_fWd6+RnXiyu4OLZt83KMQIfuBXs=';
-  const imageKitUrlEndpoint = (import.meta.env.VITE_IMAGEKIT_URL_ENDPOINT || 'https://ik.imagekit.io/andycorzowork').replace(/\/$/, '');
 
   useEffect(() => {
     const handleResize = () => {
@@ -184,25 +175,18 @@ const Home = () => {
   };
 
   return (
-    <IKContext
-      publicKey={imageKitPublicKey}
-      urlEndpoint={imageKitUrlEndpoint}
-      transformationPosition="path"
-    >
-      <Helmet>
-        <title>{language === 'EN' ? 'Andy Corzo – Creative Portfolio' : 'Andy Corzo – Portafolio Creativo'}</title>
-        <meta name="description" content={language === 'EN' ? 'Portfolio of Andy Corzo, creative designer. Branding, UI/UX, motion graphics, and more.' : 'Portafolio de Andy Corzo, diseñador creativo. Branding, UI/UX, motion graphics y más.'} />
-        <meta property="og:title" content={language === 'EN' ? 'Andy Corzo – Creative Portfolio' : 'Andy Corzo – Portafolio Creativo'} />
-        <meta property="og:description" content={language === 'EN' ? 'Portfolio of Andy Corzo, creative designer.' : 'Portafolio de Andy Corzo, diseñador creativo.'} />
-        <meta property="og:image" content="/public/site-icon.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://andycorzo.com/" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Helmet>
+    <>
+      <Seo path="/" />
       <ReactLenis root>
         <div className="page home bg-white">
           <section className="hero bg-[#121212]">
             <div className="hero-img"></div>
+            {settings?.available && (
+              <p className="hero-availability">
+                <span className="hero-availability-dot" aria-hidden="true"></span>
+                {pick(settings.availableText, lang)}
+              </p>
+            )}
             <div className="hero-header">
               <AnimatedCopy tag="h1" animateOnScroll={false} delay={0.7}>
                 Andy
@@ -223,72 +207,61 @@ const Home = () => {
           <section ref={homeWorkRef} className="home-work">
             {/* Top bar aligned with grid */}
             <div className="home-work-bar">
-              <Link to="/work" className="btn">
-                {language === "EN" ? "See more" : "Ver más"}
+              <Link to="/work" className="btn" data-umami-event="cta_ver_mas_home">
+                {langObj.seeMore}
               </Link>
             </div>
             {/* Projects Grid */}
             <div className="home-work-grid">
               {workItems.map((work, index) => (
                 <Link
-                  to={work.route}
-                  key={work.id}
+                  to={projectPath(work)}
+                  key={work.slug}
                   className="home-work-item"
+                  data-umami-event="proyecto_click"
+                  data-umami-event-project={work.slug}
+                  data-umami-event-from="home"
                 >
-                  <p className="primary sm">{`${String(index + 1).padStart(
-                    2,
-                    "0"
-                  )} - ${String(workItems.length).padStart(2, "0")}`}</p>
+                  <p className="primary sm">{`${String(index + 1).padStart(2, "0")} - ${String(workItems.length).padStart(2, "0")}`}</p>
                   <div className="work-item-img">
-                    <IKImage
-                      src={work.image}
-                      transformation={[
-                        {
-                          height: 500,
-                          width: 800,
-                          quality: 80,
-                          format: "auto"
-                        }
-                      ]}  
-                      lqip={{ active: true, quality: 20 }}
-                      alt={work.title}
+                    <SmartImage
+                      src={work.cardImage}
+                      alt={pick(work.title, lang)}
+                      width={1000}
+                      sizes="(max-width: 900px) 100vw, 50vw"
                       className="w-full h-full object-cover"
                     />
                   </div>
-                  <div className="font-bold text-lg">{work.title}</div>
-                  <div className="projects-text">
-                    {Array.isArray(work.category) 
-                      ? work.category.join(" • ") 
-                      : work.category}
-                  </div>
+                  <div className="font-bold text-lg">{pick(work.title, lang)}</div>
+                  <div className="projects-text">{pick(work.categories, lang).join(" • ")}</div>
                 </Link>
               ))}
             </div>
           </section>
 
 
-          <section className="hobbies">
-            <div className="hobby">
-              <AnimatedCopy tag="h4" animateOnScroll={true}>
-                {langObj.branding}
-              </AnimatedCopy>
+          <section className="home-services" aria-labelledby="services-title">
+            <div className="home-services-header">
+              <h4 id="services-title">{pick(settings?.servicesTitle, lang)}</h4>
+              <Link to="/contact" className="btn" data-umami-event="cta_presupuesto_servicios">
+                {pick(settings?.servicesCta, lang)}
+              </Link>
             </div>
-            <div className="hobby">
-              <AnimatedCopy tag="h4" animateOnScroll={true}>
-                {langObj.ux}
-              </AnimatedCopy>
-            </div>
-            <div className="hobby">
-              <AnimatedCopy tag="h4" animateOnScroll={true}>
-                {langObj.motionGraphics}
-              </AnimatedCopy>
-            </div>
-            <div className="hobby">
-              <AnimatedCopy tag="h4" animateOnScroll={true}>
-                {langObj.threeDDesign}
-              </AnimatedCopy>
+            <div className="hobbies">
+              {(settings?.services || []).map((service, i) => (
+                <div className="hobby" key={i}>
+                  <div className="hobby-content">
+                    <AnimatedCopy tag="h4" animateOnScroll={true}>
+                      {pick(service.title, lang)}
+                    </AnimatedCopy>
+                    {pick(service.description, lang) && <p className="hobby-description">{pick(service.description, lang)}</p>}
+                  </div>
+                </div>
+              ))}
             </div>
           </section>
+
+          <Reviews reviews={reviews} />
 
           <ContactForm />
           <Footer />
@@ -316,7 +289,7 @@ const Home = () => {
           </button>
         </div>
       </ReactLenis>
-    </IKContext>
+    </>
   );
 };
 

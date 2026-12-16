@@ -5,7 +5,7 @@ import ReactLenis from "lenis/react";
 import Transition from "../../components/Transition/Transition";
 import { LanguageContext } from "../../context/LanguageContext";
 import "./Cookies.css";
-import { Helmet } from 'react-helmet-async';
+import Seo from "../../components/Seo/Seo";
 
 const ES = {
   title: "Política de Cookies",
@@ -51,6 +51,9 @@ A continuación, le informamos sobre las cookies de terceros que pueden aparecer
   <li><b>stripe_mid:</b> Esta cookie puede ser establecida por servicios de terceros relacionados con Stripe. Se utiliza para prevención de fraude y seguridad. Esta cookie puede aparecer incluso si nuestro sitio web no utiliza directamente los servicios de Stripe, ya que puede ser establecida por extensiones del navegador u otros servicios externos. Para más información, puede consultar la <a href='https://stripe.com/privacy' target='_blank' rel='noopener noreferrer'>Política de Privacidad de Stripe</a>.</li>
 </ul>
 
+<span style='text-transform:uppercase'>Estadísticas de visitas sin cookies</span><br/>
+Para conocer cuántas personas visitan la web y qué secciones o botones se usan, utilizamos <a href='https://umami.is/privacy' target='_blank' rel='noopener noreferrer'>Umami</a>, una herramienta de analítica que no instala cookies ni almacena datos personales. Los datos se recogen de forma agregada y anónima (página visitada, país, tipo de dispositivo y navegador) y no permiten identificarle ni seguirle entre sitios web.<br/><br/>
+
 Esta política de cookies podrá ser modificada en función de exigencias legislativas, reglamentarias, o con la finalidad de adaptarla a las instrucciones dictadas por la Agencia Española de Protección de Datos, por lo que se aconseja a los usuarios que la revisen periódicamente.<br/><br/>
 
 Cuando se produzcan cambios significativos en esta política de cookies, se comunicarán a los usuarios bien mediante la web o a través de correo electrónico a los usuarios registrados.`
@@ -89,6 +92,9 @@ Below is information about third-party cookies that may appear in your browser w
   <li><b>stripe_mid:</b> This cookie may be set by third-party services related to Stripe. It is used for fraud prevention and security purposes. This cookie may appear even if our website does not directly use Stripe services, as it can be set by browser extensions or other external services. For more information, please refer to <a href='https://stripe.com/privacy' target='_blank' rel='noopener noreferrer'>Stripe's Privacy Policy</a>.</li>
 </ul>
 
+<span style='text-transform:uppercase'>Cookie-free visit statistics</span><br/>
+To understand how many people visit the website and which sections or buttons are used, we use <a href='https://umami.is/privacy' target='_blank' rel='noopener noreferrer'>Umami</a>, an analytics tool that does not set cookies or store personal data. Data is collected in aggregate and anonymously (page visited, country, device type and browser) and cannot be used to identify you or track you across websites.<br/><br/>
+
 This Cookie Policy may be updated due to legislative or regulatory changes, or in order to adapt to the instructions issued by the Spanish Data Protection Agency. Therefore, users are advised to review it periodically.<br/><br/>
 When significant changes are made to this Cookie Policy, users will be notified either via the website or by email (if registered).`
 };
@@ -99,16 +105,7 @@ const Cookies = () => {
 
   return (
     <ReactLenis root className="bg-white" key={language}>
-      <Helmet>
-        <title>{langObj.title}</title>
-        <meta name="description" content={language === 'EN' ? 'Cookie policy for andycorzo.com. Learn how we use cookies to improve your experience.' : 'Política de cookies de andycorzo.com. Aprende cómo usamos cookies para mejorar tu experiencia.'} />
-        <meta property="og:title" content={langObj.title} />
-        <meta property="og:description" content={language === 'EN' ? 'Cookie policy for andycorzo.com.' : 'Política de cookies de andycorzo.com.'} />
-        <meta property="og:image" content="/public/site-icon.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content={`https://andycorzo.com/cookies`} />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Helmet>
+      <Seo title={`${langObj.title} | Andy Corzo`} description={language === 'EN' ? 'Cookie policy for andycorzo.com.' : 'Política de cookies de andycorzo.com.'} path="/cookies" />
       <div className="page about mt-4">
         <div className="cookies-policy-container">
           <AnimatedCopy animateOnScroll={true} tag="h1" className="about-title mt-4">

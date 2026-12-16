@@ -1,5 +1,7 @@
-import { faqItems } from "../../data/faqs.js";
-import React, { useState, useRef, useEffect } from "react";
+import React, { useState, useRef, useEffect, useContext } from "react";
+import { LanguageContext } from "../../context/LanguageContext";
+import { useContent } from "../../context/content-context";
+import { pick, toLang } from "../../lib/content";
 import "./FAQContainer.css";
 import AnimatedCopy from "../AnimatedCopy/AnimatedCopy.jsx";
 import { ArrowRight } from "lucide-react";
@@ -10,6 +12,9 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
   const iconRefs = useRef([]);
   const contentRefs = useRef([]);
   const faqItemsRef = useRef([]);
+  const { language } = useContext(LanguageContext);
+  const lang = toLang(language);
+  const faqItems = useContent().faqs || [];
 
   useEffect(() => {
     iconRefs.current = iconRefs.current.slice(0, faqItems.length);
@@ -31,6 +36,7 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
         delay: 1.25,
       }
     );
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   const toggleFAQ = (index) => {
@@ -79,7 +85,15 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
         {title && (
           <div className="faq-title">
             <AnimatedCopy tag="h2" animateOnScroll={false} delay={1}>
-              Frequently <br /> Asked Questions
+              {lang === "en" ? (
+                <>
+                  Frequently <br /> Asked Questions
+                </>
+              ) : (
+                <>
+                  Preguntas <br /> Frecuentes
+                </>
+              )}
             </AnimatedCopy>
           </div>
         )}
@@ -92,7 +106,7 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
               ref={(el) => (faqItemsRef.current[index] = el)}
             >
               <div className="faq-question" onClick={() => toggleFAQ(index)}>
-                <h3>{item.question}</h3>
+                <h3>{pick(item.question, lang)}</h3>
                 <span
                   className="faq-icon"
                   ref={(el) => (iconRefs.current[index] = el)}
@@ -105,7 +119,7 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
                 ref={(el) => (contentRefs.current[index] = el)}
                 style={{ height: 0, opacity: 0, overflow: "hidden" }}
               >
-                <p>{item.answer}</p>
+                <p>{pick(item.answer, lang)}</p>
               </div>
             </div>
           ))}

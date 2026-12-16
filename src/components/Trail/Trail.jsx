@@ -44,6 +44,8 @@ const Trail = () => {
   useEffect(() => {
     const container = trailContainerRef.current;
     if (!container) return;
+    // Respeta "reducir movimiento" del sistema: sin estela de imágenes
+    if (window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) return;
 
     const config = {
       imageCount: 21,

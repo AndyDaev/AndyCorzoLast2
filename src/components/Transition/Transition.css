@@ -31,6 +31,8 @@
   margin: 0;
   min-width: calc(100% / 13);
   transform-origin: top;
+  /* Solapa 1px con los vecinos para eliminar las costuras de sub-píxel entre bloques */
+  box-shadow: 0 0 0 1px rgba(255, 68, 0, 1);
 }
 
 .transition-in .block {

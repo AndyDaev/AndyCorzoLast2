@@ -1,4 +1,3 @@
-import reviews from "../../data/reviews";
 import React, { useState, useEffect, useRef } from "react";
 import "./Reviews.css";
 
@@ -7,7 +6,8 @@ import gsap from "gsap";
 
 import { BiSolidQuoteLeft } from "react-icons/bi";
 
-const Reviews = () => {
+// Testimonios reales: se pasan desde el panel ({ copy, author, image }). Sin testimonios no se muestra nada.
+const Reviews = ({ reviews = [] }) => {
   const [activeReview, setActiveReview] = useState(0);
   const reviewsContainerRef = useRef(null);
   const initialRenderRef = useRef(true);
@@ -130,6 +130,8 @@ const Reviews = () => {
       setActiveReview(index);
     }
   };
+
+  if (reviews.length === 0) return null;
 
   return (
     <section className="reviews" ref={reviewsContainerRef}>

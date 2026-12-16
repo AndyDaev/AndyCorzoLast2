@@ -5,9 +5,9 @@ import ContactForm from "../../components/ContactForm/ContactForm";
 import Footer from "../../components/Footer/Footer";
 import ReactLenis from "lenis/react";
 import Transition from "../../components/Transition/Transition";
-import { IKImage, IKContext } from 'imagekitio-react';
+import SmartImage from "../../components/SmartImage/SmartImage";
 import { LanguageContext } from "../../context/LanguageContext";
-import { Helmet } from 'react-helmet-async';
+import Seo from "../../components/Seo/Seo";
 
 const ES = {
   animatedCopy: "Holaa!!",
@@ -28,8 +28,6 @@ const EN = {
 const About = () => {
   const { language } = useContext(LanguageContext);
   const langObj = language === "EN" ? EN : ES;
-  const imagekitUrl = import.meta.env.VITE_IMAGEKIT_URL_ENDPOINT;
-  const imagekitPublicKey = import.meta.env.VITE_IMAGEKIT_PUBLIC_KEY;
 
   const socialLinks = [
     {
@@ -51,50 +49,20 @@ const About = () => {
 
   return (
     <>
-      <Helmet>
-        <title>{language === 'EN' ? 'About – Andy Corzo' : 'Sobre mí – Andy Corzo'}</title>
-        <meta name="description" content={language === 'EN' ? 'Learn more about Andy Corzo, creative designer and his professional background.' : 'Conoce más sobre Andy Corzo, diseñador creativo y su trayectoria profesional.'} />
-        <meta property="og:title" content={language === 'EN' ? 'About – Andy Corzo' : 'Sobre mí – Andy Corzo'} />
-        <meta property="og:description" content={language === 'EN' ? 'Learn more about Andy Corzo, creative designer.' : 'Conoce más sobre Andy Corzo, diseñador creativo.'} />
-        <meta property="og:image" content="/public/site-icon.png" />
-        <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://andycorzo.com/about" />
-        <meta name="twitter:card" content="summary_large_image" />
-      </Helmet>
+      <Seo title={language === 'EN' ? 'About me | Andy Corzo' : 'Sobre mí | Andy Corzo'} description={language === 'EN' ? 'Andy Corzo, graphic and creative designer based in Gijón, Asturias. Branding, visual identity and motion graphics.' : 'Andy Corzo, diseñador gráfico y creativo en Gijón, Asturias. Diseño de marca, identidad visual y motion graphics.'} path="/about" />
       <ReactLenis root className="bg-white">
         <div className="page about mt-4">
           <section className="about-single">
             <div className="about-single-content">
               <div className="about-single-image">
-                {imagekitUrl ? (
-                  <IKContext
-                    publicKey={imagekitPublicKey}
-                    urlEndpoint={imagekitUrl}
-                    transformationPosition="path"
-                  >
-                    <IKImage
-                      src="https://ik.imagekit.io/andycorzowork/About/Foto_Andy.jpg?updatedAt=1747152753220"
-                      transformation={[
-                        {
-                          height: 800,
-                          width: 500,
-                          quality: 100,
-                          format: "auto"
-                        }
-                      ]}
-                      lqip={{ active: true, quality: 20 }}
-                      alt="About hero"
-                      className="w-full h-full object-cover"
-                    />
-                  </IKContext>
-                ) : (
-                  <img
-                    src="/about/Foto_Andy.jpg"
-                    alt="About hero"
-                    className="w-full h-full object-cover"
-                    loading="lazy"
-                  />
-                )}
+                <SmartImage
+                  src="https://ik.imagekit.io/andycorzowork/About/Foto_Andy.jpg?updatedAt=1747152753220"
+                  alt={language === "EN" ? "Portrait of Andy Corzo, graphic designer" : "Retrato de Andy Corzo, diseñador gráfico"}
+                  width={900}
+                  sizes="(max-width: 900px) 100vw, 40vw"
+                  priority
+                  className="w-full h-full object-cover"
+                />
               </div>
               <div className="about-single-text text-transform: none">
                 <AnimatedCopy animateOnScroll={true} tag="h1" className="about-title mt-4">
@@ -117,6 +85,8 @@ const About = () => {
                       target="_blank"
                       rel="noopener noreferrer"
                       className="social-link-card"
+                      data-umami-event="red_social_click"
+                      data-umami-event-red={link.name.toLowerCase()}
                     >
                       <span className="social-icon">{link.icon}</span>
                       <span className="social-name">{link.name}</span>

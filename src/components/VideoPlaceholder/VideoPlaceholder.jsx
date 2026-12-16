@@ -9,6 +9,8 @@ const VideoPlaceholder = ({
   muted = true, 
   playsInline = true, 
   poster = undefined,
+  preload = 'metadata',
+  lazy = false, // true: no descarga el vídeo hasta que está cerca de la pantalla
   onLoad,
   onError,
   ...props 
@@ -16,6 +18,27 @@ const VideoPlaceholder = ({
   const [isLoading, setIsLoading] = useState(true);
   const [hasError, setHasError] = useState(false);
   const videoRef = useRef(null);
+  const [inView, setInView] = useState(!lazy);
+
+  useEffect(() => {
+    if (!lazy) return undefined;
+    const video = videoRef.current;
+    if (!video || !('IntersectionObserver' in window)) {
+      setInView(true);
+      return undefined;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setInView(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: '600px 0px' }
+    );
+    io.observe(video);
+    return () => io.disconnect();
+  }, [lazy]);
 
   useEffect(() => {
     const video = videoRef.current;
@@ -64,12 +87,13 @@ const VideoPlaceholder = ({
 
       <video
         ref={videoRef}
-        src={src}
+        src={inView ? src : undefined}
         autoPlay={autoPlay}
         loop={loop}
         muted={muted}
         playsInline={playsInline}
         poster={poster}
+        preload={inView ? preload : 'none'}
         className={`video-element ${isLoading ? 'loading' : ''} ${hasError ? 'error' : ''}`}
         {...props}
       />

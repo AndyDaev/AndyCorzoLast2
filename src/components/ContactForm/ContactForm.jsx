@@ -8,27 +8,41 @@ import { LanguageContext } from "../../context/LanguageContext";
 const ES = {
   primary: "Vamos a crear juntos",
   secondary: "Escena — 07",
-  copyright: "© 2025",
+  copyright: `© ${new Date().getFullYear()}`,
   header: "Háblame",
   message: "¿Tienes un diseño o una historia en mente? Hagamos que se haga realidad. Me encantaría saber lo que estás trabajando y explorar cómo podemos trabajar juntos.",
   available: "Disponible",
   send: "Enviar mensaje",
   namePlaceholder: "Nombre",
   emailPlaceholder: "Correo electrónico",
-  messagePlaceholder: "Mensaje"
+  messagePlaceholder: "Mensaje",
+  projectTypeLabel: "Tipo de proyecto",
+  projectTypes: ["Diseño de marca", "Web", "Motion graphics", "Otro"],
+  budgetLabel: "Presupuesto (opcional)",
+  budgets: ["Menos de 500 €", "500 – 1.500 €", "1.500 – 3.000 €", "Más de 3.000 €", "Aún no lo sé"],
+  sending: "Enviando...",
+  success: "¡Mensaje enviado! Te responderé pronto.",
+  error: "No se pudo enviar. Inténtalo de nuevo o escríbeme a andycorzowork@gmail.com."
 }
 
 const EN = {
   primary: "Let's create together",
   secondary: "Scene — 07",
-  copyright: "© 2025",
+  copyright: `© ${new Date().getFullYear()}`,
   header: "Start a Conversation",
   message: "Have a design or story in mind? Let's bring it to life. I'd love to hear what you're working on and explore how we can work together.",
   available: "Available for Work",
   send: "Send Message",
   namePlaceholder: "Name",
   emailPlaceholder: "Email",
-  messagePlaceholder: "Message"
+  messagePlaceholder: "Message",
+  projectTypeLabel: "Project type",
+  projectTypes: ["Branding", "Web", "Motion graphics", "Other"],
+  budgetLabel: "Budget (optional)",
+  budgets: ["Under €500", "€500 – €1,500", "€1,500 – €3,000", "Over €3,000", "Not sure yet"],
+  sending: "Sending...",
+  success: "Message sent! I'll get back to you soon.",
+  error: "Couldn't send it. Please try again or email andycorzowork@gmail.com."
 }
 
 const ContactForm = () => {
@@ -36,6 +50,8 @@ const ContactForm = () => {
   const [formData, setFormData] = useState({
     user_name: "",
     user_email: "",
+    project_type: "",
+    budget: "",
     message: ""
   });
 
@@ -65,7 +81,9 @@ const ContactForm = () => {
 
       if (result.text === 'OK') {
         setStatus("success");
-        setFormData({ user_name: "", user_email: "", message: "" });
+        // Conversión para la analítica (Umami): formulario enviado y de qué tipo de proyecto
+        window.umami?.track("formulario_enviado", { tipo: formData.project_type || "sin_tipo", presupuesto: formData.budget || "sin_presupuesto" });
+        setFormData({ user_name: "", user_email: "", project_type: "", budget: "", message: "" });
         
         // Reset form after 3 seconds
         setTimeout(() => {
@@ -112,8 +130,8 @@ const ContactForm = () => {
           <div className="contact-form-availability">
             <p className="primary sm">{langObj.available}</p>
             <p className={`primary sm status-message ${status}`}>
-              {status === "success" && "Message sent successfully!"}
-              {status === "error" && "Error sending message. Please try again."}
+              {status === "success" && langObj.success}
+              {status === "error" && langObj.error}
             </p>
           </div>
         </div>
@@ -141,6 +159,31 @@ const ContactForm = () => {
             />
           </div>
 
+          <div className="form-item form-item-split">
+            <select
+              name="project_type"
+              aria-label={langObj.projectTypeLabel}
+              value={formData.project_type}
+              onChange={handleChange}
+            >
+              <option value="">{langObj.projectTypeLabel}</option>
+              {langObj.projectTypes.map((t) => (
+                <option key={t} value={t}>{t}</option>
+              ))}
+            </select>
+            <select
+              name="budget"
+              aria-label={langObj.budgetLabel}
+              value={formData.budget}
+              onChange={handleChange}
+            >
+              <option value="">{langObj.budgetLabel}</option>
+              {langObj.budgets.map((b) => (
+                <option key={b} value={b}>{b}</option>
+              ))}
+            </select>
+          </div>
+
           <div className="form-item">
             <textarea
               name="message"
@@ -158,7 +201,7 @@ const ContactForm = () => {
               type="submit"
               disabled={status === "sending"}
             >
-              {status === "sending" ? "Sending..." : langObj.send}
+              {status === "sending" ? langObj.sending : langObj.send}
             </button>
           </div>
         </form>

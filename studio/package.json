@@ -1,0 +1,23 @@
+{
+  "name": "andy-corzo-studio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Panel de edición (Sanity Studio) de andycorzo.com",
+  "type": "module",
+  "scripts": {
+    "dev": "sanity dev",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "migrate": "node ../scripts/migrate-to-sanity.mjs"
+  },
+  "engines": {
+    "node": ">=22.21"
+  },
+  "dependencies": {
+    "@sanity/vision": "^7.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0"
+  }
+}

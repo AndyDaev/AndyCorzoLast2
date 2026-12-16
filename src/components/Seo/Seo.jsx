@@ -5,7 +5,7 @@ import { useContent } from "../../context/content-context";
 import { pick, toLang } from "../../lib/content";
 import { buildSocialImage } from "../../lib/images";
 
-export const SITE_URL = "https://andycorzo.com";
+export const SITE_URL = "https://www.andycorzo.com";
 
 /**
  * Título, descripción y vista previa al compartir (Open Graph / Twitter) de cada página.

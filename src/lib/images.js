@@ -44,7 +44,7 @@ export const buildPlaceholderUrl = (src) =>
   isOptimizable(src) ? buildImageUrl(src, { width: 40, quality: 30, blur: true }) : undefined;
 
 // Imagen para compartir en redes (Open Graph): 1200×630 recortada al centro de interés, en JPG.
-export const buildSocialImage = (src, siteUrl = "https://andycorzo.com") => {
+export const buildSocialImage = (src, siteUrl = "https://www.andycorzo.com") => {
   if (!src || typeof src !== "string") return undefined;
   const ik = src.match(IMAGEKIT_RE);
   if (ik) return `${ik[1]}/tr:w-1200,h-630,fo-auto,q-80,f-jpg/${ik[2]}`;

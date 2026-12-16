@@ -11,7 +11,7 @@ import { buildSocialImage } from "../src/lib/images.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const BUILD = join(ROOT, "build");
-const SITE_URL = "https://andycorzo.com";
+const SITE_URL = "https://www.andycorzo.com";
 
 const content = JSON.parse(await readFile(join(ROOT, "src/content/snapshot.json"), "utf8"));
 const template = await readFile(join(BUILD, "index.html"), "utf8");

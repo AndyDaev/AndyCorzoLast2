@@ -23,37 +23,20 @@ const defaults = {
   image: content.settings?.seo?.image,
 };
 
-// Páginas fijas (los textos coinciden con los de cada página en React).
+// Páginas fijas: título y descripción salen de "Textos de la web" (los mismos que usa React).
+const tx = content.texts || {};
+const legalTitle = (section) => `${es(tx[section]?.title)} | Andy Corzo`;
 const pages = [
   { path: "/", ...defaults, priority: "1.0" },
-  {
-    path: "/work",
-    title: "Proyectos | Andy Corzo",
-    description: "Proyectos de diseño de marca, identidad visual, web y motion graphics de Andy Corzo.",
-    priority: "0.9",
-  },
-  {
-    path: "/about",
-    title: "Sobre mí | Andy Corzo",
-    description: "Andy Corzo, diseñador gráfico y creativo en Gijón, Asturias. Diseño de marca, identidad visual y motion graphics.",
-    priority: "0.8",
-  },
-  {
-    path: "/contact",
-    title: "Contacto | Andy Corzo",
-    description: "Cuéntame tu proyecto de diseño de marca, web o motion graphics y te responderé con un presupuesto a medida.",
-    priority: "0.8",
-  },
-  {
-    path: "/faq",
-    title: "Preguntas frecuentes | Andy Corzo",
-    description: "Cómo trabajo, servicios, plazos y presupuestos para proyectos de diseño de marca, web y motion graphics.",
-    priority: "0.5",
-  },
-  { path: "/privacy", title: "Política de Privacidad | Andy Corzo", description: "Política de privacidad de andycorzo.com.", priority: "0.1" },
-  { path: "/legal", title: "Aviso Legal | Andy Corzo", description: "Aviso legal de andycorzo.com.", priority: "0.1" },
-  { path: "/cookies", title: "Política de Cookies | Andy Corzo", description: "Política de cookies de andycorzo.com.", priority: "0.1" },
+  { path: "/work", title: es(tx.work?.seoTitle), description: es(tx.work?.seoDescription), priority: "0.9" },
+  { path: "/about", title: es(tx.about?.seoTitle), description: es(tx.about?.seoDescription), priority: "0.8" },
+  { path: "/contact", title: es(tx.contact?.seoTitle), description: es(tx.contact?.seoDescription), priority: "0.8" },
+  { path: "/faq", title: es(tx.faqPage?.seoTitle), description: es(tx.faqPage?.seoDescription), priority: "0.5" },
+  { path: "/privacy", title: legalTitle("legalPrivacy"), description: es(tx.legalPrivacy?.seoDescription), priority: "0.1" },
+  { path: "/legal", title: legalTitle("legalNotice"), description: es(tx.legalNotice?.seoDescription), priority: "0.1" },
+  { path: "/cookies", title: legalTitle("legalCookies"), description: es(tx.legalCookies?.seoDescription), priority: "0.1" },
 ];
+for (const page of pages) if (!page.title) throw new Error(`Falta el título SEO de ${page.path} en snapshot.json → texts`);
 
 // Una página por proyecto publicado.
 for (const p of content.projects.filter((x) => x.published !== false)) {

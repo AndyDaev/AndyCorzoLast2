@@ -12,7 +12,18 @@ const MEDIA = `{
   width
 }`;
 
+// Textos de la web: un documento por sección ("texts-nav", "texts-footer"…). Ver studio/schemaTypes/texts.js.
+export const TEXT_SECTIONS = [
+  "nav", "home", "work", "project", "about", "contact", "contactForm", "faqPage",
+  "footer", "notFound", "cookieBanner", "legalCookies", "legalPrivacy", "legalNotice",
+];
+const TEXT_PROJECTIONS = { about: `{ ..., "photo": coalesce(photo.asset->url, photoUrl) }` };
+const TEXTS = `{
+${TEXT_SECTIONS.map((s) => `    "${s}": *[_id == "texts-${s}"][0]${TEXT_PROJECTIONS[s] || ""}`).join(",\n")}
+  }`;
+
 export const CONTENT_QUERY = `{
+  "texts": ${TEXTS},
   "settings": *[_type == "siteSettings"][0]{
     available,
     availableText,
@@ -64,6 +75,7 @@ export const buildQueryUrl = ({ projectId, dataset, useCdn = true }) =>
 // Limpia nulos que devuelve Sanity para que la web use sus valores por defecto.
 export const normalizeContent = (data) => {
   if (!data || !Array.isArray(data.projects)) return null;
-  const clean = (obj) => JSON.parse(JSON.stringify(obj, (_k, v) => (v === null ? undefined : v)));
+  // Quita nulos y campos internos de Sanity (_id, _type, _rev…), salvo _key.
+  const clean = (obj) => JSON.parse(JSON.stringify(obj, (k, v) => (v === null || (k.startsWith("_") && k !== "_key") ? undefined : v)));
   return clean(data);
 };

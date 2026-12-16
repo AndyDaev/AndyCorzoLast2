@@ -1,50 +1,7 @@
-import React, { useState, useRef, useContext } from "react";
+import React, { useState, useRef } from "react";
 import emailjs from '@emailjs/browser';
 import "./ContactForm.css";
-import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
-
-//tranlation
-
-const ES = {
-  primary: "Vamos a crear juntos",
-  secondary: "Escena — 07",
-  copyright: `© ${new Date().getFullYear()}`,
-  header: "Háblame",
-  message: "¿Tienes un diseño o una historia en mente? Hagamos que se haga realidad. Me encantaría saber lo que estás trabajando y explorar cómo podemos trabajar juntos.",
-  available: "Disponible",
-  send: "Enviar mensaje",
-  namePlaceholder: "Nombre",
-  emailPlaceholder: "Correo electrónico",
-  messagePlaceholder: "Mensaje",
-  projectTypeLabel: "Tipo de proyecto",
-  projectTypes: ["Diseño de marca", "Web", "Motion graphics", "Otro"],
-  budgetLabel: "Presupuesto (opcional)",
-  budgets: ["Menos de 500 €", "500 – 1.500 €", "1.500 – 3.000 €", "Más de 3.000 €", "Aún no lo sé"],
-  sending: "Enviando...",
-  success: "¡Mensaje enviado! Te responderé pronto.",
-  error: "No se pudo enviar. Inténtalo de nuevo o escríbeme a {email}."
-}
-
-const EN = {
-  primary: "Let's create together",
-  secondary: "Scene — 07",
-  copyright: `© ${new Date().getFullYear()}`,
-  header: "Start a Conversation",
-  message: "Have a design or story in mind? Let's bring it to life. I'd love to hear what you're working on and explore how we can work together.",
-  available: "Available for Work",
-  send: "Send Message",
-  namePlaceholder: "Name",
-  emailPlaceholder: "Email",
-  messagePlaceholder: "Message",
-  projectTypeLabel: "Project type",
-  projectTypes: ["Branding", "Web", "Motion graphics", "Other"],
-  budgetLabel: "Budget (optional)",
-  budgets: ["Under €500", "€500 – €1,500", "€1,500 – €3,000", "Over €3,000", "Not sure yet"],
-  sending: "Sending...",
-  success: "Message sent! I'll get back to you soon.",
-  error: "Couldn't send it. Please try again or email {email}."
-}
+import { useContent, useTexts } from "../../context/content-context";
 
 const ContactForm = () => {
   const form = useRef();
@@ -57,9 +14,8 @@ const ContactForm = () => {
   });
 
   const [status, setStatus] = useState("");
-  const { language } = useContext(LanguageContext);
   const { settings } = useContent();
-  const langObj = language === "EN" ? EN : ES;
+  const langObj = useTexts("contactForm");
 
   const handleChange = (e) => {
     const { name, value } = e.target;
@@ -115,7 +71,7 @@ const ContactForm = () => {
           <p className="primary sm">{langObj.secondary}</p>
         </div>
         <div className="contact-form-row-copy-item">
-          <p className="primary sm">{langObj.copyright}</p>
+          <p className="primary sm">© {new Date().getFullYear()}</p>
         </div>
       </div>
 
@@ -169,8 +125,8 @@ const ContactForm = () => {
               onChange={handleChange}
             >
               <option value="">{langObj.projectTypeLabel}</option>
-              {langObj.projectTypes.map((t) => (
-                <option key={t} value={t}>{t}</option>
+              {langObj.projectTypes.map((type) => (
+                <option key={type} value={type}>{type}</option>
               ))}
             </select>
             <select

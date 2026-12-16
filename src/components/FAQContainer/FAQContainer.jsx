@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect, useContext } from "react";
 import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
+import { useContent, useTexts } from "../../context/content-context";
 import { pick, toLang } from "../../lib/content";
 import "./FAQContainer.css";
 import AnimatedCopy from "../AnimatedCopy/AnimatedCopy.jsx";
@@ -15,6 +15,7 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
   const { language } = useContext(LanguageContext);
   const lang = toLang(language);
   const faqItems = useContent().faqs || [];
+  const t = useTexts("faqPage");
 
   useEffect(() => {
     iconRefs.current = iconRefs.current.slice(0, faqItems.length);
@@ -85,15 +86,12 @@ const FAQContainer = ({ title = true, fullWidth = false }) => {
         {title && (
           <div className="faq-title">
             <AnimatedCopy tag="h2" animateOnScroll={false} delay={1}>
-              {lang === "en" ? (
-                <>
-                  Frequently <br /> Asked Questions
-                </>
-              ) : (
-                <>
-                  Preguntas <br /> Frecuentes
-                </>
-              )}
+              {t.title.split("\n").map((line, i) => (
+                <React.Fragment key={i}>
+                  {i > 0 && <br />}
+                  {line}
+                </React.Fragment>
+              ))}
             </AnimatedCopy>
           </div>
         )}

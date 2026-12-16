@@ -1,6 +1,6 @@
 {
   "settings": {
-    "available": true,
+    "available": false,
     "availableText": {
       "en": "Available for freelance projects",
       "es": "Disponible para proyectos freelance"
@@ -9,7 +9,7 @@
     "socials": [
       {
         "name": "Instagram",
-        "url": "https://www.instagram.com/andylxpez/"
+        "url": "https://www.instagram.com/a.corzoo/"
       },
       {
         "name": "LinkedIn",
@@ -163,11 +163,7 @@
         },
         "frame": "project-hero-img",
         "image": {
-          "_type": "image",
-          "asset": {
-            "_ref": "image-ee7314368fff2240c09d14aadc761316fcf089c1-2496x1026-jpg",
-            "_type": "reference"
-          }
+          "asset": {}
         },
         "kind": "image",
         "short": false,
@@ -394,11 +390,7 @@
         },
         "frame": "project-hero-img img",
         "image": {
-          "_type": "image",
-          "asset": {
-            "_ref": "image-e9d70f95c078c11cde847c23597f908689e0737b-2160x1013-png",
-            "_type": "reference"
-          }
+          "asset": {}
         },
         "kind": "image",
         "short": true,
@@ -681,11 +673,7 @@
         },
         "frame": "project-hero-img",
         "image": {
-          "_type": "image",
-          "asset": {
-            "_ref": "image-702e1f40c5f3c58a8f7d081dacb1c3c8198929e0-2880x1350-jpg",
-            "_type": "reference"
-          }
+          "asset": {}
         },
         "kind": "image",
         "short": false,
@@ -903,11 +891,7 @@
         "short": true,
         "src": "https://cdn.sanity.io/files/qeltqlv0/production/e53ee4b904c55b37b5f03fb0f5da08b2789a962c.mp4",
         "video": {
-          "_type": "file",
-          "asset": {
-            "_ref": "file-e53ee4b904c55b37b5f03fb0f5da08b2789a962c-mp4",
-            "_type": "reference"
-          }
+          "asset": {}
         }
       },
       "hoverVideo": "https://cdn.sanity.io/files/qeltqlv0/production/e53ee4b904c55b37b5f03fb0f5da08b2789a962c.mp4",
@@ -1125,11 +1109,7 @@
         },
         "frame": "project-hero-img img-2",
         "image": {
-          "_type": "image",
-          "asset": {
-            "_ref": "image-212dae361b39edfbb7c163a97a928a0fe3d52ad1-1920x1280-jpg",
-            "_type": "reference"
-          }
+          "asset": {}
         },
         "kind": "image",
         "short": false,
@@ -1281,5 +1261,414 @@
       "year": "2025"
     }
   ],
-  "testimonials": []
+  "testimonials": [],
+  "texts": {
+    "nav": {
+      "home": {
+        "es": "Inicio",
+        "en": "Home"
+      },
+      "work": {
+        "es": "Proyectos",
+        "en": "Work"
+      },
+      "about": {
+        "es": "Sobre mí",
+        "en": "About"
+      },
+      "contact": {
+        "es": "Contacto",
+        "en": "Contact"
+      }
+    },
+    "home": {
+      "heroLine1": {
+        "es": "Andy",
+        "en": "Andy"
+      },
+      "heroLine2": {
+        "es": "Corzo",
+        "en": "Corzo"
+      },
+      "trail1": {
+        "es": "Holaa!! Soy Andy un diseñador gráfico y creativo, disfruta de este pequeño lugar!",
+        "en": "Hello! I'm Andy a Creative Graphic Designer enjoy this little place!"
+      },
+      "trail2": {
+        "es": "✨ Mueve el cursor para echar un vistazo a mi trabajo ✨",
+        "en": "✨ Move the cursor to see a glimpse of my work ✨"
+      },
+      "trailMobile1": {
+        "es": "Holaa!! Soy Andy un diseñador gráfico y creativo disfruta de este pequeño lugar!",
+        "en": "Hello! I'm Andy a Creative Graphic Designer enjoy this little place!"
+      },
+      "trailMobile2": {
+        "es": "✨ Pulsa para echar un vistazo a mi trabajo ✨",
+        "en": "✨ Tap to see a glimpse of my work ✨"
+      },
+      "projectsTitle": {
+        "es": "Mis proyectos",
+        "en": "My Projects"
+      },
+      "seeMore": {
+        "es": "Ver más",
+        "en": "See more"
+      }
+    },
+    "work": {
+      "title": {
+        "es": "Proyectos",
+        "en": "Projects"
+      },
+      "allFilter": {
+        "es": "Todos",
+        "en": "All"
+      },
+      "seoTitle": {
+        "es": "Proyectos | Andy Corzo",
+        "en": "Projects | Andy Corzo"
+      },
+      "seoDescription": {
+        "es": "Proyectos de diseño de marca, identidad visual, web y motion graphics de Andy Corzo.",
+        "en": "Branding, visual identity, web and motion graphics projects by Andy Corzo."
+      }
+    },
+    "project": {
+      "client": {
+        "es": "Cliente",
+        "en": "Client"
+      },
+      "role": {
+        "es": "Rol",
+        "en": "Role"
+      },
+      "year": {
+        "es": "Año",
+        "en": "Year"
+      },
+      "next": {
+        "es": "Siguiente Proyecto",
+        "en": "Next Project"
+      },
+      "prev": {
+        "es": "Proyecto Anterior",
+        "en": "Previous Project"
+      },
+      "moreProjects": {
+        "es": "Más proyectos",
+        "en": "More projects"
+      },
+      "seeAll": {
+        "es": "Ver todos",
+        "en": "See all"
+      }
+    },
+    "about": {
+      "greeting": {
+        "es": "Holaa!!",
+        "en": "Hii!"
+      },
+      "title": {
+        "es": "Sobre mí",
+        "en": "About me"
+      },
+      "body": {
+        "es": "Soy Andy Corzo, diseñador gráfico apasionado por la tecnología, el arte y la música. Actualmente soy Vicepresidente y responsable de Imagen Corporativa en la Asociación Cultural Altavoz de Gijón, Asturias. Desde allí impulsamos proyectos artísticos como obras teatrales, talleres de pintura y actividades de juegos de mesa, promoviendo la creatividad y la participación cultural.\n\nLo que más disfruto de mi profesión es ver cómo una idea visual puede emocionar, conectar y hacer que el público o el cliente se sientan reflejados en ella. Diseñar para el mundo del arte es mi forma de contar historias que inspiran y dejan huella.\n\nCada proyecto es un nuevo desafío y una nueva oportunidad para crear algo significativo. Si conmueve a alguien, incluso por un segundo ha cumplido su trabajo.",
+        "en": "I’m Andy Corzo, a graphic designer passionate about technology, art, and music. I currently serve as Vice President and Head of Corporate Image at Asociación Cultural Altavoz in Gijón, Asturias. There, we promote artistic projects such as theater productions, painting workshops, and board game activities, fostering creativity and cultural engagement.\n\nWhat I love most about my profession is seeing how a visual idea can move people, connect with them, and make them feel represented. Designing for the world of art is my way of telling stories that inspire and leave a lasting impression.\n\nEach project is a new collaboration, a new challenge, and a new chance to create something meaningful. If it moves someone, even for a second — it's done its job."
+      },
+      "photo": "https://cdn.sanity.io/images/qeltqlv0/production/d204ab1a21b5de2055773a827a88c2ee5649c1e4-979x1741.jpg",
+      "photoAlt": {
+        "es": "Retrato de Andy Corzo, diseñador gráfico",
+        "en": "Portrait of Andy Corzo, graphic designer"
+      },
+      "seoTitle": {
+        "es": "Sobre mí | Andy Corzo",
+        "en": "About me | Andy Corzo"
+      },
+      "seoDescription": {
+        "es": "Andy Corzo, diseñador gráfico y creativo en Gijón, Asturias. Diseño de marca, identidad visual y motion graphics.",
+        "en": "Andy Corzo, graphic and creative designer based in Gijón, Asturias. Branding, visual identity and motion graphics."
+      }
+    },
+    "contact": {
+      "title": {
+        "es": "Contacto",
+        "en": "Contact"
+      },
+      "subtitle": {
+        "es": "Ponte en contacto conmigo",
+        "en": "Get in touch with me"
+      },
+      "seoTitle": {
+        "es": "Contacto | Andy Corzo",
+        "en": "Contact | Andy Corzo"
+      },
+      "seoDescription": {
+        "es": "Cuéntame tu proyecto de diseño de marca, web o motion graphics y te responderé con un presupuesto a medida.",
+        "en": "Tell me about your project: branding, web or motion graphics. I'll reply with a tailored quote."
+      }
+    },
+    "contactForm": {
+      "primary": {
+        "es": "Vamos a crear juntos",
+        "en": "Let's create together"
+      },
+      "secondary": {
+        "es": "Escena — 07",
+        "en": "Scene — 07"
+      },
+      "header": {
+        "es": "Háblame",
+        "en": "Start a Conversation"
+      },
+      "message": {
+        "es": "¿Tienes un diseño o una historia en mente? Hagamos que se haga realidad. Me encantaría saber lo que estás trabajando y explorar cómo podemos trabajar juntos.",
+        "en": "Have a design or story in mind? Let's bring it to life. I'd love to hear what you're working on and explore how we can work together."
+      },
+      "available": {
+        "es": "Disponible",
+        "en": "Available for Work"
+      },
+      "send": {
+        "es": "Enviar mensaje",
+        "en": "Send Message"
+      },
+      "namePlaceholder": {
+        "es": "Nombre",
+        "en": "Name"
+      },
+      "emailPlaceholder": {
+        "es": "Correo electrónico",
+        "en": "Email"
+      },
+      "messagePlaceholder": {
+        "es": "Mensaje",
+        "en": "Message"
+      },
+      "projectTypeLabel": {
+        "es": "Tipo de proyecto",
+        "en": "Project type"
+      },
+      "projectTypes": {
+        "es": [
+          "Diseño de marca",
+          "Web",
+          "Motion graphics",
+          "Otro"
+        ],
+        "en": [
+          "Branding",
+          "Web",
+          "Motion graphics",
+          "Other"
+        ]
+      },
+      "budgetLabel": {
+        "es": "Presupuesto (opcional)",
+        "en": "Budget (optional)"
+      },
+      "budgets": {
+        "es": [
+          "Menos de 500 €",
+          "500 – 1.500 €",
+          "1.500 – 3.000 €",
+          "Más de 3.000 €",
+          "Aún no lo sé"
+        ],
+        "en": [
+          "Under €500",
+          "€500 – €1,500",
+          "€1,500 – €3,000",
+          "Over €3,000",
+          "Not sure yet"
+        ]
+      },
+      "sending": {
+        "es": "Enviando...",
+        "en": "Sending..."
+      },
+      "success": {
+        "es": "¡Mensaje enviado! Te responderé pronto.",
+        "en": "Message sent! I'll get back to you soon."
+      },
+      "error": {
+        "es": "No se pudo enviar. Inténtalo de nuevo o escríbeme a {email}.",
+        "en": "Couldn't send it. Please try again or email {email}."
+      }
+    },
+    "faqPage": {
+      "title": {
+        "es": "Preguntas\nFrecuentes",
+        "en": "Frequently\nAsked Questions"
+      },
+      "seoTitle": {
+        "es": "Preguntas frecuentes | Andy Corzo",
+        "en": "FAQ | Andy Corzo"
+      },
+      "seoDescription": {
+        "es": "Cómo trabajo, servicios, plazos y presupuestos para proyectos de diseño de marca, web y motion graphics.",
+        "en": "How I work, services, timelines and quotes for branding, web and motion graphics projects."
+      }
+    },
+    "footer": {
+      "primary": {
+        "es": "Trabajemos juntos",
+        "en": "Let's work together"
+      },
+      "secondary": {
+        "es": "De diseño a otras especialidades — Estoy siempre dispuesto a colaborar. Contactame cuando quieras.",
+        "en": "From design to other realms — I'm always open to creative collaborations. Feel free to reach out anytime."
+      },
+      "button": {
+        "es": "Ponte en contacto conmigo",
+        "en": "Get in Touch"
+      },
+      "home": {
+        "es": "Inicio",
+        "en": "Home"
+      },
+      "work": {
+        "es": "Trabajos",
+        "en": "Work"
+      },
+      "about": {
+        "es": "Sobre mí",
+        "en": "About"
+      },
+      "contact": {
+        "es": "Contacto",
+        "en": "Contact"
+      },
+      "nameLine1": {
+        "es": "Andy",
+        "en": "Andy"
+      },
+      "nameLine2": {
+        "es": "Corzo",
+        "en": "Corzo"
+      },
+      "credit": {
+        "es": "Creado por AndyCorzo",
+        "en": "Created by AndyCorzo"
+      },
+      "cookies": {
+        "es": "Cookies",
+        "en": "Cookies"
+      },
+      "legal": {
+        "es": "Aviso Legal",
+        "en": "Legal Advice"
+      },
+      "privacy": {
+        "es": "Privacidad",
+        "en": "Privacy"
+      }
+    },
+    "notFound": {
+      "title": {
+        "es": "404 – Página no encontrada",
+        "en": "404 – Page Not Found"
+      },
+      "description": {
+        "es": "Lo sentimos, la página que buscas no existe.",
+        "en": "Sorry, the page you're looking for doesn't exist."
+      }
+    },
+    "cookieBanner": {
+      "mainText": {
+        "es": "Utilizamos cookies para mejorar tu experiencia de usuario. Al usar nuestro sitio web, aceptas nuestro uso de cookies.",
+        "en": "We use cookies to enhance your user experience. By using our website, you agree to our use of cookies."
+      },
+      "readMore": {
+        "es": "Lee más sobre cómo utilizamos las cookies",
+        "en": "Read more about how we use cookies"
+      },
+      "denyAll": {
+        "es": "Rechazar todas",
+        "en": "Deny All"
+      },
+      "personalize": {
+        "es": "Personalizar",
+        "en": "Personalize"
+      },
+      "acceptAll": {
+        "es": "Aceptar todas",
+        "en": "Accept All"
+      },
+      "essentialCookies": {
+        "es": "Cookies esenciales",
+        "en": "Essential Cookies"
+      },
+      "essentialDesc": {
+        "es": "Estas cookies son necesarias para el funcionamiento del sitio web y no se pueden desactivar.",
+        "en": "These cookies are necessary for the website to function and cannot be disabled."
+      },
+      "analyticsCookies": {
+        "es": "Cookies de análisis",
+        "en": "Analytics Cookies"
+      },
+      "analyticsDesc": {
+        "es": "Estas cookies nos ayudan a entender cómo los visitantes interactúan con nuestro sitio web.",
+        "en": "These cookies help us understand how visitors interact with our website."
+      },
+      "marketingCookies": {
+        "es": "Cookies de marketing",
+        "en": "Marketing Cookies"
+      },
+      "marketingDesc": {
+        "es": "Estas cookies se utilizan para mostrar anuncios personalizados.",
+        "en": "These cookies are used to deliver personalized advertisements."
+      },
+      "cancel": {
+        "es": "Cancelar",
+        "en": "Cancel"
+      },
+      "savePreferences": {
+        "es": "Guardar preferencias",
+        "en": "Save Preferences"
+      }
+    },
+    "legalCookies": {
+      "title": {
+        "es": "Política de Cookies",
+        "en": "Cookie Policy – andycorzo.com"
+      },
+      "body": {
+        "es": "En la web <a href='https://andycorzo.com/' target='_blank' rel='noopener noreferrer'>andycorzo.com</a> utilizamos cookies para facilitar la relación de los visitantes con nuestro contenido y para permitir elaborar estadísticas sobre las visitas que recibimos. En cumplimiento de la Directiva 2009/136/CE, desarrollada en nuestro ordenamiento por el apartado segundo del artículo 22 de la Ley de Servicios de la Sociedad de la Información, y siguiendo las directrices de la Agencia Española de Protección de Datos, procedemos a informarle detalladamente del uso que se realiza en nuestra web.<br/><br/>\n\n<span style='text-transform:uppercase'>¿Qué son las cookies?</span><br/>\nSe denominan cookies a unos pequeños archivos que se graban en el navegador utilizado por cada visitante de nuestra web para que el servidor pueda recordar la visita de ese usuario con posterioridad cuando vuelva a acceder a nuestros contenidos. Esta información no revela su identidad, ni dato personal alguno, ni accede al contenido almacenado en su equipo, pero sí que permite a nuestro sistema identificarle como un usuario determinado que ya visitó la web con anterioridad, visualizó determinadas páginas, etc., y además permite guardar sus preferencias personales e información técnica como, por ejemplo, las visitas realizadas o páginas concretas que visite.<br/><br/>\n\n<span style='text-transform:uppercase'>Finalidad de las cookies</span><br/>\nLa finalidad de las cookies es facilitar al usuario un acceso más rápido a los servicios seleccionados.<br/><br/>\n\n<span style='text-transform:uppercase'>Gestión de cookies en el navegador</span><br/>\nSi no desea que se guarden cookies en su navegador o prefiere recibir una notificación cada vez que una cookie solicite instalarse, puede configurar sus opciones de navegación para que se haga de esa forma. La mayoría de los navegadores permiten la gestión de las cookies de tres formas diferentes:\n<ul>\n  <li>Las cookies son siempre rechazadas.</li>\n  <li>El navegador pregunta si el usuario desea instalar cada cookie.</li>\n  <li>Las cookies son siempre aceptadas.</li>\n</ul>\n\nSu navegador también puede incluir la posibilidad de seleccionar con detalle las cookies que desea que se instalen en su equipo. En concreto, el usuario puede normalmente aceptar alguna de las siguientes opciones:\n<ul>\n  <li>Rechazar las cookies de determinados dominios.</li>\n  <li>Rechazar las cookies de terceros.</li>\n  <li>Aceptar cookies como no persistentes (se eliminan cuando el navegador se cierra).</li>\n  <li>Permitir al servidor crear cookies para un dominio diferente.</li>\n</ul>\n\nPara permitir, conocer, bloquear o eliminar las cookies instaladas en su equipo, puede hacerlo mediante la configuración de las opciones del navegador instalado en su ordenador.<br/><br/>\n\n<span style='text-transform:uppercase'>Configuración de navegadores más utilizados</span><br/>\n<ul>\n  <li><b><span style='text-transform:uppercase'>Internet Explorer:</span></b> Herramientas → Opciones de Internet → Privacidad → Configuración. Para más información, puede consultar el <a href='https://support.microsoft.com/es-es/help/17442/windows-internet-explorer-delete-manage-cookies' target='_blank' rel='noopener noreferrer'>Soporte de Microsoft</a> o la ayuda del navegador.</li>\n  <li><b><span style='text-transform:uppercase'>Firefox:</span></b> Herramientas → Opciones → Privacidad → Historial → Configuración personalizada. Para más información, puede consultar el <a href='https://support.mozilla.org/es/kb/cookies-informacion-que-los-sitios-web-guardan-en-' target='_blank' rel='noopener noreferrer'>Soporte de Mozilla</a> o la ayuda del navegador.</li>\n  <li><b><span style='text-transform:uppercase'>Chrome:</span></b> Configuración → Mostrar opciones avanzadas → Privacidad → Configuración de contenido. Para más información, puede consultar el <a href='https://support.google.com/chrome/answer/95647?hl=es' target='_blank' rel='noopener noreferrer'>Soporte de Google</a> o la ayuda del navegador.</li>\n  <li><b><span style='text-transform:uppercase'>Safari:</span></b> Preferencias → Seguridad. Para más información, puede consultar el <a href='https://support.apple.com/es-es/guide/safari/sfri11471/mac' target='_blank' rel='noopener noreferrer'>Soporte de Apple</a> o la ayuda del navegador.</li>\n</ul>\n\nRespecto de las cookies de terceros, es decir, aquellas que son ajenas a nuestro sitio web, no podemos hacernos responsables del contenido ni de la veracidad de las políticas de privacidad que ellos incluyen, por lo que la información que le ofrecemos es siempre con referencia a la fuente.<br/><br/>\n\n<span style='text-transform:uppercase'>Cookies de terceros utilizadas</span><br/>\nA continuación, le informamos sobre las cookies de terceros que pueden aparecer en su navegador al visitar nuestro sitio web:<br/><br/>\n<ul>\n  <li><b>stripe_mid:</b> Esta cookie puede ser establecida por servicios de terceros relacionados con Stripe. Se utiliza para prevención de fraude y seguridad. Esta cookie puede aparecer incluso si nuestro sitio web no utiliza directamente los servicios de Stripe, ya que puede ser establecida por extensiones del navegador u otros servicios externos. Para más información, puede consultar la <a href='https://stripe.com/privacy' target='_blank' rel='noopener noreferrer'>Política de Privacidad de Stripe</a>.</li>\n</ul>\n\n<span style='text-transform:uppercase'>Estadísticas de visitas sin cookies</span><br/>\nPara conocer cuántas personas visitan la web y qué secciones o botones se usan, utilizamos <a href='https://umami.is/privacy' target='_blank' rel='noopener noreferrer'>Umami</a>, una herramienta de analítica que no instala cookies ni almacena datos personales. Los datos se recogen de forma agregada y anónima (página visitada, país, tipo de dispositivo y navegador) y no permiten identificarle ni seguirle entre sitios web.<br/><br/>\n\nEsta política de cookies podrá ser modificada en función de exigencias legislativas, reglamentarias, o con la finalidad de adaptarla a las instrucciones dictadas por la Agencia Española de Protección de Datos, por lo que se aconseja a los usuarios que la revisen periódicamente.<br/><br/>\n\nCuando se produzcan cambios significativos en esta política de cookies, se comunicarán a los usuarios bien mediante la web o a través de correo electrónico a los usuarios registrados.",
+        "en": "At <a href='https://andycorzo.com/' target='_blank' rel='noopener noreferrer'>andycorzo.com</a>, we use cookies to facilitate the relationship between visitors and our content, as well as to compile statistics about the visits we receive. In compliance with Directive 2009/136/EC, as incorporated into Spanish law by Article 22.2 of the Law on Information Society Services, and in accordance with the guidelines of the Spanish Data Protection Agency, we inform you in detail about the use of cookies on our website.<br/><br/>\nCookies are small files stored in the browser of each visitor to our website, allowing the server to remember that user’s visit later when they access our content again. This information does not reveal your identity or any personal data, nor does it access the content stored on your device. However, it allows our system to identify you as a specific user who has previously visited the site, viewed certain pages, etc., and it also enables saving your personal preferences and technical information such as the number of visits or specific pages visited.<br/><br/>\nThe purpose of cookies is to provide the user with quicker access to the selected services.<br/><br/>\nIf you do not wish to store cookies in your browser or prefer to receive a notification each time a cookie requests to be installed, you can set your browser options accordingly. Most browsers allow cookie management in one of the following ways:<br/>\n<ul>\n  <li>Always reject cookies.</li>\n  <li>Ask the user whether to accept each cookie.</li>\n  <li>Always accept cookies.</li>\n</ul>\nYour browser may also allow you to specify which cookies you wish to accept:<br/>\n<ul>\n  <li>Reject cookies from certain domains.</li>\n  <li>Reject third-party cookies.</li>\n  <li>Accept cookies as non-persistent (deleted when the browser is closed).</li>\n  <li>Allow the server to create cookies for a different domain.</li>\n</ul>\nTo allow, view, block, or delete cookies installed on your device, you can adjust the settings in your browser. You can find information on how to configure the most commonly used browsers at the following links:<br/>\n<ul>\n  <li><b>Internet Explorer:</b> Tools → Internet Options → Privacy → Settings. See <a href='https://support.microsoft.com/en-us/help/17442/windows-internet-explorer-delete-manage-cookies' target='_blank' rel='noopener noreferrer'>Microsoft Support</a> or the browser’s Help section.</li>\n  <li><b>Firefox:</b> Tools → Options → Privacy → History → Custom Settings. See <a href='https://support.mozilla.org/en-US/kb/cookies-information-websites-store-on-your-computer' target='_blank' rel='noopener noreferrer'>Mozilla Support</a> or the browser’s Help section.</li>\n  <li><b>Chrome:</b> Settings → Show advanced options → Privacy → Content Settings. See <a href='https://support.google.com/chrome/answer/95647?hl=en' target='_blank' rel='noopener noreferrer'>Google Support</a> or the browser’s Help section.</li>\n  <li><b>Safari:</b> Preferences → Security. See <a href='https://support.apple.com/guide/safari/sfri11471/mac' target='_blank' rel='noopener noreferrer'>Apple Support</a> or the browser’s Help section.</li>\n</ul>\nRegarding third-party cookies (those not managed by our website), we are not responsible for their privacy policies or the accuracy of the information they provide. Our information about such cookies is always referenced to the source.<br/><br/>\n\n<span style='text-transform:uppercase'>Third-party cookies used</span><br/>\nBelow is information about third-party cookies that may appear in your browser when visiting our website:<br/><br/>\n<ul>\n  <li><b>stripe_mid:</b> This cookie may be set by third-party services related to Stripe. It is used for fraud prevention and security purposes. This cookie may appear even if our website does not directly use Stripe services, as it can be set by browser extensions or other external services. For more information, please refer to <a href='https://stripe.com/privacy' target='_blank' rel='noopener noreferrer'>Stripe's Privacy Policy</a>.</li>\n</ul>\n\n<span style='text-transform:uppercase'>Cookie-free visit statistics</span><br/>\nTo understand how many people visit the website and which sections or buttons are used, we use <a href='https://umami.is/privacy' target='_blank' rel='noopener noreferrer'>Umami</a>, an analytics tool that does not set cookies or store personal data. Data is collected in aggregate and anonymously (page visited, country, device type and browser) and cannot be used to identify you or track you across websites.<br/><br/>\n\nThis Cookie Policy may be updated due to legislative or regulatory changes, or in order to adapt to the instructions issued by the Spanish Data Protection Agency. Therefore, users are advised to review it periodically.<br/><br/>\nWhen significant changes are made to this Cookie Policy, users will be notified either via the website or by email (if registered)."
+      },
+      "seoDescription": {
+        "es": "Política de cookies de andycorzo.com.",
+        "en": "Cookie policy for andycorzo.com."
+      }
+    },
+    "legalPrivacy": {
+      "title": {
+        "es": "POLÍTICA DE PRIVACIDAD",
+        "en": "Privacy Policy"
+      },
+      "body": {
+        "es": "<span style='text-transform:uppercase'>Información Básica sobre Protección de Datos</span><br/>\n<b>Responsable:</b> Andrés López Corzo<br/><br/>\n<b>Finalidad:</b> Inscripciones en eventos como participantes o voluntarios, prestación de servicios solicitados o respuesta a consultas a través de los apartados de contacto de la web, gestión administrativa, contable y fiscal, así como el envío de comunicaciones informativas siempre que el usuario haya dado su consentimiento expreso.<br/><br/>\n<b>Legitimación:</b> Ejecución de un contrato. Interés legítimo del responsable del tratamiento. Consentimiento del interesado.<br/><br/>\n<b>Destinatarios:</b> No se cederán datos a terceros, salvo obligación legal.<br/><br/>\n<b>Derechos:</b> Acceder, rectificar y suprimir los datos, así como otros derechos explicados en la información adicional, que puede ejercer escribiendo a: <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a><br/><br/>\n<span style='text-transform:uppercase'>Información adicional sobre protección de datos</span><br/>\n<b>¿Quién es el responsable del tratamiento de sus datos?</b><br/>\nIdentidad: Andrés López Corzo<br/>\nDNI: 71732427G<br/>\nDomicilio social: Calle Silla del Rey 35, 33013, Oviedo, Asturias<br/>\nCorreo electrónico: <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a><br/><br/>\n<b>¿Con qué finalidad tratamos tus datos personales?</b><br/>\nTratamos la información que nos facilitan las personas interesadas para:<br/>\n<ul>\n  <li>Inscripciones en eventos como participante o voluntario.</li>\n  <li>Prestar servicios solicitados o responder a consultas.</li>\n  <li>Gestión administrativa, contable y fiscal.</li>\n  <li>Envío de comunicaciones informativas si existe consentimiento expreso.</li>\n</ul>\nCuando un usuario se conecta con esta web, está facilitando información personal (como IP, nombre, dirección postal, correo electrónico o teléfono) que será gestionada únicamente conforme a esta política de privacidad.<br/><br/>\n<b>¿Cómo obtenemos tus datos?</b><br/>\nFormulario de contacto o inscripción: Recogemos nombre, apellidos y email para responder a tus requerimientos o gestionar inscripciones.<br/>\nUbicación de los datos: En servidores de CLOUDMAX S.L.U., dentro de la UE.<br/><br/>\n<b>Otras finalidades:</b><br/>\n<ul>\n  <li>Cumplimiento de la legalidad vigente y condiciones de uso.</li>\n  <li>Mejorar los servicios web.</li>\n  <li>Análisis estadístico mediante cookies (ver Política de Cookies).</li>\n  <li>Gestión de redes sociales según las políticas de cada plataforma.</li>\n</ul>\n<span style='text-transform:uppercase'>Legitimación para el tratamiento</span><br/>\n<ul>\n  <li>Ejecución de contrato: Servicios solicitados.</li>\n  <li>Consentimiento: Contacto, comentarios, inscripciones y comunicaciones comerciales.</li>\n  <li>Interés legítimo: Mejora y control de calidad del servicio ofrecido.</li>\n</ul>\n<b>¿Durante cuánto tiempo conservaremos tus datos?</b><br/>\n<ul>\n  <li>Mientras no se solicite su supresión.</li>\n  <li>Mientras exista relación contractual.</li>\n  <li>Durante los años necesarios para cumplir con las obligaciones legales.</li>\n</ul>\n<b>¿A qué destinatarios se comunicarán tus datos?</b><br/>\nNo se cederán datos a terceros salvo obligación legal. Solo se comparten con prestadores de servicios que actúan como encargados de tratamiento y bajo acuerdo de confidencialidad. Actualmente:<br/>\nProveedor de hosting: CLOUDMAX S.L.U. (España)<br/><br/>\n<b>¿Transferencias a terceros países?</b><br/>\nNo están previstas, excepto por servicios como Google Analytics que puedan transferir datos a EE.UU. conforme a sus propias políticas.<br/><br/>\n<span style='text-transform:uppercase'>Derechos del usuario</span><br/>\nCualquier persona puede:<br/>\n<ul>\n  <li>Acceder a sus datos personales.</li>\n  <li>Solicitar la rectificación de datos inexactos.</li>\n  <li>Solicitar su supresión cuando ya no sean necesarios.</li>\n  <li>Solicitar la limitación u oposición del tratamiento.</li>\n  <li>Solicitar la portabilidad de sus datos.</li>\n</ul>\nPara ejercer estos derechos:<br/>\nEnvíe un email firmado con certificado digital a <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a> o una carta con copia del DNI a la dirección:<br/>\nCalle Silla del Rey 35, 33013, Oviedo, Asturias.<br/><br/>\nTambién puede presentar reclamación ante la Agencia Española de Protección de Datos: <a href='https://www.aepd.es' target='_blank' rel='noopener noreferrer'>www.aepd.es</a><br/><br/>\n<span style='text-transform:uppercase'>2. PROCEDIMIENTO EN CASO DE ACTIVIDADES ILÍCITAS</span><br/>\nSi un usuario detecta hechos que revelen el uso ilícito de contenido o actividades en el sitio web, deberá comunicarlo a Andrés López Corzo con una descripción detallada, y bajo su responsabilidad, garantizar la veracidad de dicha información.<br/><br/>\nJurisdicción: Juzgados y Tribunales de Oviedo, Asturias. Aplicación de la legislación española.<br/><br/>\n<span style='text-transform:uppercase'>3. PUBLICACIONES</span><br/>\nLa información publicada en el sitio web no sustituye la legalidad vigente publicada en boletines oficiales. Su contenido tiene carácter orientativo, sin validez legal.<br/><br/>\nÚltima actualización: Julio de 2025",
+        "en": "<span style='text-transform:uppercase'>Basic Information on Data Protection</span><br/>\n<b>Data Controller:</b> Andrés López Corzo<br/><br/>\n<b>Purpose:</b> Event registrations as participants or volunteers, provision of requested services, responses to contact form inquiries, administrative, accounting, and tax management of contracted services through the website, as well as sending informational communications if the user has given express consent.<br/><br/>\n<b>Legal Basis:</b> Performance of a contract. Legitimate interest of the data controller. Consent of the data subject.<br/><br/>\n<b>Recipients:</b> No data will be transferred to third parties, except when legally required.<br/><br/>\n<b>Rights:</b> You have the right to access, rectify, and delete your data, as well as other rights detailed below. You can exercise them by contacting <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a>.<br/><br/>\n<span style='text-transform:uppercase'>Additional Information on Data Protection</span><br/>\n<span style='text-transform:uppercase'>Who is responsible for your data?</span><br/>\n<ul>\n  <li><b>Identity:</b> Andrés López Corzo</li>\n  <li><b>ID Number:</b> 71732427G</li>\n  <li><b>Address:</b> Calle Silla del Rey 35, 33013, Oviedo, Asturias, Spain</li>\n  <li><b>Email:</b> <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a></li>\n</ul><br/>\n<span style='text-transform:uppercase'>Why do we process your personal data?</span><br/>\n<p>We use the data you provide to register you for events, respond to inquiries, provide services, manage administration and billing, and send updates if consented. We may also process data for:</p>\n<ul>\n  <li>Ensuring compliance with legal terms of use.</li>\n  <li>Improving the services offered on the website.</li>\n  <li>Analyzing non-identifiable data through cookies (see our Cookies Policy).</li>\n  <li>Managing our presence on social media in accordance with each platform’s policies.</li>\n</ul><br/>\n<span style='text-transform:uppercase'>How do we collect your data?</span><br/>\n<p>Via contact or registration forms. Data is stored on CLOUDMAX S.L.U. servers within the EU.</p><br/>\n<span style='text-transform:uppercase'>Legal Basis for Processing</span><br/>\n<ul>\n  <li><b>Contract:</b> To provide requested services.</li>\n  <li><b>Consent:</b> Required for contact or comments.</li>\n  <li><b>Legitimate interest:</b> To improve our services.</li>\n</ul><br/>\n<span style='text-transform:uppercase'>How long will we keep your data?</span><br/>\n<ul>\n  <li>Until deletion is requested by the data subject.</li>\n  <li>As long as the commercial relationship is maintained.</li>\n  <li>For as long as necessary to comply with legal obligations.</li>\n</ul><br/>\n<span style='text-transform:uppercase'>Will your data be shared?</span><br/>\n<p>We do not sell, rent, or transfer personal data to third parties without prior consent. If collaboration with a third party is necessary, it will only be done with strict privacy guarantees and user notification. Data is shared only with:</p>\n<ul>\n  <li><b>Hosting Provider:</b> CLOUDMAX S.L.U. (Spain)</li>\n</ul><br/>\n<span style='text-transform:uppercase'>Are there international data transfers?</span><br/>\n<p>No international transfers are planned, except for services like Google Analytics, where data may be stored in the U.S.</p><br/>\n<span style='text-transform:uppercase'>Your Rights</span><br/>\n<p>You have the right to:</p>\n<ul>\n  <li>Access your personal data.</li>\n  <li>Request correction of inaccurate data.</li>\n  <li>Request deletion or restriction of processing.</li>\n  <li>Request data portability.</li>\n  <li>Object to data processing under certain circumstances.</li>\n</ul>\n<p>To exercise your rights, send a digitally signed email to <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a> or a letter with a copy of your ID to Calle Silla del Rey 35, 33013, Oviedo, Asturias, Spain.</p>\n<p>If you feel your rights have been violated, you may file a complaint with the Spanish Data Protection Agency: <a href='https://www.aepd.es' target='_blank' rel='noopener noreferrer'>www.aepd.es</a>.</p><br/>\n<span style='text-transform:uppercase'>2. Procedure for Reporting Unlawful Activities</span><br/>\n<p>If any user or third party believes that unlawful activities are being carried out through this website, they must notify Andrés López Corzo, properly identifying themselves and specifying the alleged infringements. Legal disputes will be governed by Spanish law and resolved in the Courts of Oviedo, Asturias.</p><br/>\n<span style='text-transform:uppercase'>3. Publications</span><br/>\n<p>The administrative information available on the website is for guidance only and does not replace the official publication of laws and regulations in public official journals, which are the only legally valid documents.</p><br/>\n<p><em>Page updated in July 2025.</em></p>"
+      },
+      "seoDescription": {
+        "es": "Política de privacidad de andycorzo.com. Aprende cómo protegemos tus datos.",
+        "en": "Privacy policy for andycorzo.com. Learn how we protect your data."
+      }
+    },
+    "legalNotice": {
+      "title": {
+        "es": "AVISO LEGAL – andycorzo.com",
+        "en": "Legal Notice – andycorzo.com"
+      },
+      "body": {
+        "es": "El presente Aviso Legal regula las condiciones generales de acceso y utilización del sitio web accesible en la dirección URL <a href='https://andycorzo.com' target='_blank' rel='noopener noreferrer'>andycorzo.com</a> (en adelante, el sitio web), que Andrés López Corzo pone a disposición de los usuarios de Internet.<br/><br/>\nLa utilización del sitio web implica la aceptación plena y sin reservas de todas y cada una de las disposiciones incluidas en este Aviso Legal. En consecuencia, el usuario del sitio web debe leer atentamente el presente Aviso Legal en cada una de las ocasiones en que se proponga utilizar la web, ya que el texto podría sufrir modificaciones a criterio del titular de la web, o a causa de un cambio legislativo, jurisprudencial o en la práctica empresarial.<br/><br/>\n1.- <b>TITULARIDAD DEL SITIO WEB</b><br/>\nNombre o razón social: Andrés López Corzo<br/>\nNombre del titular: Andrés López Corzo<br/>\nDomicilio social: Calle Silla del Rey 35, 6A<br/>\nLocalidad: Oviedo<br/>\nProvincia: Asturias<br/>\nC.P.: 33013<br/>\nDNI: 71732427G<br/>\nCorreo electrónico de contacto: <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a><br/><br/>\n2.- <b>OBJETO</b><br/>\nEl sitio web facilita a los usuarios el acceso a información y servicios prestados por Andrés López Corzo a aquellas personas u organizaciones interesadas en los mismos.<br/><br/>\n3.- <b>ACCESO Y UTILIZACIÓN DE LA WEB</b><br/>\n3.1.- Carácter gratuito del acceso y utilización de la web.<br/>\nEl acceso a la web tiene carácter gratuito para los usuarios.<br/><br/>\n3.2.- Registro de usuarios.<br/>\nCon carácter general, el acceso y utilización de la web no exige la previa suscripción o registro de los usuarios.<br/><br/>\n4.- <b>CONTENIDOS DE LA WEB</b><br/>\nEl idioma utilizado por el titular en la web será el castellano. Andrés López Corzo no se responsabiliza de la no comprensión o entendimiento del idioma por parte del usuario ni de sus consecuencias.<br/><br/>\nAndrés López Corzo podrá modificar los contenidos sin previo aviso, así como eliminarlos o cambiar su presentación, sin asumir responsabilidad alguna por ello.<br/><br/>\nSe prohíbe el uso de los contenidos de la web para promocionar, contratar o divulgar publicidad sin la autorización de Andrés López Corzo, ni remitir publicidad valiéndose de los servicios disponibles en la web, independientemente de si la utilización es gratuita o no.<br/><br/>\nLos enlaces que incorporen terceros hacia este sitio web deberán dirigir a su página principal, y no podrán mostrar contenidos falsos, inexactos o confusos, ni realizar acciones desleales o ilícitas contra Andrés López Corzo.<br/><br/>\n5.- <b>LIMITACIÓN DE RESPONSABILIDAD</b><br/>\nEl acceso a la web y el uso de la información contenida es responsabilidad exclusiva del usuario. Andrés López Corzo no se responsabiliza de las consecuencias, daños o perjuicios derivados del acceso o uso de la web ni de posibles fallos de seguridad que puedan producirse por virus, fallos del navegador o uso de versiones no actualizadas.<br/><br/>\nTampoco se hace responsable de la fiabilidad y utilidad de los enlaces a otras webs ni del contenido al que pueda accederse a través de ellos.<br/><br/>\n6.- <b>USO DE LA TECNOLOGÍA “COOKIE”</b><br/>\nLa web utiliza cookies. Puede consultar nuestra Política de Cookies, que respeta en todo momento la confidencialidad y privacidad del usuario.<br/><br/>\n7.- <b>PROPIEDAD INTELECTUAL E INDUSTRIAL</b><br/>\nTodos los derechos de propiedad intelectual e industrial del sitio web, así como de los contenidos, pertenecen a Andrés López Corzo. Cualquier uso distinto al estrictamente personal deberá contar con la autorización expresa y por escrito del titular.<br/><br/>\n8.- <b>POLÍTICA DE PRIVACIDAD Y PROTECCIÓN DE DATOS</b><br/>\nAndrés López Corzo garantiza la protección y confidencialidad de los datos personales de acuerdo con el Reglamento (UE) 2016/679 (RGPD). Los datos serán tratados con las medidas de seguridad exigidas por la normativa vigente y se utilizarán únicamente para prestar los servicios solicitados.<br/><br/>\nLos usuarios pueden ejercer sus derechos de acceso, rectificación, cancelación y oposición enviando un correo electrónico a: <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a>.<br/><br/>\n9.- <b>LEGISLACIÓN APLICABLE Y JURISDICCIÓN COMPETENTE</b><br/>\nEl presente Aviso Legal se interpretará conforme a la legislación española. Andrés López Corzo y el usuario se someten a los juzgados y tribunales del domicilio del usuario para cualquier disputa que pudiera derivarse del acceso o uso de la web. En caso de que el usuario resida fuera de España, ambas partes se someterán a los juzgados y tribunales del domicilio del titular de la web.",
+        "en": "This Legal Notice regulates the general terms and conditions for access and use of the website accessible at the URL <a href='https://andycorzo.com' target='_blank' rel='noopener noreferrer'>andycorzo.com</a> (hereinafter, the \"website\"), which <b>Andrés López Corzo</b> makes available to Internet users.<br/><br/>\nThe use of the website implies full and unconditional acceptance of each and every provision included in this Legal Notice. Consequently, the user must read this Legal Notice carefully on each occasion they intend to use the website, as it may be subject to modifications at the discretion of the owner of the website, or due to legislative, jurisprudential, or business practice changes.<br/><br/>\n<span style='text-transform:uppercase'>1. WEBSITE OWNER</span><br/>\n<ul>\n  <li><b>Full Name:</b> Andrés López Corzo</li>\n  <li><b>Address:</b> Calle Silla del Rey 35, 33013, Oviedo, Asturias, Spain</li>\n  <li><b>ID Number (DNI):</b> 71732427G</li>\n  <li><b>Email:</b> <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a></li>\n</ul><br/>\n<span style='text-transform:uppercase'>2. PURPOSE</span><br/>\n<p>The website provides users with access to information and services offered by Andrés López Corzo to individuals and organizations interested in them.</p><br/>\n<span style='text-transform:uppercase'>3. ACCESS AND USE</span><br/>\n<span style='text-transform:uppercase'>3.1 Free Access</span><br/>\n<p>Access to the website is free of charge for users.</p><br/>\n<span style='text-transform:uppercase'>3.2 User Registration</span><br/>\n<p>In general, access and use of the website do not require prior user registration or subscription.</p><br/>\n<span style='text-transform:uppercase'>4. WEBSITE CONTENT</span><br/>\n<p>The language used by the owner on the website is Spanish. Andrés López Corzo is not responsible for the lack of understanding or comprehension of the language by the user or its consequences.</p><br/>\n<p>Andrés López Corzo may modify the content without prior notice, as well as delete or change its presentation, without assuming any responsibility for it.</p><br/>\n<p>The use of the website's content to promote, contract, or disseminate advertising without the authorization of Andrés López Corzo is prohibited, as is sending advertising using the services available on the website, regardless of whether the use is free or not.</p><br/>\n<p>Links incorporated by third parties to this website must direct to its main page and may not display false, inaccurate, or confusing content, nor engage in unfair or illegal actions against Andrés López Corzo.</p><br/>\n<span style='text-transform:uppercase'>5. LIMITATION OF LIABILITY</span><br/>\n<p>Access to the website and the use of the information contained therein is the sole responsibility of the user. Andrés López Corzo is not responsible for the consequences, damages, or harm arising from access to or use of the website, nor for possible security failures that may occur due to viruses, browser malfunctions, or the use of outdated versions.</p><br/>\n<p>Nor is he responsible for the reliability and usefulness of links to other websites or the content that may be accessed through them.</p><br/>\n<span style='text-transform:uppercase'>6. USE OF “COOKIES” TECHNOLOGY</span><br/>\n<p>The website uses cookies. You can consult our Cookie Policy, which always respects the user's confidentiality and privacy.</p><br/>\n<span style='text-transform:uppercase'>7. INTELLECTUAL AND INDUSTRIAL PROPERTY</span><br/>\n<p>All intellectual and industrial property rights to the website and its content belong to Andrés López Corzo. Any use other than strictly personal use must have the express and written authorization of the owner.</p><br/>\n<span style='text-transform:uppercase'>8. PRIVACY POLICY AND DATA PROTECTION</span><br/>\n<p>Andrés López Corzo guarantees the protection and confidentiality of personal data in accordance with Regulation (EU) 2016/679 (GDPR). Data will be processed with the security measures required by current regulations and will be used solely to provide the requested services.</p><br/>\n<p>Users may exercise their rights of access, rectification, cancellation, and opposition by sending an email to: <a href='mailto:andycorzowork@gmail.com'>andycorzowork@gmail.com</a>.</p><br/>\n<span style='text-transform:uppercase'>9. APPLICABLE LAW AND JURISDICTION</span><br/>\n<p>This Legal Notice shall be interpreted in accordance with Spanish law. Andrés López Corzo and the user submit to the courts and tribunals of the user's domicile for any dispute that may arise from access to or use of the website. If the user resides outside Spain, both parties submit to the courts and tribunals of the website owner's domicile.</p>"
+      },
+      "seoDescription": {
+        "es": "Aviso legal de andycorzo.com. Condiciones de uso del sitio web.",
+        "en": "Legal notice for andycorzo.com. Terms and conditions for use of the website."
+      }
+    }
+  }
 }

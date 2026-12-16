@@ -8,6 +8,7 @@ import { existsSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildQueryUrl, normalizeContent } from "../src/lib/sanity-query.js";
+import { mergeTexts } from "../src/lib/texts.js";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const SNAPSHOT = join(ROOT, "src/content/snapshot.json");
@@ -43,6 +44,7 @@ try {
     ...content,
     settings: { ...current.settings, ...(content.settings || {}) },
     faqs: content.faqs?.length ? content.faqs : current.faqs,
+    texts: mergeTexts(current.texts, content.texts),
   };
   await writeFile(SNAPSHOT, `${JSON.stringify(merged, null, 2)}\n`);
   console.log(`Contenido: ${merged.projects.length} proyectos descargados de Sanity.`);

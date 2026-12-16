@@ -2,7 +2,7 @@ import { useContext, useMemo } from "react";
 import { Link } from "react-router-dom";
 import SmartImage from "../SmartImage/SmartImage";
 import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
+import { useContent, useTexts } from "../../context/content-context";
 import { pick, projectPath, toLang } from "../../lib/content";
 import "./ProjectsFooter.css";
 
@@ -11,15 +11,16 @@ const ProjectsFooter = ({ excludeSlug }) => {
   const { language } = useContext(LanguageContext);
   const lang = toLang(language);
   const { projects } = useContent();
+  const t = useTexts("project");
 
   const items = useMemo(() => projects.filter((p) => p.slug !== excludeSlug).slice(0, 3), [projects, excludeSlug]);
 
   return (
     <div className="projects-footer">
       <div className="projects-footer-header">
-        <h4>{lang === "en" ? "More projects" : "Más proyectos"}</h4>
+        <h4>{t.moreProjects}</h4>
         <Link to="/work" className="see-all-link">
-          {lang === "en" ? "See all" : "Ver todos"}
+          {t.seeAll}
         </Link>
       </div>
       <div className="projects-footer-grid">

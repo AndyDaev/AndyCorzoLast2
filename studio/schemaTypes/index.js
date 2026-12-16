@@ -3,6 +3,7 @@ import { mediaItem } from "./media";
 import { mediaSection, spacer, textSection } from "./sections";
 import { project } from "./project";
 import { faq, siteSettings, testimonial } from "./site";
+import { textTypes } from "./texts";
 
 export const schemaTypes = [
   localeString,
@@ -16,4 +17,5 @@ export const schemaTypes = [
   siteSettings,
   faq,
   testimonial,
+  ...textTypes,
 ];

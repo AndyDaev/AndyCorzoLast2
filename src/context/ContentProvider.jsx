@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import snapshot from "../content/snapshot.json";
 import { fetchSiteContent, isSanityConfigured } from "../lib/sanity";
 import { ContentContext } from "./content-context";
+import { mergeTexts } from "../lib/texts";
 
 // Une lo que llega de Sanity con la copia local: si a Sanity le falta algo, se usa lo local.
 const merge = (remote) => ({
@@ -10,6 +11,7 @@ const merge = (remote) => ({
   settings: { ...snapshot.settings, ...(remote?.settings || {}) },
   faqs: remote?.faqs?.length ? remote.faqs : snapshot.faqs,
   projects: remote?.projects?.length ? remote.projects : snapshot.projects,
+  texts: mergeTexts(snapshot.texts, remote?.texts),
 });
 
 /**

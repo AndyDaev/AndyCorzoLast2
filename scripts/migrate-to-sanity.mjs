@@ -5,6 +5,8 @@
 //   node scripts/migrate-to-sanity.mjs            → sube contenido + imágenes y vídeos
 //   node scripts/migrate-to-sanity.mjs --dry-run  → solo muestra lo que haría
 //   node scripts/migrate-to-sanity.mjs --no-upload → crea el contenido pero deja las imágenes en ImageKit
+//   node scripts/migrate-to-sanity.mjs --only-texts → solo crea los "Textos de la web" que aún no existan
+//                                                     (no toca proyectos, ajustes ni FAQ ya editados)
 //
 // Necesita en studio/.env (o en .env.local):
 //   SANITY_STUDIO_PROJECT_ID=xxxx
@@ -23,6 +25,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 const args = new Set(process.argv.slice(2));
 const DRY = args.has("--dry-run");
 const UPLOAD = !args.has("--no-upload");
+const ONLY_TEXTS = args.has("--only-texts");
 const API_VERSION = "2025-02-19";
 
 // --- configuración -----------------------------------------------------------
@@ -122,8 +125,20 @@ const section = async (s) => {
 // --- documentos ------------------------------------------------------------------
 const content = JSON.parse(await readFile(join(ROOT, "src/content/snapshot.json"), "utf8"));
 const docs = [];
+const textDocs = [];
 
-for (const [order, p] of content.projects.entries()) {
+// "Textos de la web": un documento por sección, con los textos actuales como punto de partida.
+const typeName = (section) => `texts${section[0].toUpperCase()}${section.slice(1)}`;
+for (const [section, fields] of Object.entries(content.texts || {})) {
+  const doc = { _id: `texts-${section}`, _type: typeName(section) };
+  for (const [key, value] of Object.entries(fields)) {
+    if (section === "about" && key === "photo") Object.assign(doc, await withAsset(value, "image", "photo", "photoUrl"));
+    else doc[key] = value;
+  }
+  textDocs.push(doc);
+}
+
+for (const [order, p] of (ONLY_TEXTS ? [] : content.projects).entries()) {
   console.log(`Proyecto: ${p.title.es}`);
   const hero = { kind: p.hero.kind, alt: p.hero.alt, short: Boolean(p.hero.short), frame: p.hero.frame };
   Object.assign(hero, await withAsset(p.hero.src, p.hero.kind === "video" ? "file" : "image", p.hero.kind === "video" ? "video" : "image", "src"));
@@ -158,7 +173,7 @@ for (const [order, p] of content.projects.entries()) {
 }
 
 const s = content.settings;
-docs.push({
+if (!ONLY_TEXTS) docs.push({
   _id: "siteSettings",
   _type: "siteSettings",
   available: s.available,
@@ -171,22 +186,28 @@ docs.push({
   seo: { title: s.seo.title, description: s.seo.description, imageUrl: s.seo.image },
 });
 
-content.faqs.forEach((f, i) => docs.push({ _id: `faq-${i + 1}`, _type: "faq", order: i, question: f.question, answer: f.answer }));
+if (!ONLY_TEXTS) content.faqs.forEach((f, i) => docs.push({ _id: `faq-${i + 1}`, _type: "faq", order: i, question: f.question, answer: f.answer }));
 
 if (DRY) {
-  console.log(`\n[dry-run] Se crearían ${docs.length} documentos:`, docs.map((d) => d._id).join(", "));
+  console.log(`\n[dry-run] Se crearían ${docs.length + textDocs.length} documentos:`, [...docs, ...textDocs].map((d) => d._id).join(", "));
   process.exit(0);
 }
 
 const res = await fetch(api(`/data/mutate/${dataset}?returnIds=true`), {
   method: "POST",
   headers: { ...headers, "Content-Type": "application/json" },
-  body: JSON.stringify({ mutations: docs.map((doc) => ({ createOrReplace: doc })) }),
+  body: JSON.stringify({
+    mutations: [
+      ...docs.map((doc) => ({ createOrReplace: doc })),
+      // Los textos nunca se sobrescriben: si ya existen (quizá editados en el panel), se dejan como están.
+      ...textDocs.map((doc) => ({ createIfNotExists: doc })),
+    ],
+  }),
 });
 if (!res.ok) {
   console.error(`Error guardando documentos: ${res.status} ${await res.text()}`);
   process.exit(1);
 }
 
-console.log(`\nListo: ${docs.length} documentos en Sanity y ${uploads} archivos subidos.`);
+console.log(`\nListo: ${docs.length + textDocs.length} documentos en Sanity y ${uploads} archivos subidos.`);
 console.log("Recuerda borrar el token de escritura (SANITY_WRITE_TOKEN) cuando no lo necesites.");

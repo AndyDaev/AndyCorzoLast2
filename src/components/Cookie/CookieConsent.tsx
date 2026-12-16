@@ -1,43 +1,10 @@
-import React, { useState, useEffect, useContext } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useCookies } from 'react-cookie';
-import { LanguageContext } from '../../context/LanguageContext';
+import { useTexts } from '../../context/content-context';
 import './CookieConsent.css';
 
-const ES = {
-  mainText: "Utilizamos cookies para mejorar tu experiencia de usuario. Al usar nuestro sitio web, aceptas nuestro uso de cookies.",
-  readMore: "Lee más sobre cómo utilizamos las cookies",
-  denyAll: "Rechazar todas",
-  personalize: "Personalizar",
-  acceptAll: "Aceptar todas",
-  essentialCookies: "Cookies esenciales",
-  essentialDesc: "Estas cookies son necesarias para el funcionamiento del sitio web y no se pueden desactivar.",
-  analyticsCookies: "Cookies de análisis",
-  analyticsDesc: "Estas cookies nos ayudan a entender cómo los visitantes interactúan con nuestro sitio web.",
-  marketingCookies: "Cookies de marketing",
-  marketingDesc: "Estas cookies se utilizan para mostrar anuncios personalizados.",
-  cancel: "Cancelar",
-  savePreferences: "Guardar preferencias"
-};
-
-const EN = {
-  mainText: "We use cookies to enhance your user experience. By using our website, you agree to our use of cookies.",
-  readMore: "Read more about how we use cookies",
-  denyAll: "Deny All",
-  personalize: "Personalize",
-  acceptAll: "Accept All",
-  essentialCookies: "Essential Cookies",
-  essentialDesc: "These cookies are necessary for the website to function and cannot be disabled.",
-  analyticsCookies: "Analytics Cookies",
-  analyticsDesc: "These cookies help us understand how visitors interact with our website.",
-  marketingCookies: "Marketing Cookies",
-  marketingDesc: "These cookies are used to deliver personalized advertisements.",
-  cancel: "Cancel",
-  savePreferences: "Save Preferences"
-};
-
 const CookieConsent = () => {
-  const { language } = useContext(LanguageContext);
-  const langObj = language === "EN" ? EN : ES;
+  const langObj = useTexts("cookieBanner");
   const [cookies, setCookie] = useCookies(["cookieConsent", "cookiePreferences"]);
   const [showPersonalize, setShowPersonalize] = useState(false);
   const [preferences, setPreferences] = useState({

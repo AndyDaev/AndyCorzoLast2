@@ -14,20 +14,10 @@ import Trail from "../../components/Trail/Trail";
 import SmartImage from "../../components/SmartImage/SmartImage";
 import Seo from "../../components/Seo/Seo";
 import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
+import { useContent, useTexts } from "../../context/content-context";
 import { pick, projectPath, toLang } from "../../lib/content";
 
 gsap.registerPlugin(ScrollTrigger);
-
-const ES = {
-  projects: "Mis proyectos",
-  seeMore: "Ver más",
-};
-
-const EN = {
-  projects: "My Projects",
-  seeMore: "See more",
-};
 
 const Home = () => {
   const stickyTitlesRef = useRef(null);
@@ -37,7 +27,7 @@ const Home = () => {
   const [showScrollTop, setShowScrollTop] = useState(false);
   const lenis = useLenis();
   const { language } = useContext(LanguageContext);
-  const langObj = language === "EN" ? EN : ES;
+  const t = useTexts("home");
   const lang = toLang(language);
   const { projects: workItems, settings, testimonials = [] } = useContent();
   const reviews = testimonials.map((r) => ({ copy: pick(r.copy, lang), author: r.role ? `${r.author}, ${r.role}` : r.author, image: r.image }));
@@ -189,10 +179,10 @@ const Home = () => {
             )}
             <div className="hero-header">
               <AnimatedCopy tag="h1" animateOnScroll={false} delay={0.7}>
-                Andy
+                {t.heroLine1}
               </AnimatedCopy>
               <AnimatedCopy tag="h1" animateOnScroll={false} delay={0.8}>
-                Corzo
+                {t.heroLine2}
               </AnimatedCopy>
             </div>
             <Trail />
@@ -200,7 +190,7 @@ const Home = () => {
 
           <section ref={stickyWorkHeaderRef} className="sticky-work-header">
             <AnimatedCopy tag="h1" animateOnScroll="true">
-              {langObj.projects}
+              {t.projectsTitle}
             </AnimatedCopy>
           </section>
 
@@ -208,7 +198,7 @@ const Home = () => {
             {/* Top bar aligned with grid */}
             <div className="home-work-bar">
               <Link to="/work" className="btn" data-umami-event="cta_ver_mas_home">
-                {langObj.seeMore}
+                {t.seeMore}
               </Link>
             </div>
             {/* Projects Grid */}

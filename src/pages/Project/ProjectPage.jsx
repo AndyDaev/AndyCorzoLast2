@@ -2,18 +2,13 @@ import { useContext } from "react";
 import { Link, useParams } from "react-router-dom";
 import { ReactLenis } from "lenis/react";
 import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
+import { useContent, useTexts } from "../../context/content-context";
 import { pick, projectPath, toLang } from "../../lib/content";
 import ProjectsFooter from "../../components/ProjectsFooter/ProjectsFooter";
 import Seo from "../../components/Seo/Seo";
 import Transition from "../../components/Transition/Transition";
 import { ProjectMedia, ProjectSection } from "./ProjectSections";
 import "./Project.css";
-
-const LABELS = {
-  es: { client: "Cliente", role: "Rol", year: "Año", next: "Siguiente Proyecto", prev: "Proyecto Anterior" },
-  en: { client: "Client", role: "Role", year: "Year", next: "Next Project", prev: "Previous Project" },
-};
 
 // Cabecera: imagen o vídeo a pantalla completa. "short" = cabecera más baja (50vh).
 const SHORT_HERO_STYLE = {
@@ -51,7 +46,7 @@ const ProjectPage = () => {
   const { slug } = useParams();
   const { language } = useContext(LanguageContext);
   const lang = toLang(language);
-  const t = LABELS[lang];
+  const t = useTexts("project");
   const { projects } = useContent();
 
   const index = projects.findIndex((p) => p.slug === slug);

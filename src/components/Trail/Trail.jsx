@@ -1,35 +1,13 @@
-import React, { useEffect, useRef, useState, useContext } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { trail } from '../../utils/trail';
 import './Trail.css';
-import { LanguageContext } from '../../context/LanguageContext';
+import { useTexts } from '../../context/content-context';
 
-
-//Language Context
-
-const ES = {
-  trail: "Holaa!! Soy Andy un diseñador gráfico y creativo, disfruta de este pequeño lugar!",
-  trail2: "\u2728 Mueve el cursor para echar un vistazo a mi trabajo \u2728",
-};
-const EN = {
-  trail: "Hello! I'm Andy a Creative Graphic Designer enjoy this little place!",
-  trail2: "\u2728 Move the cursor to see a glimpse of my work \u2728",
-};
-
-// New constants for mobile/tablet devices
-const mobileES = {
-  trail: "Holaa!! Soy Andy un diseñador gráfico y creativo disfruta de este pequeño lugar!",
-  trail2: "\u2728 Pulsa para echar un vistazo a mi trabajo \u2728",
-};
-
-const mobileEN = {
-  trail: "Hello! I'm Andy a Creative Graphic Designer enjoy this little place!",
-  trail2: "\u2728 Tap to see a glimpse of my work \u2728",
-};
-
+// Textos editables en el panel: Textos de la web → Página de inicio.
 const Trail = () => {
   const trailContainerRef = useRef(null);
   const [isMobile, setIsMobile] = useState(false);
-  const { language } = useContext(LanguageContext);
+  const t = useTexts('home');
 
   useEffect(() => {
     // Check if the device is mobile/tablet (has touch events)
@@ -283,10 +261,10 @@ const Trail = () => {
   return (
     <section ref={trailContainerRef} className="trail-container">
       <p className="align-middle m-2 mix-blend-difference">
-        {isMobile ? (language === "EN" ? mobileEN.trail : mobileES.trail) : (language === "EN" ? EN.trail : ES.trail)}
+        {isMobile ? t.trailMobile1 : t.trail1}
       </p>
       <p className="align-middle mix-blend-difference">
-        {isMobile ? (language === "EN" ? mobileEN.trail2 : mobileES.trail2) : (language === "EN" ? EN.trail2 : ES.trail2)}
+        {isMobile ? t.trailMobile2 : t.trail2}
       </p>
     </section>
   );

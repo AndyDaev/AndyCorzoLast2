@@ -9,23 +9,13 @@ import ReactLenis from "lenis/react";
 
 import Transition from "../../components/Transition/Transition";
 import Seo from "../../components/Seo/Seo";
-import { useContext } from "react";
-import { LanguageContext } from "../../context/LanguageContext";
+import { useTexts } from "../../context/content-context";
 
 const FAQ = () => {
-  const { language } = useContext(LanguageContext);
-  const en = language === "EN";
+  const t = useTexts("faqPage");
   return (
     <ReactLenis root>
-      <Seo
-        title={en ? "FAQ | Andy Corzo" : "Preguntas frecuentes | Andy Corzo"}
-        description={
-          en
-            ? "How I work, services, timelines and quotes for branding, web and motion graphics projects."
-            : "Cómo trabajo, servicios, plazos y presupuestos para proyectos de diseño de marca, web y motion graphics."
-        }
-        path="/faq"
-      />
+      <Seo title={t.seoTitle} description={t.seoDescription} path="/faq" />
       <div className="page faq">
         <FAQContainer />
         <ContactForm />

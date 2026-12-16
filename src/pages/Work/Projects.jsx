@@ -7,18 +7,10 @@ import Transition from "../../components/Transition/Transition";
 import SmartImage from "../../components/SmartImage/SmartImage";
 import Seo from "../../components/Seo/Seo";
 import { LanguageContext } from "../../context/LanguageContext";
-import { useContent } from "../../context/content-context";
+import { useContent, useTexts } from "../../context/content-context";
 import { pick, projectPath, toLang } from "../../lib/content";
 import "./Projects.css";
 import Footer from "../../components/Footer/Footer";
-
-const ES = {
-  title: "Proyectos"
-};
-
-const EN = {
-  title: "Projects"
-};
 
 const Projects = () => {
   const containerRef = useRef(null);
@@ -32,7 +24,7 @@ const Projects = () => {
     category: pick(p.categories, lang),
     img: { static: p.workImage || p.cardImage, video: p.hoverVideo },
   }));
-  const langObj = language === "EN" ? EN : ES;
+  const t = useTexts("work");
 
 
   // Helper function to normalize category to array format
@@ -118,15 +110,7 @@ const Projects = () => {
 
   return (
     <>
-      <Seo
-        title={lang === "en" ? "Projects | Andy Corzo" : "Proyectos | Andy Corzo"}
-        description={
-          lang === "en"
-            ? "Branding, visual identity, web and motion graphics projects by Andy Corzo."
-            : "Proyectos de diseño de marca, identidad visual, web y motion graphics de Andy Corzo."
-        }
-        path="/work"
-      />
+      <Seo title={t.seoTitle} description={t.seoDescription} path="/work" />
       <ReactLenis root>
         <div className="projects" ref={containerRef}>
           <div className="container">
@@ -138,7 +122,7 @@ const Projects = () => {
                 className="projects-title"
                 style={{ paddingTop: '100px' }}
               >
-                {langObj.title}
+                {t.title}
               </AnimatedCopy>
             </div>
             
@@ -150,9 +134,7 @@ const Projects = () => {
                   onClick={() => setSelectedCategory(category)}
                   className={`category-filter ${selectedCategory === category ? 'active' : ''}`}
                 >
-                  {category === "all" 
-                    ? (language === "EN" ? "All" : "Todos")
-                    : category}
+                  {category === "all" ? t.allFilter : category}
                 </button>
               ))}
             </div>

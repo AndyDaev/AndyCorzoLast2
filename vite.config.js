@@ -3,7 +3,7 @@ import tailwindcss from "@tailwindcss/vite";
 import react from "@vitejs/plugin-react";
 
 // Añade la analítica de Umami (sin cookies) solo si hay un website id configurado
-// (variable VITE_UMAMI_WEBSITE_ID en Vercel o en .env.local). data-domains evita contar visitas en local.
+// (ID público de andycorzo.com; se puede cambiar con VITE_UMAMI_WEBSITE_ID). data-domains evita contar visitas en local.
 const umami = (websiteId) => ({
   name: "umami-analytics",
   transformIndexHtml() {
@@ -27,7 +27,7 @@ const umami = (websiteId) => ({
 export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, process.cwd(), "");
   return {
-    plugins: [react(), tailwindcss(), umami(env.VITE_UMAMI_WEBSITE_ID)],
+    plugins: [react(), tailwindcss(), umami(env.VITE_UMAMI_WEBSITE_ID || "05db7267-92d3-426a-8c14-748795bfa00a")],
     build: {
       outDir: "build",
       // Archivos con hash (JS/CSS) en /static: se cachean 1 año. /assets queda para tus imágenes y vídeos.

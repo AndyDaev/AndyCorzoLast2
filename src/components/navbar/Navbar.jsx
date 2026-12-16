@@ -3,6 +3,7 @@ import { Link, useLocation } from "react-router-dom";
 import { FaEnvelope, FaLinkedin } from "react-icons/fa";
 import "./Navbar.css";
 import { LanguageContext } from "../../context/LanguageContext";
+import { useContent } from "../../context/content-context";
 
 // Language objects for navigation
 const ES = {
@@ -26,6 +27,8 @@ const Navbar = () => {
   const [prevScrollPos, setPrevScrollPos] = useState(0);
   const location = useLocation();
   const { language, setLanguage } = useContext(LanguageContext);
+  const { settings } = useContent();
+  const linkedin = settings.socials?.find((s) => /linkedin/i.test(s.name || s.url))?.url;
 
   // Navbar links configuration (labels will be set dynamically)
   const navLinks = [
@@ -33,21 +36,21 @@ const Navbar = () => {
     { key: "Work", url: "/work" },
     { key: "About", url: "/about" },
     { key: "Contact", url: "/contact", event: "cta_contacto_nav" },
-    {
+    settings.email && {
       id: "contact",
       label: <FaEnvelope />,
-      url: "andycorzowork@gmail.com",
+      url: settings.email,
       isExternal: true,
       isEmail: true
     },
-    {
+    linkedin && {
       id: "contact",
       label: <FaLinkedin />,
-      url: "https://www.linkedin.com/in/andreslopezcorzo",
+      url: linkedin,
       isExternal: true,
       isEmail: false
     },
-  ];
+  ].filter(Boolean);
 
   // Effect to handle navbar visibility on route change
   useEffect(() => {

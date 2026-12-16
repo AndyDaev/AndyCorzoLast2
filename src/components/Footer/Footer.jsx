@@ -2,10 +2,10 @@ import React, { useContext } from "react";
 import "./Footer.css";
 import { Link } from "react-router-dom";
 import { LanguageContext } from "../../context/LanguageContext";
+import { useContent } from "../../context/content-context";
 
 const ES = {
   primary: "Trabajemos juntos",
-  mail: "andycorzowork@gmail.com",
   secondary: "De diseño a otras especialidades — Estoy siempre dispuesto a colaborar. Contactame cuando quieras.",
   header: "Háblame",
   message: "Ponte en contacto conmigo",
@@ -23,7 +23,6 @@ const ES = {
 
 const EN = {
   primary: "Let's work together",
-  mail: "andycorzowork@gmail.com",
   secondary: "From design to other realms — I'm always open to creative collaborations. Feel free to reach out anytime.",
   header: "Start a Conversation",
   message: "Get in Touch",
@@ -62,6 +61,7 @@ const miniFooterLinks = [
 const Footer = ({ inverted = false }) => {
   const { language } = useContext(LanguageContext);
   const langObj = language === "EN" ? EN : ES;
+  const { email } = useContent().settings;
 
   return (
     <>
@@ -70,8 +70,8 @@ const Footer = ({ inverted = false }) => {
           <div className="footer-contact">
             <h3 className="primary">
               {langObj.primary} <br />
-              <a href={`mailto:${langObj.mail}`} data-umami-event="email_click" style={{ color: "inherit" }}>
-                {langObj.mail}
+              <a href={`mailto:${email}`} data-umami-event="email_click" style={{ color: "inherit" }}>
+                {email}
               </a>
             </h3>
 

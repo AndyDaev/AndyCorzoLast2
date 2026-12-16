@@ -8,6 +8,17 @@ import Transition from "../../components/Transition/Transition";
 import SmartImage from "../../components/SmartImage/SmartImage";
 import { LanguageContext } from "../../context/LanguageContext";
 import Seo from "../../components/Seo/Seo";
+import { useContent } from "../../context/content-context";
+
+const SOCIAL_ICONS = [
+  [/instagram/i, "📸"],
+  [/linkedin/i, "💼"],
+  [/(^x$|twitter|x\.com)/i, "𝕏"],
+  [/behance/i, "🎨"],
+  [/tiktok/i, "🎵"],
+  [/youtube|vimeo/i, "▶️"],
+];
+const socialIcon = (name = "", url = "") => SOCIAL_ICONS.find(([re]) => re.test(name) || re.test(url))?.[1] || "🔗";
 
 const ES = {
   animatedCopy: "Holaa!!",
@@ -29,23 +40,7 @@ const About = () => {
   const { language } = useContext(LanguageContext);
   const langObj = language === "EN" ? EN : ES;
 
-  const socialLinks = [
-    {
-      name: "X (Twitter)",
-      url: "https://x.com/AndyCorz",
-      icon: "𝕏"
-    },
-    {
-      name: "Instagram",
-      url: "https://www.instagram.com/andylxpez/",
-      icon: "📸"
-    },
-    {
-      name: "LinkedIn",
-      url: "https://www.linkedin.com/in/andreslopezcorzo/",
-      icon: "💼"
-    },
-  ];
+  const socialLinks = (useContent().settings.socials || []).map((s) => ({ ...s, icon: socialIcon(s.name, s.url) }));
 
   return (
     <>
@@ -86,7 +81,7 @@ const About = () => {
                       rel="noopener noreferrer"
                       className="social-link-card"
                       data-umami-event="red_social_click"
-                      data-umami-event-red={link.name.toLowerCase()}
+                      data-umami-event-red={(link.name || "").toLowerCase()}
                     >
                       <span className="social-icon">{link.icon}</span>
                       <span className="social-name">{link.name}</span>

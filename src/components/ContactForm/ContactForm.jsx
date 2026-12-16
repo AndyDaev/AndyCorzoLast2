@@ -2,6 +2,7 @@ import React, { useState, useRef, useContext } from "react";
 import emailjs from '@emailjs/browser';
 import "./ContactForm.css";
 import { LanguageContext } from "../../context/LanguageContext";
+import { useContent } from "../../context/content-context";
 
 //tranlation
 
@@ -22,7 +23,7 @@ const ES = {
   budgets: ["Menos de 500 €", "500 – 1.500 €", "1.500 – 3.000 €", "Más de 3.000 €", "Aún no lo sé"],
   sending: "Enviando...",
   success: "¡Mensaje enviado! Te responderé pronto.",
-  error: "No se pudo enviar. Inténtalo de nuevo o escríbeme a andycorzowork@gmail.com."
+  error: "No se pudo enviar. Inténtalo de nuevo o escríbeme a {email}."
 }
 
 const EN = {
@@ -42,7 +43,7 @@ const EN = {
   budgets: ["Under €500", "€500 – €1,500", "€1,500 – €3,000", "Over €3,000", "Not sure yet"],
   sending: "Sending...",
   success: "Message sent! I'll get back to you soon.",
-  error: "Couldn't send it. Please try again or email andycorzowork@gmail.com."
+  error: "Couldn't send it. Please try again or email {email}."
 }
 
 const ContactForm = () => {
@@ -57,6 +58,7 @@ const ContactForm = () => {
 
   const [status, setStatus] = useState("");
   const { language } = useContext(LanguageContext);
+  const { settings } = useContent();
   const langObj = language === "EN" ? EN : ES;
 
   const handleChange = (e) => {
@@ -131,7 +133,7 @@ const ContactForm = () => {
             <p className="primary sm">{langObj.available}</p>
             <p className={`primary sm status-message ${status}`}>
               {status === "success" && langObj.success}
-              {status === "error" && langObj.error}
+              {status === "error" && langObj.error.replace("{email}", settings.email)}
             </p>
           </div>
         </div>

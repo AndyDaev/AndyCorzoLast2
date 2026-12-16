@@ -15,6 +15,7 @@ const Reviews = ({ reviews = [] }) => {
   const hasInitialClickRef = useRef(false);
 
   useEffect(() => {
+    if (!reviews[activeReview]) return;
     if (initialRenderRef.current) {
       initialRenderRef.current = false;
       return;
@@ -147,7 +148,7 @@ const Reviews = ({ reviews = [] }) => {
       <div className="reviews-list">
         {reviews.map((review, index) => (
           <div
-            key={review.id}
+            key={`${review.author}-${index}`}
             className={`review-thumbnail ${
               index === activeReview ? "active" : ""
             }`}

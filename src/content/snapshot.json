@@ -2,8 +2,8 @@
   "settings": {
     "available": true,
     "availableText": {
-      "es": "Disponible para proyectos freelance",
-      "en": "Available for freelance projects"
+      "en": "Available for freelance projects",
+      "es": "Disponible para proyectos freelance"
     },
     "email": "andycorzowork@gmail.com",
     "socials": [
@@ -21,1178 +21,1265 @@
       }
     ],
     "servicesTitle": {
-      "es": "Servicios",
-      "en": "Services"
+      "en": "Services",
+      "es": "Servicios"
     },
     "servicesCta": {
-      "es": "Pide presupuesto",
-      "en": "Get a quote"
+      "en": "Get a quote",
+      "es": "Pide presupuesto"
     },
     "services": [
       {
-        "title": {
-          "es": "Diseño de Marca",
-          "en": "Branding"
-        },
         "description": {
-          "es": "Logotipo, identidad visual y manual de marca.",
-          "en": "Logo, visual identity and brand guidelines."
+          "en": "Logo, visual identity and brand guidelines.",
+          "es": "Logotipo, identidad visual y manual de marca."
+        },
+        "title": {
+          "en": "Branding",
+          "es": "Diseño de Marca"
         }
       },
       {
-        "title": {
-          "es": "Diseño de Interfaz de Usuario",
-          "en": "UI/UX"
-        },
         "description": {
-          "es": "Webs y productos digitales claros y con personalidad.",
-          "en": "Clear websites and digital products with personality."
+          "en": "Clear websites and digital products with personality.",
+          "es": "Webs y productos digitales claros y con personalidad."
+        },
+        "title": {
+          "en": "UI/UX",
+          "es": "Diseño de Interfaz de Usuario"
         }
       },
       {
-        "title": {
-          "es": "Gráficos de Movimiento",
-          "en": "Motion Graphics"
-        },
         "description": {
-          "es": "Animación de logotipos, redes sociales y directos.",
-          "en": "Logo animation, social media and streaming assets."
+          "en": "Logo animation, social media and streaming assets.",
+          "es": "Animación de logotipos, redes sociales y directos."
+        },
+        "title": {
+          "en": "Motion Graphics",
+          "es": "Gráficos de Movimiento"
         }
       },
       {
-        "title": {
-          "es": "Diseño 3D",
-          "en": "3D Design"
-        },
         "description": {
-          "es": "Mockups, piezas y visuales 3D para tu marca.",
-          "en": "Mockups, objects and 3D visuals for your brand."
+          "en": "Mockups, objects and 3D visuals for your brand.",
+          "es": "Mockups, piezas y visuales 3D para tu marca."
+        },
+        "title": {
+          "en": "3D Design",
+          "es": "Diseño 3D"
         }
       }
     ],
     "seo": {
-      "title": {
-        "es": "Andy Corzo – Diseñador gráfico freelance en Asturias",
-        "en": "Andy Corzo – Freelance graphic designer"
-      },
       "description": {
-        "es": "Diseñador gráfico y creativo en Gijón, Asturias. Diseño de marca, identidad visual, UI/UX y motion graphics para proyectos culturales, eventos y negocios.",
-        "en": "Graphic and creative designer based in Gijón, Spain. Branding, visual identity, UI/UX and motion graphics for cultural projects, events and businesses."
+        "en": "Graphic and creative designer based in Gijón, Spain. Branding, visual identity, UI/UX and motion graphics for cultural projects, events and businesses.",
+        "es": "Diseñador gráfico y creativo en Gijón, Asturias. Diseño de marca, identidad visual, UI/UX y motion graphics para proyectos culturales, eventos y negocios."
       },
-      "image": "https://andycorzo.com/site-icon.png"
+      "image": "https://andycorzo.com/site-icon.png",
+      "title": {
+        "en": "Andy Corzo – Freelance graphic designer",
+        "es": "Andy Corzo – Diseñador gráfico freelance en Asturias"
+      }
     }
   },
   "faqs": [
     {
-      "question": {
-        "es": "¿Trabajas como freelance?",
-        "en": "Do you take freelance work?"
-      },
       "answer": {
-        "es": "Sí. Acepto proyectos freelance de diseño de marca, diseño web y motion graphics. Escríbeme desde el formulario de contacto contándome tu idea.",
-        "en": "Yes. I take on freelance branding, web design and motion graphics projects. Tell me about your idea through the contact form."
+        "en": "Yes. I take on freelance branding, web design and motion graphics projects. Tell me about your idea through the contact form.",
+        "es": "Sí. Acepto proyectos freelance de diseño de marca, diseño web y motion graphics. Escríbeme desde el formulario de contacto contándome tu idea."
+      },
+      "question": {
+        "en": "Do you take freelance work?",
+        "es": "¿Trabajas como freelance?"
       }
     },
     {
-      "question": {
-        "es": "¿Qué servicios ofreces?",
-        "en": "What services do you offer?"
-      },
       "answer": {
-        "es": "Identidad visual y logotipo, manual de marca, cartelería y redes sociales, merchandising, diseño y desarrollo web, y animación (logos, redes y directos).",
-        "en": "Visual identity and logo, brand guidelines, posters and social media, merchandise, web design and development, and animation (logos, social media and streaming)."
+        "en": "Visual identity and logo, brand guidelines, posters and social media, merchandise, web design and development, and animation (logos, social media and streaming).",
+        "es": "Identidad visual y logotipo, manual de marca, cartelería y redes sociales, merchandising, diseño y desarrollo web, y animación (logos, redes y directos)."
+      },
+      "question": {
+        "en": "What services do you offer?",
+        "es": "¿Qué servicios ofreces?"
       }
     },
     {
-      "question": {
-        "es": "¿Cómo es el proceso de trabajo?",
-        "en": "What does the process look like?"
-      },
       "answer": {
-        "es": "Empezamos con una conversación para entender tu proyecto. Te envío un presupuesto con plazos cerrados, presento propuestas, hacemos rondas de revisión y te entrego los archivos finales listos para usar.",
-        "en": "We start with a conversation to understand your project. I send a quote with fixed deadlines, present proposals, we go through review rounds and I deliver ready-to-use final files."
+        "en": "We start with a conversation to understand your project. I send a quote with fixed deadlines, present proposals, we go through review rounds and I deliver ready-to-use final files.",
+        "es": "Empezamos con una conversación para entender tu proyecto. Te envío un presupuesto con plazos cerrados, presento propuestas, hacemos rondas de revisión y te entrego los archivos finales listos para usar."
+      },
+      "question": {
+        "en": "What does the process look like?",
+        "es": "¿Cómo es el proceso de trabajo?"
       }
     },
     {
-      "question": {
-        "es": "¿Cuánto cuesta un proyecto?",
-        "en": "How much does a project cost?"
-      },
       "answer": {
-        "es": "Depende del alcance. Cuéntame qué necesitas y te preparo un presupuesto a medida sin compromiso.",
-        "en": "It depends on the scope. Tell me what you need and I'll prepare a tailored, no-obligation quote."
+        "en": "It depends on the scope. Tell me what you need and I'll prepare a tailored, no-obligation quote.",
+        "es": "Depende del alcance. Cuéntame qué necesitas y te preparo un presupuesto a medida sin compromiso."
+      },
+      "question": {
+        "en": "How much does a project cost?",
+        "es": "¿Cuánto cuesta un proyecto?"
       }
     },
     {
-      "question": {
-        "es": "¿Trabajas con clientes fuera de Asturias?",
-        "en": "Do you work with clients outside Asturias?"
-      },
       "answer": {
-        "es": "Sí. Trabajo en remoto con clientes de cualquier lugar, y en persona en Gijón y alrededores.",
-        "en": "Yes. I work remotely with clients anywhere, and in person in Gijón and the surrounding area."
+        "en": "Yes. I work remotely with clients anywhere, and in person in Gijón and the surrounding area.",
+        "es": "Sí. Trabajo en remoto con clientes de cualquier lugar, y en persona en Gijón y alrededores."
+      },
+      "question": {
+        "en": "Do you work with clients outside Asturias?",
+        "es": "¿Trabajas con clientes fuera de Asturias?"
       }
     }
   ],
   "projects": [
     {
-      "slug": "altavoz",
-      "legacyId": 0,
-      "title": {
-        "es": "Altavoz - Teatro y Asociación Creativa",
-        "en": "Altavoz - Theater and Creative Association"
-      },
-      "heading": {
-        "es": "Altavoz: \n Teatro y Asociación Creativa",
-        "en": "Altavoz: \n Theater and Creative Association"
-      },
+      "cardImage": "https://cdn.sanity.io/images/qeltqlv0/production/0a6c8d521b348a3aa610f5d5e24dc8a8efd0f81f-1920x1280.jpg",
       "categories": {
-        "es": [
-          "DISEÑO DE MARCA",
-          "MERCH"
-        ],
         "en": [
           "BRAND DESIGN",
           "MERCH"
-        ]
-      },
-      "tags": {
-        "es": [
-          "Branding",
-          "Diseño Visual",
-          "Tipografía",
-          "Animación"
         ],
-        "en": [
-          "Branding",
-          "Visual Design",
-          "Typography",
-          "Animation"
+        "es": [
+          "DISEÑO DE MARCA",
+          "MERCH"
         ]
-      },
-      "description": {
-        "es": "Una campaña diseñada para capturar la innovación, creatividad y energía que Altavoz trae al teatro contemporáneo. Destacando las últimas producciones y eventos culturales, este proyecto enfatiza la fusión del arte escénico y el diseño visual, creando una experiencia visualmente impactante y envolvente.",
-        "en": "A brand identity designed to capture the fresh energy, creativity, and passion that Altavoz brings to contemporary theater established in Gijon, Asturias. Highlighting their latest productions and cultural events, this project emphasizes the fusion of performing arts and a new generation of artists, creating a dynamic and harmonic design."
       },
       "client": "Altavoz",
-      "role": {
-        "es": "Freelance",
-        "en": "Freelance"
+      "description": {
+        "en": "A brand identity designed to capture the fresh energy, creativity, and passion that Altavoz brings to contemporary theater established in Gijon, Asturias. Highlighting their latest productions and cultural events, this project emphasizes the fusion of performing arts and a new generation of artists, creating a dynamic and harmonic design.",
+        "es": "Una campaña diseñada para capturar la innovación, creatividad y energía que Altavoz trae al teatro contemporáneo. Destacando las últimas producciones y eventos culturales, este proyecto enfatiza la fusión del arte escénico y el diseño visual, creando una experiencia visualmente impactante y envolvente."
       },
-      "year": "2025",
-      "link": null,
-      "cardImage": "https://ik.imagekit.io/andycorzowork/Home/Altavoz_Home.webp?updatedAt=1748305664635",
-      "workImage": "https://ik.imagekit.io/andycorzowork/Home/Altavoz_Home.webp?updatedAt=1748350443241",
-      "hoverVideo": "/assets/Altavoz/Altavoz_PresentacionMarca.mp4",
+      "heading": {
+        "en": "Altavoz: \n Theater and Creative Association",
+        "es": "Altavoz: \n Teatro y Asociación Creativa"
+      },
       "hero": {
-        "kind": "image",
-        "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Banner2.webp?updatedAt=1752168384533",
         "alt": {
-          "es": "Altavoz – identidad visual y cartelería para la asociación de teatro",
-          "en": "Altavoz – visual identity and posters for the theater association"
+          "en": "Altavoz – visual identity and posters for the theater association",
+          "es": "Altavoz – identidad visual y cartelería para la asociación de teatro"
         },
         "frame": "project-hero-img",
-        "short": false
+        "image": {
+          "_type": "image",
+          "asset": {
+            "_ref": "image-ee7314368fff2240c09d14aadc761316fcf089c1-2496x1026-jpg",
+            "_type": "reference"
+          }
+        },
+        "kind": "image",
+        "short": false,
+        "src": "https://cdn.sanity.io/images/qeltqlv0/production/ee7314368fff2240c09d14aadc761316fcf089c1-2496x1026.jpg"
       },
+      "hoverVideo": "https://cdn.sanity.io/files/qeltqlv0/production/e7dfca9467fa3e8e376450301dbc5cb4f1df0a84.mp4",
       "imgAlt": {
-        "es": "Altavoz – aplicación de la identidad visual",
-        "en": "Altavoz – visual identity applications"
+        "en": "Altavoz – visual identity applications",
+        "es": "Altavoz – aplicación de la identidad visual"
       },
-      "seo": {
-        "description": {
-          "es": "Identidad visual, cartelería y merchandising para Altavoz, asociación de teatro y creatividad de Gijón.",
-          "en": "Visual identity, posters and merchandise for Altavoz, a theater and creative association in Gijón."
-        }
+      "legacyId": 0,
+      "role": {
+        "en": "Freelance",
+        "es": "Freelance"
       },
       "sections": [
         {
-          "type": "media",
-          "layout": "bare",
+          "_key": "668f1bba0ce0",
           "items": [
             {
+              "frame": "",
               "kind": "video",
-              "src": "/assets/Altavoz/Altavoz_PresentacionMarca.mp4",
-              "poster": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_.webp",
-              "frame": ""
+              "poster": "https://cdn.sanity.io/images/qeltqlv0/production/d0cad606f23291840ebdb146f19e72b375b26759-684x524.png",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/e7dfca9467fa3e8e376450301dbc5cb4f1df0a84.mp4"
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         },
         {
-          "type": "text",
+          "_key": "40563bf27fb7",
           "text": {
-            "es": "Altavoz es una asociación teatral que busca revolucionar la escena cultural local. A través de un diseño de marca audaz y contemporáneo, hemos creado una identidad que refleja la energía y la pasión del teatro moderno. La campaña incluye diseño de marca, merchandising y materiales promocionales que capturan la esencia de cada producción.",
-            "en": "Altavoz is a theater association that aims to revolutionize the local cultural scene. Through bold and contemporary brand design, we've created an identity that reflects the energy and passion of modern theater. The campaign includes brand design, merchandising, and promotional materials that capture the essence of each production."
-          }
+            "en": "Altavoz is a theater association that aims to revolutionize the local cultural scene. Through bold and contemporary brand design, we've created an identity that reflects the energy and passion of modern theater. The campaign includes brand design, merchandising, and promotional materials that capture the essence of each production.",
+            "es": "Altavoz es una asociación teatral que busca revolucionar la escena cultural local. A través de un diseño de marca audaz y contemporáneo, hemos creado una identidad que refleja la energía y la pasión del teatro moderno. La campaña incluye diseño de marca, merchandising y materiales promocionales que capturan la esencia de cada producción."
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "row-single",
+          "_key": "e1b5047d2af5",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_-2.webp?updatedAt=1748868969502",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/9652669f16bfe1f7148be2e41b40ba2f737ec341-1440x675.jpg",
               "width": 1920
             }
-          ]
+          ],
+          "layout": "row-single",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "44326e8461c9",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_.webp?updatedAt=1748868969412",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/d0cad606f23291840ebdb146f19e72b375b26759-684x524.png",
               "width": 1200
             },
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_-1.webp?updatedAt=1748868969484",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/74f9f0462392156b348df7fb6ca51f431cd3c372-684x524.png",
               "width": 1200
             }
-          ]
+          ],
+          "layout": "row",
+          "type": "media"
         },
         {
+          "_key": "141ea3795d72",
           "type": "spacer"
         },
         {
-          "type": "media",
-          "layout": "row-single",
+          "_key": "c8e7e011eb9b",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_-5.webp",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/378f8f34d935a12c477e95c3a1faf5ae810e0e35-1440x900.jpg",
               "width": 1920
             }
-          ]
+          ],
+          "layout": "row-single",
+          "type": "media"
         },
         {
-          "type": "text",
+          "_key": "5b9d0ff441c8",
           "text": {
-            "es": "Algunos proyectos internos incluyen este, el VideoClub, un Evento Performativo que combina una historia guionizada sobre un videoclub anticuado y abandonado\n\nLos actores adaptan los títulos de películas y géneros sugeridos en vivo por el público en actuaciones de teatro improvisado.\n\nDiseñé el póster, las publicaciones para redes sociales y el merchandising para el evento",
-            "en": "Some internal projects include this one, the VideoClub, a performative event that combines a scripted story about an outdated and abandoned video rental store.\n\nThe actors adapt movie titles and genres suggested live by the audience into improvised theater performances.\n\nI designed the poster, social media posts, and merchandise for the event."
-          }
+            "en": "Some internal projects include this one, the VideoClub, a performative event that combines a scripted story about an outdated and abandoned video rental store.\n\nThe actors adapt movie titles and genres suggested live by the audience into improvised theater performances.\n\nI designed the poster, social media posts, and merchandise for the event.",
+            "es": "Algunos proyectos internos incluyen este, el VideoClub, un Evento Performativo que combina una historia guionizada sobre un videoclub anticuado y abandonado\n\nLos actores adaptan los títulos de películas y géneros sugeridos en vivo por el público en actuaciones de teatro improvisado.\n\nDiseñé el póster, las publicaciones para redes sociales y el merchandising para el evento"
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "row-single",
+          "_key": "8b020e06c908",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_-8.webp?updatedAt=1748868969438",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/39d71689065765b5e9e6d4dc9ae33d44ed8fd385-1440x900.jpg",
               "width": 1920
             }
-          ]
+          ],
+          "layout": "row-single",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "row-single",
+          "_key": "228dd37777e1",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_-7.webp?updatedAt=1748868969594",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/edb3bc1d98f495ed6da588abcb38862617572e3d-1440x900.jpg",
               "width": 1920
             }
-          ]
+          ],
+          "layout": "row-single",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "row-single",
+          "_key": "17937d420f14",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Image%20_w-full_1.webp?updatedAt=1748868969618",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/a176045ab9d51ed7b2d60fe2ac163a930ac81d2e-1440x900.jpg",
               "width": 1920
             }
-          ]
+          ],
+          "layout": "row-single",
+          "type": "media"
         },
         {
-          "type": "text",
+          "_key": "cf3090c2a5b2",
           "text": {
-            "es": "Otros eventos incluyen Navidarte, una actuación que combina teatro y danza; Castiello ImproMatch, que mezcla teatro e improvisación en una batalla constante por la mejor actuación; y la Jornada de Puertas Abiertas, donde cualquiera puede visitar y conocer el trabajo de los miembros de Altavoz.",
-            "en": "Other events include the Navidarte, a performance that combines theater and dance, Castiello ImproMatch, a performance that combines theater and improv in a constant battle for the best performance and the Open Doors Day (Jornada de puertas abiertas) where everyone can visit and appreciate the work of Altavoz members."
-          }
+            "en": "Other events include the Navidarte, a performance that combines theater and dance, Castiello ImproMatch, a performance that combines theater and improv in a constant battle for the best performance and the Open Doors Day (Jornada de puertas abiertas) where everyone can visit and appreciate the work of Altavoz members.",
+            "es": "Otros eventos incluyen Navidarte, una actuación que combina teatro y danza; Castiello ImproMatch, que mezcla teatro e improvisación en una batalla constante por la mejor actuación; y la Jornada de Puertas Abiertas, donde cualquiera puede visitar y conocer el trabajo de los miembros de Altavoz."
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "99bd616e2d36",
           "items": [
             {
+              "fit": "cover",
+              "frame": "img2",
               "kind": "image",
               "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/Navidarte2024.gif?updatedAt=1750504638182",
-              "frame": "img2",
-              "fit": "cover",
               "width": 1200
             },
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project0_Altavoz/ImproMatch.webp?updatedAt=1750506732226",
-              "frame": "img2",
               "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/f0a2f7f9f78f38be085a38beb8a0d118a8010c23-1080x1080.jpg",
               "width": 1200
             }
-          ]
+          ],
+          "layout": "row",
+          "type": "media"
         }
-      ]
-    },
-    {
-      "slug": "vision-fest",
-      "legacyId": 1,
-      "title": {
-        "es": "Vision Fest - Festival Hyperpop!",
-        "en": "Vision Fest - Hyperpop Festival!"
+      ],
+      "seo": {
+        "description": {
+          "en": "Visual identity, posters and merchandise for Altavoz, a theater and creative association in Gijón.",
+          "es": "Identidad visual, cartelería y merchandising para Altavoz, asociación de teatro y creatividad de Gijón."
+        }
       },
-      "heading": {
-        "es": "Vision Fest: \n Festival Hyperpop",
-        "en": "Vision Fest: \n Hyperpop Festival"
-      },
-      "categories": {
-        "es": [
-          "DISEÑO DE MARCA",
-          "MERCH"
-        ],
-        "en": [
-          "BRAND DESIGN",
-          "MERCH"
-        ]
-      },
+      "slug": "altavoz",
       "tags": {
-        "es": [
-          "Branding",
-          "Diseño Visual",
-          "Tipografía",
-          "Animación"
-        ],
         "en": [
           "Branding",
           "Visual Design",
           "Typography",
           "Animation"
+        ],
+        "es": [
+          "Branding",
+          "Diseño Visual",
+          "Tipografía",
+          "Animación"
         ]
       },
-      "description": {
-        "es": "Una marca acompañada de una campaña visual que demuestra la creativida y originalidad del movimiento hyperpop. A través de un diseño moderno, tecnológico y colorido, hemos creado una identidad que captura la esencia de este género musical emergente, fusionando elementos digitales y analógicos para crear una experiencia visual única.",
-        "en": "A visual campaign celebrating the energy and creativity of the hyperpop movement. Through bold and colorful design, we've created an identity that captures the essence of this emerging music genre, fusing digital and analog elements to create a unique visual experience."
+      "title": {
+        "en": "Altavoz - Theater and Creative Association",
+        "es": "Altavoz - Teatro y Asociación Creativa"
       },
-      "client": "Vision Fest",
-      "role": {
-        "es": "Freelance",
-        "en": "Freelance"
-      },
-      "year": "2025",
-      "link": null,
-      "cardImage": "https://ik.imagekit.io/andycorzowork/Home/VisionFest_Home.webp?updatedAt=1748305666949",
-      "workImage": "https://ik.imagekit.io/andycorzowork/Home/VisionFest_Home.webp?updatedAt=1748305666949",
-      "hoverVideo": "/assets/Vision/Animacion_Sonido.mp4",
-      "hero": {
-        "kind": "image",
-        "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-15.webp?updatedAt=1748868773545",
-        "alt": {
-          "es": "Vision Fest – identidad visual del festival hyperpop",
-          "en": "Vision Fest – visual identity for the hyperpop festival"
-        },
-        "frame": "project-hero-img img",
-        "short": true
-      },
-      "imgAlt": {
-        "es": "Vision Fest – piezas de la campaña visual",
-        "en": "Vision Fest – visual campaign pieces"
-      },
-      "seo": {
-        "description": {
-          "es": "Identidad visual y campaña para Vision Fest, festival de hyperpop: cartelería, redes sociales y animación.",
-          "en": "Visual identity and campaign for Vision Fest, a hyperpop festival: posters, social media and animation."
-        }
-      },
-      "sections": [
-        {
-          "type": "media",
-          "layout": "feature-video",
-          "items": [
-            {
-              "kind": "video",
-              "src": "/assets/Vision/Animacion_Sonido.mp4"
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "Vision Fest nace como respuesta a la necesidad de un espacio dedicado al hyperpop en la escena musical local. Este género, caracterizado por su estética futurista y sonidos experimentales, requería una identidad visual que estuviera a la altura de su innovación sonora. El diseño incorpora elementos glitch, gradientes vibrantes y tipografías distorsionadas que reflejan la naturaleza disruptiva del hyperpop.",
-            "en": "Vision Fest emerges as a response to the need for a dedicated space for hyperpop in the local music scene. This genre, characterized by its futuristic aesthetic and experimental sounds, required a visual identity that matched its sonic innovation. The design incorporates glitch elements, vibrant gradients, and distorted typography that reflect the disruptive nature of hyperpop."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-14.webp?updatedAt=1748868773623",
-              "frame": "img w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-16.webp?updatedAt=1748868773725",
-              "frame": "img2 w-full aspect-auto",
-              "fit": "contain",
-              "width": 2160
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "La estrategia visual se basa en la creación de un universo digital que trasciende las pantallas. Desde el diseño de pósters hasta la implementación en redes sociales, cada pieza comunica la energía frenética y la estética cyber que define al género. Los colores neón, las formas fragmentadas y las animaciones dinámicas crean una experiencia inmersiva que conecta directamente con la generación digital nativa.",
-            "en": "The visual strategy is based on creating a digital universe that transcends screens. From poster design to social media implementation, each piece communicates the frenetic energy and cyber aesthetic that defines the genre. Neon colors, fragmented shapes, and dynamic animations create an immersive experience that connects directly with the digital native generation."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-2.webp?updatedAt=1748868771589",
-              "frame": "img w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_.webp?updatedAt=1748868774610",
-              "frame": "img w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-1.webp?updatedAt=1748868771656",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-3.webp?updatedAt=1748868771679",
-              "frame": "img w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-4.webp?updatedAt=1748868771348",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-5.webp?updatedAt=1748868771520",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-6.webp?updatedAt=1748868771767",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-8.webp?updatedAt=1748868771689",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-13.webp?updatedAt=1748868771437",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-11.webp?updatedAt=1750089562924",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_VisionFest/Image%20_w-full_-12.webp?updatedAt=1748868771571",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1920
-            }
-          ]
-        }
-      ]
+      "workImage": "https://cdn.sanity.io/images/qeltqlv0/production/0a6c8d521b348a3aa610f5d5e24dc8a8efd0f81f-1920x1280.jpg",
+      "year": "2025"
     },
     {
-      "slug": "okami-esports",
-      "legacyId": 2,
-      "title": {
-        "es": "Okami Esports - Club de Esports",
-        "en": "Okami Esports - Esports Club"
-      },
-      "heading": {
-        "es": "Okami Esports: \n Club de Esports",
-        "en": "Okami Esports: \n Esports Club"
-      },
+      "cardImage": "https://cdn.sanity.io/images/qeltqlv0/production/4f2ee812cf77d720b8688b91d2a8ce27dfcd4fff-1920x1280.jpg",
       "categories": {
-        "es": [
-          "DISEÑO DE MARCA",
-          "MERCH"
-        ],
         "en": [
           "BRAND DESIGN",
           "MERCH"
+        ],
+        "es": [
+          "DISEÑO DE MARCA",
+          "MERCH"
         ]
       },
+      "client": "Vision Fest",
+      "description": {
+        "en": "A visual campaign celebrating the energy and creativity of the hyperpop movement. Through bold and colorful design, we've created an identity that captures the essence of this emerging music genre, fusing digital and analog elements to create a unique visual experience.",
+        "es": "Una marca acompañada de una campaña visual que demuestra la creativida y originalidad del movimiento hyperpop. A través de un diseño moderno, tecnológico y colorido, hemos creado una identidad que captura la esencia de este género musical emergente, fusionando elementos digitales y analógicos para crear una experiencia visual única."
+      },
+      "heading": {
+        "en": "Vision Fest: \n Hyperpop Festival",
+        "es": "Vision Fest: \n Festival Hyperpop"
+      },
+      "hero": {
+        "alt": {
+          "en": "Vision Fest – visual identity for the hyperpop festival",
+          "es": "Vision Fest – identidad visual del festival hyperpop"
+        },
+        "frame": "project-hero-img img",
+        "image": {
+          "_type": "image",
+          "asset": {
+            "_ref": "image-e9d70f95c078c11cde847c23597f908689e0737b-2160x1013-png",
+            "_type": "reference"
+          }
+        },
+        "kind": "image",
+        "short": true,
+        "src": "https://cdn.sanity.io/images/qeltqlv0/production/e9d70f95c078c11cde847c23597f908689e0737b-2160x1013.png"
+      },
+      "hoverVideo": "https://cdn.sanity.io/files/qeltqlv0/production/a309764d5923dcd8780cbc1f2679839a5e172a9c.mp4",
+      "imgAlt": {
+        "en": "Vision Fest – visual campaign pieces",
+        "es": "Vision Fest – piezas de la campaña visual"
+      },
+      "legacyId": 1,
+      "role": {
+        "en": "Freelance",
+        "es": "Freelance"
+      },
+      "sections": [
+        {
+          "_key": "ec0a6774b05f",
+          "items": [
+            {
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/a309764d5923dcd8780cbc1f2679839a5e172a9c.mp4"
+            }
+          ],
+          "layout": "feature-video",
+          "type": "media"
+        },
+        {
+          "_key": "48497dbf3f83",
+          "text": {
+            "en": "Vision Fest emerges as a response to the need for a dedicated space for hyperpop in the local music scene. This genre, characterized by its futuristic aesthetic and experimental sounds, required a visual identity that matched its sonic innovation. The design incorporates glitch elements, vibrant gradients, and distorted typography that reflect the disruptive nature of hyperpop.",
+            "es": "Vision Fest nace como respuesta a la necesidad de un espacio dedicado al hyperpop en la escena musical local. Este género, caracterizado por su estética futurista y sonidos experimentales, requería una identidad visual que estuviera a la altura de su innovación sonora. El diseño incorpora elementos glitch, gradientes vibrantes y tipografías distorsionadas que reflejan la naturaleza disruptiva del hyperpop."
+          },
+          "type": "text"
+        },
+        {
+          "_key": "f5afa5760686",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/021011eb78e5efb731755360f6963cb1fb3c9d75-2160x1578.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "52a063f30a24",
+          "items": [
+            {
+              "fit": "contain",
+              "frame": "img2 w-full aspect-auto",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/ad95bd4e087bdf07cbcc6bf5844c2e89aa7e2b83-2160x4181.png",
+              "width": 2160
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "d1c5105fe3e1",
+          "text": {
+            "en": "The visual strategy is based on creating a digital universe that transcends screens. From poster design to social media implementation, each piece communicates the frenetic energy and cyber aesthetic that defines the genre. Neon colors, fragmented shapes, and dynamic animations create an immersive experience that connects directly with the digital native generation.",
+            "es": "La estrategia visual se basa en la creación de un universo digital que trasciende las pantallas. Desde el diseño de pósters hasta la implementación en redes sociales, cada pieza comunica la energía frenética y la estética cyber que define al género. Los colores neón, las formas fragmentadas y las animaciones dinámicas crean una experiencia inmersiva que conecta directamente con la generación digital nativa."
+          },
+          "type": "text"
+        },
+        {
+          "_key": "3f2305964f58",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/5615481e70c53e55843f2fdf4b69026e9972ef0e-2160x1632.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "7b5ea4bf2e0b",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/bc4c8f71f218429fa9cbb9faadf66c8139aaa721-2160x1439.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "b56a3d1665f2",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/ad9c6df0be16bc9395b367627ac3d3f74bc00fd4-2160x2283.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "4b20bad44daf",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/221ff9532d0437e8fd31675881f7a844c925fea7-2160x1439.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "b5b1ca9023bf",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/762cb22efc39889072d4215d3c8d5547a34eff4d-2160x1203.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "6e9bef0553ab",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/651a1993f56377793d2181ba57368822f582be33-2160x1220.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "cb029ce06370",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/dfa03162faa51a40a1b952fbe57bcfd78dfff5ff-2160x1866.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "ee76681341b9",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/4bea022556475d96741a0122ba4fd1ba64e811d3-2160x1440.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "e64ca54fe0ff",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/73e2415a4e835d15e4df8479cc5f1c54cbab930d-2160x1217.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "8de5920f8af9",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/2ce9d6b9889f9649cea0d1d24f3c958916247ba4-2160x1208.png",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "b33e5ede106e",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/c0f16852c67f68e873d8cde5c14d5d17b22b1d8c-2160x1650.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        }
+      ],
+      "seo": {
+        "description": {
+          "en": "Visual identity and campaign for Vision Fest, a hyperpop festival: posters, social media and animation.",
+          "es": "Identidad visual y campaña para Vision Fest, festival de hyperpop: cartelería, redes sociales y animación."
+        }
+      },
+      "slug": "vision-fest",
       "tags": {
+        "en": [
+          "Branding",
+          "Visual Design",
+          "Typography",
+          "Animation"
+        ],
+        "es": [
+          "Branding",
+          "Diseño Visual",
+          "Tipografía",
+          "Animación"
+        ]
+      },
+      "title": {
+        "en": "Vision Fest - Hyperpop Festival!",
+        "es": "Vision Fest - Festival Hyperpop!"
+      },
+      "workImage": "https://cdn.sanity.io/images/qeltqlv0/production/4f2ee812cf77d720b8688b91d2a8ce27dfcd4fff-1920x1280.jpg",
+      "year": "2025"
+    },
+    {
+      "cardImage": "https://cdn.sanity.io/images/qeltqlv0/production/c40fd74edc980a5496a4f9fd9dda966633d047e0-1920x1280.jpg",
+      "categories": {
+        "en": [
+          "BRAND DESIGN",
+          "MERCH"
+        ],
+        "es": [
+          "DISEÑO DE MARCA",
+          "MERCH"
+        ]
+      },
+      "client": "Okami Esports",
+      "description": {
+        "en": "A brand identity that fuses gaming culture with traditional japanese design. Through visual elements inspired by Japanese mythology and gaming aesthetics, we've created a brand that stands out in the competitive esports scene.",
+        "es": "Identidad de marca de un equipo de Esports emergente nacido en España que fusiona la cultura gaming con el diseño tradicional japonés. A través de elementos visuales inspirados en la mitología japonesa y la estética gaming, hemos creado una marca que destaca en la escena competitiva de los Esports."
+      },
+      "heading": {
+        "en": "Okami Esports: \n Esports Club",
+        "es": "Okami Esports: \n Club de Esports"
+      },
+      "hero": {
+        "alt": {
+          "en": "Okami Esports – brand identity for the esports club",
+          "es": "Okami Esports – identidad de marca del club de esports"
+        },
+        "frame": "project-hero-img",
+        "image": {
+          "_type": "image",
+          "asset": {
+            "_ref": "image-702e1f40c5f3c58a8f7d081dacb1c3c8198929e0-2880x1350-jpg",
+            "_type": "reference"
+          }
+        },
+        "kind": "image",
+        "short": false,
+        "src": "https://cdn.sanity.io/images/qeltqlv0/production/702e1f40c5f3c58a8f7d081dacb1c3c8198929e0-2880x1350.jpg"
+      },
+      "hoverVideo": "https://cdn.sanity.io/files/qeltqlv0/production/e9989e56f1fa8ff130b011e5d1bf78c82e5eed4b.mp4",
+      "imgAlt": {
+        "en": "Okami Esports – brand applications",
+        "es": "Okami Esports – aplicaciones de la marca"
+      },
+      "legacyId": 2,
+      "role": {
+        "en": "Freelance",
+        "es": "Freelance"
+      },
+      "sections": [
+        {
+          "_key": "59e30a3b30c7",
+          "items": [
+            {
+              "frame": "project-hero img2",
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/e9989e56f1fa8ff130b011e5d1bf78c82e5eed4b.mp4"
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "3cdbf359edfd",
+          "text": {
+            "en": "Okami Esports is a club that aims to set a new standard in the esports scene. The brand design incorporates elements that reflect precision, strategy, and passion for competition, creating an identity that resonates with both players and spectators.",
+            "es": "Okami Esports es un club que busca establecer un nuevo estándar en la escena de los esports. El diseño de marca incorpora elementos que reflejan la precisión, la estrategia y la pasión por la competencia, creando una identidad que resuena tanto con jugadores como con espectadores."
+          },
+          "type": "text"
+        },
+        {
+          "_key": "f13b260ea440",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/7acbaecf0fae9a6cb0ff62a8fd32be2cab36f2b4-1368x1047.png",
+              "width": 1200
+            },
+            {
+              "fit": "cover",
+              "frame": "img",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/2ee06b76b0340720efaa2596d6567328f8d8dd9b-1368x1047.png",
+              "width": 1200
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "eee5990dc0dd",
+          "text": {
+            "en": "The design focuses on creating a cohesive visual experience that connects with the gaming community. From logo design to implementation in uniforms and promotional materials, each element has been crafted to convey the professionalism and competitive spirit that defines Okami Esports.",
+            "es": "El diseño se centra en la creación de una experiencia visual coherente que conecta con la comunidad gaming. Desde el diseño del logo hasta la implementación en uniformes y material promocional, cada elemento ha sido diseñado para transmitir la profesionalidad y el espíritu competitivo que define a Okami Esports."
+          },
+          "type": "text"
+        },
+        {
+          "_key": "9a6aafe5f344",
+          "items": [
+            {
+              "fit": "natural",
+              "frame": "img2 w-full",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/e14c23d2faaae6f6905ac3d59e57cf0fea552e95-1368x1047.png",
+              "width": 1200
+            },
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/161350cac76e39be1ba722d7c29e6dfaaf727ce0-1368x1047.png",
+              "width": 1200
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "d64eae1c9015",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img3",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/e7f72084a84b78626930752c34b8b303a9181407-2880x1800.jpg",
+              "width": 1200
+            },
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/b734edfd05d23a1d120e94299592c3a300b57fa5-2880x1801.png",
+              "width": 1200
+            },
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/c6c1f399a59aeee432b79f0d88dcc8aedc35a928-2880x1800.jpg",
+              "width": 1200
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "57b9225caece",
+          "items": [
+            {
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/d6469effa8ae13078253378b586de904864f7a72.mp4"
+            }
+          ],
+          "layout": "centered",
+          "type": "media"
+        },
+        {
+          "_key": "58d2e97895f9",
+          "text": {
+            "en": "Animations for Twitch live streams",
+            "es": "Animaciones para directos en Twitch"
+          },
+          "type": "text"
+        },
+        {
+          "_key": "544fedcf66d8",
+          "items": [
+            {
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/51a85115ebb40a4e759a7fd9e0ed3ec6ee3a94df.mp4"
+            }
+          ],
+          "layout": "centered",
+          "type": "media"
+        },
+        {
+          "_key": "daaf6682659c",
+          "items": [
+            {
+              "frame": "img",
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/6c351404d56eab56aa833127cc446dac59a5dc06.mp4"
+            },
+            {
+              "frame": "img",
+              "kind": "video",
+              "src": "https://cdn.sanity.io/files/qeltqlv0/production/070e27fe857df8c55935dedc55e4bd79441b6c12.mp4"
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        }
+      ],
+      "seo": {
+        "description": {
+          "en": "Brand identity, merchandise and streaming animations for Okami Esports, a Spanish esports club.",
+          "es": "Identidad de marca, merchandising y animaciones para directos de Okami Esports, club de esports español."
+        }
+      },
+      "slug": "okami-esports",
+      "tags": {
+        "en": [
+          "Branding",
+          "Visual Design",
+          "Animation"
+        ],
         "es": [
           "Branding",
           "Diseño",
           "Animación"
-        ],
-        "en": [
-          "Branding",
-          "Visual Design",
-          "Animation"
         ]
       },
+      "title": {
+        "en": "Okami Esports - Esports Club",
+        "es": "Okami Esports - Club de Esports"
+      },
+      "workImage": "https://cdn.sanity.io/images/qeltqlv0/production/ee3451ce36ebbd4e83e6a8d8d41e617e7b443ae9-1920x1280.jpg",
+      "year": "2024"
+    },
+    {
+      "cardImage": "https://cdn.sanity.io/images/qeltqlv0/production/bf25b79d70a842fbb124a6d1ed172f3e8df75dec-1920x1280.jpg",
+      "categories": {
+        "en": [
+          "BRAND DESIGN"
+        ],
+        "es": [
+          "DISEÑO DE MARCA"
+        ]
+      },
+      "client": "Tonkati",
       "description": {
-        "es": "Identidad de marca de un equipo de Esports emergente nacido en España que fusiona la cultura gaming con el diseño tradicional japonés. A través de elementos visuales inspirados en la mitología japonesa y la estética gaming, hemos creado una marca que destaca en la escena competitiva de los Esports.",
-        "en": "A brand identity that fuses gaming culture with traditional japanese design. Through visual elements inspired by Japanese mythology and gaming aesthetics, we've created a brand that stands out in the competitive esports scene."
+        "en": "A brand identity that celebrates contemporary culinary culture. Through design that combines traditional elements with a modern approach, we've created a brand that stands out in the competitive world of dining.",
+        "es": "Una identidad de marca que celebra la cultura gastronómica propia de México de manera contemporánea. A través de un diseño que combina elementos geometricos con un enfoque moderno, hemos creado una marca que destaca en el competitivo mundo de la restauración y nos recuerda a las raíces de la comida latina."
       },
-      "client": "Okami Esports",
-      "role": {
-        "es": "Freelance",
-        "en": "Freelance"
+      "heading": {
+        "en": "Tonkati: \n Brand Design",
+        "es": "Tonkati: \n Identidad de Marca"
       },
-      "year": "2024",
-      "link": null,
-      "cardImage": "https://ik.imagekit.io/andycorzowork/Home/Okami_Home.webp?updatedAt=1748350442687",
-      "workImage": "https://ik.imagekit.io/andycorzowork/Work/Okami_Work.png?updatedAt=1750491072397",
-      "hoverVideo": "/assets/Okami/1213_AndresLC_LogoFondoAnimado.mp4",
       "hero": {
-        "kind": "image",
-        "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_.webp?updatedAt=1747859769957",
         "alt": {
-          "es": "Okami Esports – identidad de marca del club de esports",
-          "en": "Okami Esports – brand identity for the esports club"
+          "en": "Tonkati – brand identity for the Mexican restaurant",
+          "es": "Tonkati – identidad de marca del restaurante mexicano"
         },
-        "frame": "project-hero-img",
-        "short": false
-      },
-      "imgAlt": {
-        "es": "Okami Esports – aplicaciones de la marca",
-        "en": "Okami Esports – brand applications"
-      },
-      "seo": {
-        "description": {
-          "es": "Identidad de marca, merchandising y animaciones para directos de Okami Esports, club de esports español.",
-          "en": "Brand identity, merchandise and streaming animations for Okami Esports, a Spanish esports club."
+        "frame": "project-hero-img img2",
+        "kind": "video",
+        "short": true,
+        "src": "https://cdn.sanity.io/files/qeltqlv0/production/e53ee4b904c55b37b5f03fb0f5da08b2789a962c.mp4",
+        "video": {
+          "_type": "file",
+          "asset": {
+            "_ref": "file-e53ee4b904c55b37b5f03fb0f5da08b2789a962c-mp4",
+            "_type": "reference"
+          }
         }
+      },
+      "hoverVideo": "https://cdn.sanity.io/files/qeltqlv0/production/e53ee4b904c55b37b5f03fb0f5da08b2789a962c.mp4",
+      "imgAlt": {
+        "en": "Tonkati – brand identity applications",
+        "es": "Tonkati – aplicaciones de la identidad de marca"
+      },
+      "legacyId": 3,
+      "role": {
+        "en": "Freelance",
+        "es": "Freelance"
       },
       "sections": [
         {
-          "type": "media",
+          "_key": "da21ec662657",
+          "extraClass": "pb-6",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img-2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/4330a51d86e75057b831728b40fef7fb072a222f-2158x1013.png",
+              "width": 1920
+            }
+          ],
           "layout": "bare",
-          "items": [
-            {
-              "kind": "video",
-              "src": "/assets/Okami/1213_AndresLC_LogoFondoAnimado.mp4",
-              "frame": "project-hero img2"
-            }
-          ]
+          "type": "media"
         },
         {
-          "type": "text",
+          "_key": "1bc48c4a223e",
           "text": {
-            "es": "Okami Esports es un club que busca establecer un nuevo estándar en la escena de los esports. El diseño de marca incorpora elementos que reflejan la precisión, la estrategia y la pasión por la competencia, creando una identidad que resuena tanto con jugadores como con espectadores.",
-            "en": "Okami Esports is a club that aims to set a new standard in the esports scene. The brand design incorporates elements that reflect precision, strategy, and passion for competition, creating an identity that resonates with both players and spectators."
-          }
+            "en": "The design reflects the modern style of mexican and latin cousine through the implementation of geometric shapes that reminds us of the mayan patterns and the colors present in all the spicies and the flavors its cuisine.",
+            "es": "Tonkati es un restaurante que busca redefinir la experiencia culinaria. El diseño de marca incorpora elementos que reflejan la innovación, la tradición y la pasión por la gastronomía, creando una identidad que resuena tanto con comensales como con la industria."
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "3b1c9fdc6f57",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-6.webp?updatedAt=1747859766081",
+              "fit": "cover",
               "frame": "img2",
-              "fit": "cover",
-              "width": 1200
-            },
-            {
               "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-7.webp?updatedAt=1747859766808",
-              "frame": "img",
-              "fit": "cover",
-              "width": 1200
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/4ffb2e660832c470d2a9419a9fa9d334709d2f6f-2158x1022.png",
+              "width": 1920
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         },
         {
-          "type": "text",
+          "_key": "432e43c71384",
+          "extraClass": "pb-6",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/ccbb6b2ce2d64671892db38d7078e8253eaed364-2157x1022.png",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "5cb5dc2730c7",
+          "extraClass": "pb-6",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/d9b086b758ecbb9a8727c6831d1407da6dad64bc-2160x1350.jpg",
+              "width": 1920
+            },
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/be05a52ec1c6a1e3ecdd1e77d4ecfae8ffb6348c-2160x1350.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        },
+        {
+          "_key": "b42c3510a7f0",
           "text": {
-            "es": "El diseño se centra en la creación de una experiencia visual coherente que conecta con la comunidad gaming. Desde el diseño del logo hasta la implementación en uniformes y material promocional, cada elemento ha sido diseñado para transmitir la profesionalidad y el espíritu competitivo que define a Okami Esports.",
-            "en": "The design focuses on creating a cohesive visual experience that connects with the gaming community. From logo design to implementation in uniforms and promotional materials, each element has been crafted to convey the professionalism and competitive spirit that defines Okami Esports."
-          }
+            "en": "Tonkati is a visual identity that blends the rich culture of Mexican and Latin cuisine with a contemporary, handcrafted approach. Using clean, geometric fonts like Millicent and Avenir, along with a warm palette of earthy and vibrant tones, it evokes the warmth and authenticity of its roots. Ancestral patterns add texture and depth, creating a strong and coherent visual narrative. The result is a design that elegantly balances tradition and modernity.",
+            "es": "Tonkati es una identidad visual que conjuga la riqueza cultural de la cocina mexicana y latina con una propuesta contemporánea y artesanal. Mediante tipografías geométricas y limpias como Millicent y Avenir, y una paleta cálida de tonos terrosos y vibrantes, se evoca la calidez y autenticidad de sus raíces. Los patrones ancestrales aportan textura y profundidad, creando una narrativa visual sólida y coherente. El resultado es un diseño que celebra tradición y modernidad con equilibrio y elegancia."
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "d63840d70aec",
+          "extraClass": "pb-6",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-4.webp?updatedAt=1747859766736",
-              "frame": "img2 w-full",
-              "fit": "natural",
-              "width": 1200
-            },
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-5.webp?updatedAt=1747859767315",
-              "frame": "img2",
               "fit": "cover",
-              "width": 1200
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/3030a047aad80d24f8982bd49dd0b2898beea5df-2159x1217.png",
+              "width": 1920
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "7916b4118e94",
           "items": [
             {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-3.webp",
-              "frame": "img3",
               "fit": "cover",
-              "width": 1200
-            },
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-1.webp?updatedAt=1747859767869",
               "frame": "img2",
-              "fit": "cover",
-              "width": 1200
-            },
-            {
               "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Okami/Image%20_w-full_-2.webp?updatedAt=1747859766371",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1200
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/a12955fbd6bac68f9379be522d45ab135daae7b5-2160x1215.jpg",
+              "width": 1920
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "centered",
-          "items": [
-            {
-              "kind": "video",
-              "src": "/assets/Okami/1213_AndresLC_EmpezandoRetransmision.mp4"
-            }
-          ]
-        },
-        {
-          "type": "text",
+          "_key": "7a04ebafc39a",
           "text": {
-            "es": "Animaciones para directos en Twitch",
-            "en": "Animations for Twitch live streams"
-          }
+            "en": "These pots are part of a community program within the restaurant, where people can learn to craft their own. This initiative encourages sustainability through reuse, and the finished pots can be donated for use by the restaurant staff or as decorative elements.",
+            "es": "Estas macetas forman parte de un programa comunitario dentro del restaurante, donde las personas pueden aprender a elaborarlas por sí mismas. Esta iniciativa fomenta la sostenibilidad a través de la reutilización, y las macetas terminadas pueden donarse para ser utilizadas por el personal del restaurante o como elementos decorativos."
+          },
+          "type": "text"
         },
         {
-          "type": "media",
-          "layout": "centered",
+          "_key": "c89dfaf1eb86",
           "items": [
             {
-              "kind": "video",
-              "src": "/assets/Okami/1213_AndresLC_AnimacionStingerTransicion.mp4"
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/e678732735bb154172e9f44f1edeba89510f666d-2160x1023.jpg",
+              "width": 1920
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         },
         {
-          "type": "media",
-          "layout": "row",
+          "_key": "8a22704cb13c",
           "items": [
             {
-              "kind": "video",
-              "src": "/assets/Okami/1213_AndresLC_LogoSinFondoAnimado.mp4",
-              "frame": "img"
-            },
-            {
-              "kind": "video",
-              "src": "/assets/Okami/1213_AndresLC_TextoAnimado.mp4",
-              "frame": "img"
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/50eb8110cfb43127d55a738406d48eb4bfa3cfda-2160x1013.png",
+              "width": 1920
             }
-          ]
+          ],
+          "layout": "bare",
+          "type": "media"
         }
-      ]
-    },
-    {
+      ],
+      "seo": {
+        "description": {
+          "en": "Brand identity for Tonkati, a Mexican restaurant: logo, patterns, packaging and applications.",
+          "es": "Identidad de marca para Tonkati, restaurante mexicano: logotipo, patrones, packaging y aplicaciones."
+        }
+      },
       "slug": "tonkati",
-      "legacyId": 3,
-      "title": {
-        "es": "Tonkati - Comida Exótica - Restaurante Mexicano",
-        "en": "Tonkati - Exotic Food - Mexican Restaurant"
-      },
-      "heading": {
-        "es": "Tonkati: \n Identidad de Marca",
-        "en": "Tonkati: \n Brand Design"
-      },
-      "categories": {
-        "es": [
-          "DISEÑO DE MARCA"
-        ],
-        "en": [
-          "BRAND DESIGN"
-        ]
-      },
       "tags": {
+        "en": [
+          "Branding",
+          "Visual Design",
+          "Typography",
+          "Animation"
+        ],
         "es": [
           "Branding",
           "Diseño Visual",
           "Tipografía",
           "Animación"
-        ],
-        "en": [
-          "Branding",
-          "Visual Design",
-          "Typography",
-          "Animation"
         ]
       },
-      "description": {
-        "es": "Una identidad de marca que celebra la cultura gastronómica propia de México de manera contemporánea. A través de un diseño que combina elementos geometricos con un enfoque moderno, hemos creado una marca que destaca en el competitivo mundo de la restauración y nos recuerda a las raíces de la comida latina.",
-        "en": "A brand identity that celebrates contemporary culinary culture. Through design that combines traditional elements with a modern approach, we've created a brand that stands out in the competitive world of dining."
+      "title": {
+        "en": "Tonkati - Exotic Food - Mexican Restaurant",
+        "es": "Tonkati - Comida Exótica - Restaurante Mexicano"
       },
-      "client": "Tonkati",
-      "role": {
-        "es": "Freelance",
-        "en": "Freelance"
-      },
-      "year": "2025",
-      "link": null,
-      "cardImage": "https://ik.imagekit.io/andycorzowork/Home/Tonkati_Home.webp?updatedAt=1748350443040",
-      "workImage": "https://ik.imagekit.io/andycorzowork/Work/Frame%2050.png?updatedAt=1750491733907",
-      "hoverVideo": "/assets/Tonkati/Tonkati_Animacion.mp4",
-      "hero": {
-        "kind": "video",
-        "src": "/assets/Tonkati/Tonkati_Animacion.mp4",
-        "alt": {
-          "es": "Tonkati – identidad de marca del restaurante mexicano",
-          "en": "Tonkati – brand identity for the Mexican restaurant"
-        },
-        "frame": "project-hero-img img2",
-        "short": true
-      },
-      "imgAlt": {
-        "es": "Tonkati – aplicaciones de la identidad de marca",
-        "en": "Tonkati – brand identity applications"
-      },
-      "seo": {
-        "description": {
-          "es": "Identidad de marca para Tonkati, restaurante mexicano: logotipo, patrones, packaging y aplicaciones.",
-          "en": "Brand identity for Tonkati, a Mexican restaurant: logo, patterns, packaging and applications."
-        }
-      },
-      "sections": [
-        {
-          "type": "media",
-          "layout": "bare",
-          "extraClass": "pb-6",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance5%201.webp?updatedAt=1750422561324",
-              "frame": "img-2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "Tonkati es un restaurante que busca redefinir la experiencia culinaria. El diseño de marca incorpora elementos que reflejan la innovación, la tradición y la pasión por la gastronomía, creando una identidad que resuena tanto con comensales como con la industria.",
-            "en": "The design reflects the modern style of mexican and latin cousine through the implementation of geometric shapes that reminds us of the mayan patterns and the colors present in all the spicies and the flavors its cuisine."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance6%201.webp?updatedAt=1750422561468",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "extraClass": "pb-6",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance7%201.webp?updatedAt=1750422561236",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "extraClass": "pb-6",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance3%201.webp?updatedAt=1750422561624",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            },
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance2%201.webp?updatedAt=1750422561562",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "Tonkati es una identidad visual que conjuga la riqueza cultural de la cocina mexicana y latina con una propuesta contemporánea y artesanal. Mediante tipografías geométricas y limpias como Millicent y Avenir, y una paleta cálida de tonos terrosos y vibrantes, se evoca la calidez y autenticidad de sus raíces. Los patrones ancestrales aportan textura y profundidad, creando una narrativa visual sólida y coherente. El resultado es un diseño que celebra tradición y modernidad con equilibrio y elegancia.",
-            "en": "Tonkati is a visual identity that blends the rich culture of Mexican and Latin cuisine with a contemporary, handcrafted approach. Using clean, geometric fonts like Millicent and Avenir, along with a warm palette of earthy and vibrant tones, it evokes the warmth and authenticity of its roots. Ancestral patterns add texture and depth, creating a strong and coherent visual narrative. The result is a design that elegantly balances tradition and modernity."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "extraClass": "pb-6",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/hgfhgffhg%201.webp?updatedAt=1750422561520",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance9%201.webp?updatedAt=1750422561261",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "Estas macetas forman parte de un programa comunitario dentro del restaurante, donde las personas pueden aprender a elaborarlas por sí mismas. Esta iniciativa fomenta la sostenibilidad a través de la reutilización, y las macetas terminadas pueden donarse para ser utilizadas por el personal del restaurante o como elementos decorativos.",
-            "en": "These pots are part of a community program within the restaurant, where people can learn to craft their own. This initiative encourages sustainability through reuse, and the finished pots can be donated for use by the restaurant staff or as decorative elements."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Behance11%201.webp?updatedAt=1750422561559",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_Tonkati/Image%20_w-full_.webp?updatedAt=1750422563833",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        }
-      ]
+      "workImage": "https://cdn.sanity.io/images/qeltqlv0/production/7d42d15ff094a1a377e3aa6fd2d7841dc557251b-1920x1280.jpg",
+      "year": "2025"
     },
     {
-      "slug": "gijon-throwdown",
-      "legacyId": 4,
-      "title": {
-        "es": "Gijón Throwdown - Competición de CrossFit",
-        "en": "Gijón Throwdown - Crossfit Competition"
-      },
-      "heading": {
-        "es": "Gijon Throwdown \n crossfit",
-        "en": "Gijón Throwdown \n CrossFit"
-      },
+      "cardImage": "https://cdn.sanity.io/images/qeltqlv0/production/95f85d80d0ca2bba25ad359588874c73b54dd86f-1920x1280.jpg",
       "categories": {
-        "es": [
-          "DISEÑO DE MARCA",
-          "WEB"
-        ],
         "en": [
           "BRAND DESIGN",
           "WEB"
+        ],
+        "es": [
+          "DISEÑO DE MARCA",
+          "WEB"
         ]
       },
+      "client": "Roberto Ferreras Menéndez",
+      "description": {
+        "en": "Design of the brand identity and web development for a CrossFit competition born in Gijón, Asturias.",
+        "es": "Diseño de la identidad de marca y programación web de una competición de Crossfit nacida en Gijón Asturias"
+      },
+      "heading": {
+        "en": "Gijón Throwdown \n CrossFit",
+        "es": "Gijon Throwdown \n crossfit"
+      },
+      "hero": {
+        "alt": {
+          "en": "Gijón Throwdown – identity and website for the CrossFit competition",
+          "es": "Gijón Throwdown – identidad y web de la competición de CrossFit"
+        },
+        "frame": "project-hero-img img-2",
+        "image": {
+          "_type": "image",
+          "asset": {
+            "_ref": "image-212dae361b39edfbb7c163a97a928a0fe3d52ad1-1920x1280-jpg",
+            "_type": "reference"
+          }
+        },
+        "kind": "image",
+        "short": false,
+        "src": "https://cdn.sanity.io/images/qeltqlv0/production/212dae361b39edfbb7c163a97a928a0fe3d52ad1-1920x1280.jpg"
+      },
+      "imgAlt": {
+        "en": "Gijón Throwdown – brand applications",
+        "es": "Gijón Throwdown – aplicaciones de la marca"
+      },
+      "legacyId": 4,
+      "link": {
+        "label": {
+          "en": "Visit the website",
+          "es": "Accede a la web"
+        },
+        "url": "https://gijonthrowdown.es"
+      },
+      "role": {
+        "en": "Freelance",
+        "es": "Freelance"
+      },
+      "sections": [
+        {
+          "_key": "1d945d8c277d",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img-2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/912dc48d85185fe1751ff1e184f0702b17d1f823-2160x1262.png",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "ab9de0b465a8",
+          "text": {
+            "en": "Gijón Throwdown is a CrossFit competition that celebrates the effort, dedication, and character of athletes of all levels. Born in Asturias, it represents the strength of the north and the spirit of community. More than a physical challenge, it is an experience that brings people together.",
+            "es": "Gijón Throwdown es una competición de CrossFit que celebra el esfuerzo, la dedicación y el carácter de atletas de todos los niveles. Nacida en Asturias, representa la fuerza del norte y el espíritu de comunidad. Más que un reto físico, es una experiencia que une."
+          },
+          "type": "text"
+        },
+        {
+          "_key": "84c79f93158a",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img-2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/3a7d37844c7b096d9a968832f2718dae3b082c42-2160x1215.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "d68a4bd023b7",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/0f9b2a5f7306743fe7d0a77e34e5302dedd54041-2160x1215.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "18fd8c028c82",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/d21558b60394bc74932554d8a3c269ddf9e4dc3f-2160x1215.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "38b8c0e0cdf4",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/5447331b3f8ff95c7ebbdbcec5b7b3af716bea11-2160x1440.jpg",
+              "width": 1920
+            }
+          ],
+          "layout": "bare",
+          "type": "media"
+        },
+        {
+          "_key": "589096c5df56",
+          "items": [
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/511517b3d488f45dbfe8d2ce2997d5ae0145d69f-2160x1620.jpg",
+              "width": 1200
+            },
+            {
+              "fit": "cover",
+              "frame": "img2",
+              "kind": "image",
+              "src": "https://cdn.sanity.io/images/qeltqlv0/production/06ba809e442f4875fb855c00a40404a80300334a-2160x1802.png",
+              "width": 1200
+            }
+          ],
+          "layout": "row",
+          "type": "media"
+        }
+      ],
+      "seo": {
+        "description": {
+          "en": "Brand identity and web development for Gijón Throwdown, a CrossFit competition in Asturias.",
+          "es": "Identidad de marca y desarrollo web para Gijón Throwdown, competición de CrossFit en Asturias."
+        }
+      },
+      "slug": "gijon-throwdown",
       "tags": {
+        "en": [
+          "Digital",
+          "Social Media",
+          "Typography",
+          "Animation"
+        ],
         "es": [
           "Digital",
           "Social Media",
           "Tipografía",
           "Animación"
-        ],
-        "en": [
-          "Digital",
-          "Social Media",
-          "Typography",
-          "Animation"
         ]
       },
-      "description": {
-        "es": "Diseño de la identidad de marca y programación web de una competición de Crossfit nacida en Gijón Asturias",
-        "en": "Design of the brand identity and web development for a CrossFit competition born in Gijón, Asturias."
+      "title": {
+        "en": "Gijón Throwdown - Crossfit Competition",
+        "es": "Gijón Throwdown - Competición de CrossFit"
       },
-      "client": "Roberto Ferreras Menéndez",
-      "role": {
-        "es": "Freelance",
-        "en": "Freelance"
-      },
-      "year": "2025",
-      "link": {
-        "url": "https://gijonthrowdown.es",
-        "label": {
-          "es": "Accede a la web",
-          "en": "Visit the website"
-        }
-      },
-      "cardImage": "https://ik.imagekit.io/andycorzowork/Home/GijonThrowdown_Home.webp?updatedAt=1748350443867",
-      "workImage": "https://ik.imagekit.io/andycorzowork/Work/Frame%2051.png?updatedAt=1750491878366",
-      "hoverVideo": null,
-      "hero": {
-        "kind": "image",
-        "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/banner.webp?updatedAt=1752173091566",
-        "alt": {
-          "es": "Gijón Throwdown – identidad y web de la competición de CrossFit",
-          "en": "Gijón Throwdown – identity and website for the CrossFit competition"
-        },
-        "frame": "project-hero-img img-2",
-        "short": false
-      },
-      "imgAlt": {
-        "es": "Gijón Throwdown – aplicaciones de la marca",
-        "en": "Gijón Throwdown – brand applications"
-      },
-      "seo": {
-        "description": {
-          "es": "Identidad de marca y desarrollo web para Gijón Throwdown, competición de CrossFit en Asturias.",
-          "en": "Brand identity and web development for Gijón Throwdown, a CrossFit competition in Asturias."
-        }
-      },
-      "sections": [
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/Wayfinding%20Wall%20with%20Men%20Mockup_7%201.webp?updatedAt=1750426230899",
-              "frame": "img-2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "text",
-          "text": {
-            "es": "Gijón Throwdown es una competición de CrossFit que celebra el esfuerzo, la dedicación y el carácter de atletas de todos los niveles. Nacida en Asturias, representa la fuerza del norte y el espíritu de comunidad. Más que un reto físico, es una experiencia que une.",
-            "en": "Gijón Throwdown is a CrossFit competition that celebrates the effort, dedication, and character of athletes of all levels. Born in Asturias, it represents the strength of the north and the spirit of community. More than a physical challenge, it is an experience that brings people together."
-          }
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/GijonThrowdown_ManualDeMarca-3%201.webp?updatedAt=1750426230832",
-              "frame": "img-2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/GijonThrowdown_ManualDeMarca-4%201.webp?updatedAt=1750426230583",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/GijonThrowdown_ManualDeMarca-5%201.webp?updatedAt=1750426230648",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "bare",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/Free%20Backside%20T-Shirt%20Mockup_!%201.webp?updatedAt=1750426230890",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1920
-            }
-          ]
-        },
-        {
-          "type": "media",
-          "layout": "row",
-          "items": [
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/Free_Stationery_Mockup_8%201.webp?updatedAt=1750426230858",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1200
-            },
-            {
-              "kind": "image",
-              "src": "https://ik.imagekit.io/andycorzowork/Projects/Project_GijonThrowdown/Bun%20-%20Free%20Business%20Card%20Mockup%208%202.webp?updatedAt=1750426230863",
-              "frame": "img2",
-              "fit": "cover",
-              "width": 1200
-            }
-          ]
-        }
-      ]
+      "workImage": "https://cdn.sanity.io/images/qeltqlv0/production/138fcd1177ec183908ad3f9043373beb22136d51-1920x1280.jpg",
+      "year": "2025"
     }
-  ]
+  ],
+  "testimonials": []
 }

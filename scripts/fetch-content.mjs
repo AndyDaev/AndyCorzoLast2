@@ -23,7 +23,7 @@ const loadEnvFile = async (file) => {
 };
 
 const env = { ...(await loadEnvFile(join(ROOT, ".env"))), ...(await loadEnvFile(join(ROOT, ".env.local"))), ...process.env };
-const projectId = env.VITE_SANITY_PROJECT_ID;
+const projectId = env.VITE_SANITY_PROJECT_ID || "qeltqlv0";
 const dataset = env.VITE_SANITY_DATASET || "production";
 
 if (!projectId) {

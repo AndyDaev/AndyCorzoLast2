@@ -6,7 +6,7 @@ import { structure, SINGLETONS } from "./structure";
 import { statsTool } from "./tools/StatsTool";
 
 // Valores en studio/.env (ver .env.example).
-const projectId = process.env.SANITY_STUDIO_PROJECT_ID || "sin-configurar";
+const projectId = process.env.SANITY_STUDIO_PROJECT_ID || "qeltqlv0";
 const dataset = process.env.SANITY_STUDIO_DATASET || "production";
 
 export default defineConfig({

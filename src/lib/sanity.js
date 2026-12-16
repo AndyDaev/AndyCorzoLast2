@@ -1,7 +1,7 @@
 import { buildQueryUrl, normalizeContent } from "./sanity-query";
 
-// Configuración de Sanity (variables de entorno en Vercel / .env.local).
-const projectId = import.meta.env.VITE_SANITY_PROJECT_ID;
+// Proyecto de Sanity (público, solo lectura). Se puede cambiar con VITE_SANITY_PROJECT_ID.
+const projectId = import.meta.env.VITE_SANITY_PROJECT_ID || "qeltqlv0";
 const dataset = import.meta.env.VITE_SANITY_DATASET || "production";
 
 export const isSanityConfigured = Boolean(projectId);
